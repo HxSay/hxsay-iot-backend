@@ -7,6 +7,7 @@ import com.hxsay.module.system.user.mapper.UserMapper;
 import com.hxsay.module.system.user.service.IUserServie;
 import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.annotation.Primary;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -17,6 +18,7 @@ import static hxsay.iot.common.exception.enums.ErrorCodeConstants.USER_NOT_EXIST
 import static hxsay.iot.common.exception.util.ServiceExceptionUtil.exception;
 
 @Service
+@Primary
 public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IUserServie {
     @Autowired
     UserMapper userMapper;
