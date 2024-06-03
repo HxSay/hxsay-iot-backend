@@ -1,0 +1,22 @@
+package com.hxsay.module.system.user.service;
+
+import com.baomidou.mybatisplus.extension.service.IService;
+import com.hxsay.module.system.user.domain.dto.UserDto;
+import com.hxsay.module.system.user.domain.entity.User;
+import com.hxsay.module.system.user.domain.vo.UserVo;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.validation.annotation.Validated;
+import org.springframework.web.bind.annotation.RequestBody;
+
+import javax.validation.Valid;
+
+public interface IUserServie extends IService<User> {
+
+    public Long createUser(@Validated UserDto reqDto);
+
+    @Transactional(rollbackFor = Exception.class)
+    void deleteUser(Long id);
+    void updateUser(@RequestBody UserDetails reqDto);
+    User getUser(Long id);
+}

@@ -4,13 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]user模块的基础组件搭建完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/entity/CommonResult.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/domain/ErrorCode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/GlobalErrorCodeConstants.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/util/ServiceException.java" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]系统模块-封装通用返回类完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/enums/CommonStatusEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/util/ServiceExceptionUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/utils/HxBeanUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/domain/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/domain/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/UserServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/IUserServie.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/IUserServie.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -91,7 +97,8 @@
       <workItem from="1717028569580" duration="13727000" />
       <workItem from="1717057148697" duration="2447000" />
       <workItem from="1717060217205" duration="1120000" />
-      <workItem from="1717123693134" duration="2309000" />
+      <workItem from="1717123693134" duration="5090000" />
+      <workItem from="1717374654808" duration="3742000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -107,7 +114,14 @@
       <option name="project" value="LOCAL" />
       <updated>1717060804538</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="[feat]系统模块-封装通用返回类完成">
+      <created>1717139547748</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1717139547748</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -127,6 +141,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="[feat]完成项目的基础搭建" />
     <MESSAGE value="[feat]user模块的基础组件搭建完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]user模块的基础组件搭建完成" />
+    <MESSAGE value="[feat]系统模块-封装通用返回类完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]系统模块-封装通用返回类完成" />
   </component>
 </project>

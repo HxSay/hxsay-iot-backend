@@ -4,10 +4,8 @@ import hxsay.iot.common.domain.entity.BaseEntity;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 
-import javax.validation.constraints.Email;
-import javax.validation.constraints.NotBlank;
-import javax.validation.constraints.Pattern;
-import javax.validation.constraints.Size;
+import javax.validation.constraints.*;
+import java.time.LocalDateTime;
 
 @Data
 public class User extends BaseEntity {
@@ -45,5 +43,19 @@ public class User extends BaseEntity {
 
   @Schema(description = "用户头像", example = "https://www.iocoder.cn/xxx.png")
   private String avatar;
+
+  @Schema(description = "密码", requiredMode = Schema.RequiredMode.REQUIRED, example = "123456")
+  @NotEmpty(message = "密码不能为空")
+  @Size(min = 4, max = 16, message = "密码长度为 4-16 位")
+  private String password;
+
+  @Schema(description = "账号状态", example = "1")
+  private Integer status;
+
+  @Schema(description = "最后登录ip地址", example = "1")
+  private String loginIp;
+
+  @Schema(description = "最后登录时间", example = "1")
+  private LocalDateTime loginDate;
 
 }
