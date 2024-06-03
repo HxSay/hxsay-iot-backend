@@ -22,14 +22,13 @@
         <mybatis-plus.version>3.2.0</mybatis-plus.version>
         <mybatis-plus-join-boot-starter.version>1.4.5</mybatis-plus-join-boot-starter.version>
         <lombok.version>1.18.22</lombok.version>
-        <swagger.version>2.2.8</swagger.version>
-        <jakarta.version>2.0.2</jakarta.version>
         <security.version>6.1.0</security.version>
         <druid.version>1.2.8</druid.version>
         <sl4j.version>2.0.9</sl4j.version>
         <mysql.connector>8.0.28</mysql.connector>
         <autoconfigure.version>3.0.7</autoconfigure.version>
         <jdbc.version>3.1.0</jdbc.version>
+        <springfox.version>3.0.0</springfox.version>
         <mybatis-plus-generator.version>3.5.3</mybatis-plus-generator.version>
     </properties>
 
@@ -75,16 +74,19 @@
                 <artifactId>mybatis-spring-boot-starter</artifactId>
                 <version>3.0.2</version>
             </dependency>
+
             <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>mybatis-plus-generator</artifactId>
                 <version>${mybatis-plus-generator.version}</version>
             </dependency>
+
             <dependency>
                 <groupId>com.baomidou</groupId>
                 <artifactId>mybatis-plus-boot-starter</artifactId>
                 <version>${mybatis-plus.version}</version>
             </dependency>
+
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-starter-jdbc</artifactId>
@@ -109,15 +111,14 @@
             </dependency>
 
             <dependency>
-                <groupId>io.swagger.core.v3</groupId>
-                <artifactId>swagger-annotations</artifactId>
-                <version>${swagger.version}</version>
+                <groupId>org.springdoc</groupId>
+                <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+                <version>2.5.0</version>
             </dependency>
-
             <dependency>
-                <groupId>jakarta.validation</groupId>
-                <artifactId>jakarta.validation-api</artifactId>
-                <version>${jakarta.version}</version>
+                <groupId>javax.servlet</groupId>
+                <artifactId>servlet-api</artifactId>
+                <version>2.5</version>
             </dependency>
 
             <dependency>
@@ -178,6 +179,12 @@
                 <artifactId>spring-tx</artifactId>
                 <version>6.0.12</version>
             </dependency>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-lang3</artifactId>
+                <version>3.5</version> <!-- 更新至3.5或更高版本 -->
+            </dependency>
+
 
         </dependencies>
     </dependencyManagement>

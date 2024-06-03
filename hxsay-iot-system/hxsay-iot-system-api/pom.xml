@@ -8,7 +8,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>hxsay-iot-system-api</artifactId>
     <packaging>war</packaging>
-    <name>hxsay-iot-system-api Maven Webapp</name>
+    <name>hxsay-iot-system-api</name>
     <url>http://maven.apache.org</url>
     <dependencies>
         <dependency>

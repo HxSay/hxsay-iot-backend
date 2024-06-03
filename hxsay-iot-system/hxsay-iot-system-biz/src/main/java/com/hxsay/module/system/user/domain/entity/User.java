@@ -2,22 +2,22 @@ package com.hxsay.module.system.user.domain.entity;
 
 import hxsay.iot.common.domain.entity.BaseEntity;
 import io.swagger.v3.oas.annotations.media.Schema;
+import jakarta.validation.constraints.*;
 import lombok.Data;
 
-import javax.validation.constraints.*;
 import java.time.LocalDateTime;
 
 @Data
 public class User extends BaseEntity {
   private long id;
 
-  @Schema(description = "用户账号", requiredMode = Schema.RequiredMode.REQUIRED, example = "hxsay")
+  @Schema(description = "用户账号", example = "hxsay")
   @NotBlank(message = "用户账号不能为空")
   @Pattern(regexp = "^[a-zA-Z0-9]{4,30}$", message = "用户账号由 数字、字母 组成")
   @Size(min = 4, max = 30, message = "用户账号长度为 4-30 个字符")
   private String userName;
 
-  @Schema(description = "用户昵称", requiredMode = Schema.RequiredMode.REQUIRED, example = "浣熊")
+  @Schema(description = "用户昵称", example = "浣熊")
   @Size(max = 30, message = "用户昵称长度不能超过30个字符")
   private String nickName;
 
@@ -44,7 +44,7 @@ public class User extends BaseEntity {
   @Schema(description = "用户头像", example = "https://www.iocoder.cn/xxx.png")
   private String avatar;
 
-  @Schema(description = "密码", requiredMode = Schema.RequiredMode.REQUIRED, example = "123456")
+  @Schema(description = "密码", example = "123456")
   @NotEmpty(message = "密码不能为空")
   @Size(min = 4, max = 16, message = "密码长度为 4-16 位")
   private String password;
