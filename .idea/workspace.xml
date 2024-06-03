@@ -4,15 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]系统模块-用户管理-增删改查基本逻辑开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application-dev.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]系统模块-用户管理-配置完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/entity/BaseEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/entity/BaseEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/utils/HxBeanUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/utils/HxBeanUtils.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/SystemServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/SystemServiceApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/IUserServie.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/IUserServie.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +55,7 @@
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "project.propVCSSupport.CommitDialog",
     "spring.configuration.checksum": "ab8826b8f5214ae404c1831a2abb15a4"
   },
   "keyToStringList": {
@@ -103,7 +104,9 @@
       <workItem from="1717057148697" duration="2447000" />
       <workItem from="1717060217205" duration="1120000" />
       <workItem from="1717123693134" duration="5090000" />
-      <workItem from="1717374654808" duration="13434000" />
+      <workItem from="1717374654808" duration="13859000" />
+      <workItem from="1717415027996" duration="937000" />
+      <workItem from="1717415984210" duration="658000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -133,7 +136,14 @@
       <option name="project" value="LOCAL" />
       <updated>1717388420210</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="[feat]系统模块-用户管理-配置完成">
+      <created>1717407261122</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1717407261122</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -151,11 +161,13 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <MESSAGE value="[feat]完成项目的基础搭建" />
     <MESSAGE value="[feat]user模块的基础组件搭建完成" />
     <MESSAGE value="[feat]系统模块-封装通用返回类完成" />
     <MESSAGE value="[feat]系统模块-用户管理-增删改查基本逻辑开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]系统模块-用户管理-增删改查基本逻辑开发完成" />
+    <MESSAGE value="[feat]系统模块-用户管理-配置完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]系统模块-用户管理-配置完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

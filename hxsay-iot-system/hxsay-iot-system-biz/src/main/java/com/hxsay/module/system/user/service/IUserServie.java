@@ -4,6 +4,7 @@ import com.baomidou.mybatisplus.extension.service.IService;
 import com.hxsay.module.system.user.domain.dto.UserDto;
 import com.hxsay.module.system.user.domain.entity.User;
 import com.hxsay.module.system.user.domain.vo.UserVo;
+import org.apache.ibatis.annotations.Param;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.validation.annotation.Validated;
@@ -16,7 +17,7 @@ public interface IUserServie extends IService<User> {
     public Long createUser(@Validated UserDto reqDto);
 
     @Transactional(rollbackFor = Exception.class)
-    void deleteUser(Long id);
+    void deleteUser(@Param("id") Long id);
     void updateUser(@RequestBody UserDetails reqDto);
     User getUser(Long id);
 }

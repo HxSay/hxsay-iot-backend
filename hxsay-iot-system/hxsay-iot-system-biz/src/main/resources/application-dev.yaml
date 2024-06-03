@@ -6,7 +6,6 @@ spring:
     url: jdbc:mysql://42.193.22.180:3306/hxsay-iot-system?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=CTT&nullCatalogMeansCurrent=true
     username: root
     password: root
-
     druid:
       web-stat-filter:
         enabled: true
