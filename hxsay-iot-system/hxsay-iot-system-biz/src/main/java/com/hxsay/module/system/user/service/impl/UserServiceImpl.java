@@ -12,8 +12,6 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Set;
-
 import static hxsay.iot.common.exception.enums.ErrorCodeConstants.USER_NOT_EXISTS;
 import static hxsay.iot.common.exception.util.ServiceExceptionUtil.exception;
 

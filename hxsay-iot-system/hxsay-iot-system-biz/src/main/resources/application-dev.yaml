@@ -3,9 +3,11 @@ spring:
   # 数据源配置项,这里我们先配置单数据源，后面等需要配置多数据源的时候再配置
   datasource:
     type: com.alibaba.druid.pool.DruidDataSource
-    url: jdbc:mysql://42.193.22.180:3306/hxsay-iot-system?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=CTT&nullCatalogMeansCurrent=true
+    url: jdbc:mysql://127.0.0.1:3306/hxsay-iot-system?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Hongkong
     username: root
-    password: root
+    password: LQH@yyds404
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
     druid:
       web-stat-filter:
         enabled: true
