@@ -4,10 +4,12 @@ import com.hxsay.module.system.role.role.dto.SystemRoleDto;
 import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.hxsay.module.system.role.mapper.SystemRoleMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.hxsay.module.system.role.role.vo.SystemRoleVo;
 import com.hxsay.module.system.role.service.ISystemRoleService;
 import hxsay.iot.common.domain.enums.CommonStatusEnum;
 import hxsay.iot.common.domain.enums.DataScopeEnum;
 import hxsay.iot.common.domain.enums.RoleCodeEnum;
+import hxsay.iot.common.domain.enums.RoleTypeEnum;
 import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -45,6 +47,32 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
         return systemRole.getId();
     }
 
+    @Override
+    public void updateRole(SystemRoleDto reqDto) {
+        // 校验是否可以更新
+        validateRoleForUpdate(reqDto.getId());
+        // 校验角色的唯一字段是否重复
+        validateRoleDuplicate(reqDto.getName(), reqDto.getCode());
+        // 更新到数据库
+        SystemRole updateObj = HxBeanUtils.safeCopyBean(reqDto,SystemRole.class);
+        roleMapper.updateById(updateObj);
+    }
+
+    @Override
+    public SystemRoleVo getRole(Long id) {
+        SystemRole systemRole = roleMapper.selectById(id);
+        return HxBeanUtils.safeCopyBean(systemRole,SystemRoleVo.class);
+    }
+
+    @Override
+    @Transactional(rollbackFor = Exception.class)
+    public void deleteRole(Long id) {
+        // 校验是否可以更新
+        validateRoleForUpdate(id);
+        // 标记删除
+        roleMapper.deleteById(id);
+    }
+
     void validateRoleDuplicate(String name, String code) {
         // 0. 超级管理员，不允许创建
         if (RoleCodeEnum.isSuperAdmin(code)) {
@@ -63,6 +91,22 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
         role = roleMapper.selectByCode(code);
         if (role != null) {
             throw exception(ROLE_CODE_DUPLICATE, code);
+        }
+    }
+
+    /**
+     * 校验角色是否可以被更新
+     *
+     * @param id 角色编号
+     */
+    void validateRoleForUpdate(Long id) {
+        SystemRole role = roleMapper.selectById(id);
+        if (role == null) {
+            throw exception(ROLE_NOT_EXISTS);
+        }
+        // 内置角色，不允许删除
+        if (RoleTypeEnum.SYSTEM.getType().equals(role.getType())) {
+            throw exception(ROLE_CAN_NOT_UPDATE_SYSTEM_TYPE_ROLE);
         }
     }
 }

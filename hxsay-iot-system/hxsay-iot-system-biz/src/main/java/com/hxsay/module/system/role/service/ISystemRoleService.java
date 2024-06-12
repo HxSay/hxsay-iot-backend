@@ -3,6 +3,9 @@ package com.hxsay.module.system.role.service;
 import com.hxsay.module.system.role.role.dto.SystemRoleDto;
 import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.baomidou.mybatisplus.extension.service.IService;
+import com.hxsay.module.system.role.role.vo.SystemRoleVo;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.transaction.annotation.Transactional;
 
 /**
  * <p>
@@ -15,4 +18,11 @@ import com.baomidou.mybatisplus.extension.service.IService;
 public interface ISystemRoleService extends IService<SystemRole> {
 
     public Long createRole(SystemRoleDto dto);
+
+    void updateRole(SystemRoleDto reqVO);
+
+    SystemRoleVo getRole(Long id);
+
+    @Transactional(rollbackFor = Exception.class)
+    void deleteRole(Long id);
 }
