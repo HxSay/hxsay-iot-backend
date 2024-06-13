@@ -8,12 +8,12 @@ public class MPFastGenerator {
     private static final String AuthorName = "hxsay";
     private static final String output = "/Users/leiqinghua/Documents/src/HxSayIot/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system";
     private static final String packageName = "com.hxsay.module.system";
-    private static final String entityPackageName = "role";
+    private static final String entityPackageName = "post";
     private static final String mapperPackageName = "mapper";
     private static final String servicePackageName = "service";
     private static final String serviceImplPackageName = "service";
     private static final String mapperXMLPackageName = "mappers";
-    private static final String tableName = "system_role";
+    private static final String tableName = "system_user_post";
 
     public static void main(String[] args) {
         // 使用 FastAutoGenerator 快速配置代码生成器
