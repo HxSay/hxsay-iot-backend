@@ -4,9 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]岗位的Service层开发完毕">
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]岗位controller层新增完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/controller/SystemPostController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/controller/SystemPostController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/domain/entity/SystemPost.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/domain/entity/SystemPost.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/SystemPostMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/SystemPostMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/SystemPostMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/xml/SystemPostMapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user_post/mapper/SystemUserPostMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user_post/mapper/SystemUserPostMapper.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,8 +67,8 @@
       <recent name="$PROJECT_DIR$/hxsay-iot-common/src/main/resources" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/xml" />
+      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/mapper" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources" />
@@ -75,7 +78,7 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MPFastGenerator">
+  <component name="RunManager" selected="Spring Boot.SystemServiceApplication">
     <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="MPFastGenerator" />
       <module name="hxsay-iot-system-biz" />
@@ -92,8 +95,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MPFastGenerator" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
+        <item itemvalue="Application.MPFastGenerator" />
       </list>
     </recent_temporary>
   </component>
@@ -120,7 +123,7 @@
       <workItem from="1717461100386" duration="3629000" />
       <workItem from="1718245964825" duration="599000" />
       <workItem from="1718269663226" duration="1233000" />
-      <workItem from="1718344098911" duration="4195000" />
+      <workItem from="1718344098911" duration="4582000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -192,7 +195,14 @@
       <option name="project" value="LOCAL" />
       <updated>1718347920800</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="[feat]岗位controller层新增完成">
+      <created>1718350070043</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1718350070043</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -220,7 +230,8 @@
     <MESSAGE value="[feat]角色新增功能开发完成" />
     <MESSAGE value="[feat]用户-岗位关联功能开发模板代码生成完毕" />
     <MESSAGE value="[feat]岗位的Service层开发完毕" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]岗位的Service层开发完毕" />
+    <MESSAGE value="[feat]岗位controller层新增完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]岗位controller层新增完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
