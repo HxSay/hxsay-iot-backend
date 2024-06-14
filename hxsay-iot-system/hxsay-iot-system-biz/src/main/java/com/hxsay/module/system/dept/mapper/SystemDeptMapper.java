@@ -1,6 +1,6 @@
-package com.hxsay.module.system.mapper;
+package com.hxsay.module.system.dept.mapper;
 
-import com.hxsay.module.system.dept.SystemDept;
+import com.hxsay.module.system.dept.domain.entity.SystemDept;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**

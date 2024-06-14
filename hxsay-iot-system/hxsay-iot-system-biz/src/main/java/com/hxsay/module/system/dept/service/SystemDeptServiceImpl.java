@@ -1,8 +1,7 @@
-package com.hxsay.module.system.service;
+package com.hxsay.module.system.dept.service;
 
-import com.hxsay.module.system.dept.SystemDept;
-import com.hxsay.module.system.mapper.SystemDeptMapper;
-import com.hxsay.module.system.service.ISystemDeptService;
+import com.hxsay.module.system.dept.domain.entity.SystemDept;
+import com.hxsay.module.system.dept.mapper.SystemDeptMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 

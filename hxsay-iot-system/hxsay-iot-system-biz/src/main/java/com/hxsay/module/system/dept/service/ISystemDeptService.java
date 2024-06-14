@@ -1,6 +1,6 @@
-package com.hxsay.module.system.service;
+package com.hxsay.module.system.dept.service;
 
-import com.hxsay.module.system.dept.SystemDept;
+import com.hxsay.module.system.dept.domain.entity.SystemDept;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

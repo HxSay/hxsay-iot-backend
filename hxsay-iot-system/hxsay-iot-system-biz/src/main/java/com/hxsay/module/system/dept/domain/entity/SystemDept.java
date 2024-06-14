@@ -1,4 +1,4 @@
-package com.hxsay.module.system.dept;
+package com.hxsay.module.system.dept.domain.entity;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
