@@ -1,7 +1,7 @@
-package com.hxsay.module.system.post.service;
+package com.hxsay.module.system.user_post.service;
 
-import com.hxsay.module.system.post.domain.entity.SystemUserPost;
-import com.hxsay.module.system.post.mapper.SystemUserPostMapper;
+import com.hxsay.module.system.user_post.domain.entity.SystemUserPost;
+import com.hxsay.module.system.user_post.mapper.SystemUserPostMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 

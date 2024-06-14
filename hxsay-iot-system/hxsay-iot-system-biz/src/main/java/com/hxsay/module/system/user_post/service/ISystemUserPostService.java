@@ -1,6 +1,6 @@
-package com.hxsay.module.system.post.service;
+package com.hxsay.module.system.user_post.service;
 
-import com.hxsay.module.system.post.domain.entity.SystemUserPost;
+import com.hxsay.module.system.user_post.domain.entity.SystemUserPost;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

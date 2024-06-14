@@ -1,4 +1,4 @@
-package com.hxsay.module.system.post.domain.entity;
+package com.hxsay.module.system.user_post.domain.entity;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;

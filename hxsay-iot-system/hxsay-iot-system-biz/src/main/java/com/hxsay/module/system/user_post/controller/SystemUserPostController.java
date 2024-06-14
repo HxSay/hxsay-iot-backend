@@ -1,4 +1,4 @@
-package com.hxsay.module.system.post.controller;
+package com.hxsay.module.system.user_post.controller;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
