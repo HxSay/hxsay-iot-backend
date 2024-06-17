@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]部门模板代码生成完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/enums/DeptEnum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/domain/vo/DeptTreeVo.java" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]新增部门service层的所有接口的代码逻辑">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/ISystemDeptService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/ISystemDeptService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/SystemDeptServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/SystemDeptServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/controller/SystemDeptController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/controller/SystemDeptController.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -125,7 +122,7 @@
       <workItem from="1718269663226" duration="1233000" />
       <workItem from="1718344098911" duration="9333000" />
       <workItem from="1718608956301" duration="19000" />
-      <workItem from="1718627384694" duration="3020000" />
+      <workItem from="1718627384694" duration="3563000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -225,7 +222,14 @@
       <option name="project" value="LOCAL" />
       <updated>1718353503527</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="[feat]新增部门service层的所有接口的代码逻辑">
+      <created>1718632925989</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1718632925989</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -255,7 +259,8 @@
     <MESSAGE value="[feat]岗位的Service层开发完毕" />
     <MESSAGE value="[feat]岗位controller层新增完成" />
     <MESSAGE value="[feat]部门模板代码生成完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]部门模板代码生成完成" />
+    <MESSAGE value="[feat]新增部门service层的所有接口的代码逻辑" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]新增部门service层的所有接口的代码逻辑" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
