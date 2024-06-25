@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]用户-岗位关联关系开发完毕">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/dto/SystemDictDataDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/dto/SystemDictTypeDto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/vo/SystemDictDataVo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/vo/SystemDictTypeVo.java" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]系统模块，数据字典基础功能开发完毕">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/enums/MenuTypeEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/menu/menu/dto/SystemMenuDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/menu/menu/vo/SystemMenuVo.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" afterDir="false" />
     </list>
@@ -22,6 +21,7 @@
       <list>
         <option value="Interface" />
         <option value="Class" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -68,11 +68,11 @@
       <recent name="$PROJECT_DIR$/hxsay-iot-common/src/main/resources" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/menu/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/mapper/xml" />
-      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/xml" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.hxsay.module.system.dict.domain.dto" />
@@ -131,7 +131,7 @@
       <workItem from="1718627384694" duration="4109000" />
       <workItem from="1718677001618" duration="6217000" />
       <workItem from="1718799602794" duration="786000" />
-      <workItem from="1719284636566" duration="8140000" />
+      <workItem from="1719284636566" duration="12088000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -252,7 +252,14 @@
       <option name="project" value="LOCAL" />
       <updated>1718679998100</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="[feat]系统模块，数据字典基础功能开发完毕">
+      <created>1719301746224</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1719301746224</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -285,7 +292,8 @@
     <MESSAGE value="[feat]新增部门service层的所有接口的代码逻辑" />
     <MESSAGE value="[feat]完成controller层开发" />
     <MESSAGE value="[feat]用户-岗位关联关系开发完毕" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]用户-岗位关联关系开发完毕" />
+    <MESSAGE value="[feat]系统模块，数据字典基础功能开发完毕" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]系统模块，数据字典基础功能开发完毕" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
