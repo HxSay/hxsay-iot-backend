@@ -5,9 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]用户-岗位关联关系开发完毕">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/dto/SystemDictDataDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/dto/SystemDictTypeDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/vo/SystemDictDataVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/domain/vo/SystemDictTypeVo.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/mapper/SystemDeptMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/mapper/SystemDeptMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/xml/SystemUserPostMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/xml/SystemUserPostMapper.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -66,19 +68,20 @@
       <recent name="$PROJECT_DIR$/hxsay-iot-common/src/main/resources" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dict/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/mapper/xml" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper/xml" />
-      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/post/mapper" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.hxsay.module.system.dict.domain.dto" />
       <recent name="com.hxsay.module.system.user.controller" />
       <recent name="com.hxsay.module.system.post.domain.dto" />
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.SystemServiceApplication">
+  <component name="RunManager" selected="Application.MPFastGenerator">
     <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="MPFastGenerator" />
       <module name="hxsay-iot-system-biz" />
@@ -95,8 +98,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.MPFastGenerator" />
+        <item itemvalue="Spring Boot.SystemServiceApplication" />
       </list>
     </recent_temporary>
   </component>
@@ -128,6 +131,7 @@
       <workItem from="1718627384694" duration="4109000" />
       <workItem from="1718677001618" duration="6217000" />
       <workItem from="1718799602794" duration="786000" />
+      <workItem from="1719284636566" duration="8140000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
