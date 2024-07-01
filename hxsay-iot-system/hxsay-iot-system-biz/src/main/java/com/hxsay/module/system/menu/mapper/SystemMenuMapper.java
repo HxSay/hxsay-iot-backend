@@ -1,5 +1,6 @@
 package com.hxsay.module.system.menu.mapper;
 
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.hxsay.module.system.menu.menu.entity.SystemMenu;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
@@ -12,5 +13,16 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @since 2024-06-25
  */
 public interface SystemMenuMapper extends BaseMapper<SystemMenu> {
+    default SystemMenu selectByParentIdAndName(Long parentId,String name){
+        return selectOne(new LambdaQueryWrapper<SystemMenu>()
+                .eq(SystemMenu::getParentId,parentId)
+                .eq(SystemMenu::getName,name));
+    }
 
+    default Long selectCountByParentId(Long parentId){
+        return selectCount(
+          new LambdaQueryWrapper<SystemMenu>()
+                  .eq(SystemMenu::getParentId,parentId)
+        );
+    }
 }
