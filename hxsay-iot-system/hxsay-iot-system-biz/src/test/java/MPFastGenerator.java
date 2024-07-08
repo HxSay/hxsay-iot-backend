@@ -3,10 +3,10 @@ import com.baomidou.mybatisplus.generator.engine.FreemarkerTemplateEngine;
 
 public class MPFastGenerator {
     private static final String url ="jdbc:mysql://127.0.0.1:3306/hxsay-iot-system?serverTimezone=GMT%2B8";
-    private static final String username = "root";
-    private static final String password = "LQH@yyds404";
+    private static final String username = "xxx";
+    private static final String password = "xxxx";
     private static final String AuthorName = "hxsay";
-    private static final String output = "/Users/leiqinghua/Documents/src/HxSayIot/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/";
+    private static final String output = "/xxxx/Documents/src/HxSayIot/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/";
     private static final String packageName = "com.hxsay.module.system.menu";
     private static final String entityPackageName = "menu";
     private static final String mapperPackageName = "mapper";
