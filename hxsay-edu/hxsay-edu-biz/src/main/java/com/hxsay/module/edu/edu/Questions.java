@@ -1,0 +1,64 @@
+package com.hxsay.module.edu.edu;
+
+import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.TableId;
+import com.baomidou.mybatisplus.annotation.TableName;
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import lombok.Getter;
+import lombok.Setter;
+
+/**
+ * <p>
+ * 
+ * </p>
+ *
+ * @author hxsay
+ * @since 2024-11-01
+ */
+@Getter
+@Setter
+@TableName("questions")
+public class Questions implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    @TableId("id")
+    private Long id;
+
+    @TableField("question")
+    private String question;
+
+    @TableField("options")
+    private String options;
+
+    @TableField("ans")
+    private String ans;
+
+    /**
+     * 题目类型	0 - 选择题	1 - 填空题	2 - 问答题
+     */
+    @TableField("question_type")
+    private Byte questionType;
+
+    @TableField("img_url")
+    private String imgUrl;
+
+    @TableField("code")
+    private String code;
+
+    @TableField("create_by")
+    private String createBy;
+
+    @TableField("create_time")
+    private LocalDateTime createTime;
+
+    @TableField("update_by")
+    private String updateBy;
+
+    @TableField("update_time")
+    private LocalDateTime updateTime;
+
+    @TableField("deleted")
+    private String deleted;
+}

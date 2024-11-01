@@ -30,6 +30,9 @@
     <module>hxsay-iot-dependencies</module>
     <module>hxsay-iot-system</module>
     <module>hxsay-iot-common</module>
+      <module>hxsay-edu</module>
+      <module>hxsay-edu/hxsay-edu-api</module>
+      <module>hxsay-edu/hxsay-edu-biz</module>
   </modules>
 
   <dependencyManagement>

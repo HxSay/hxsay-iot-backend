@@ -2,18 +2,18 @@ import com.baomidou.mybatisplus.generator.FastAutoGenerator;
 import com.baomidou.mybatisplus.generator.engine.FreemarkerTemplateEngine;
 
 public class MPFastGenerator {
-    private static final String url ="jdbc:mysql://127.0.0.1:3306/hxsay-iot-system?serverTimezone=GMT%2B8";
-    private static final String username = "xxx";
-    private static final String password = "xxxx";
+    private static final String url ="jdbc:mysql://127.0.0.1:3306/hxsay-edu?serverTimezone=GMT%2B8";
+    private static final String username = "root";
+    private static final String password = "root";
     private static final String AuthorName = "hxsay";
-    private static final String output = "/xxxx/Documents/src/HxSayIot/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/";
-    private static final String packageName = "com.hxsay.module.system.menu";
-    private static final String entityPackageName = "menu";
+    private static final String output = "D:\\src\\hxsay-iot-backend\\hxsay-edu\\hxsay-edu-biz\\src\\main\\java";
+    private static final String packageName = "com.hxsay.module.edu";
+    private static final String entityPackageName = "edu";
     private static final String mapperPackageName = "mapper";
     private static final String servicePackageName = "service";
     private static final String serviceImplPackageName = "service";
     private static final String mapperXMLPackageName = "mappers";
-    private static final String tableName = "system_menu";
+    private static final String tableName = "questions";
 
     public static void main(String[] args) {
         // 使用 FastAutoGenerator 快速配置代码生成器

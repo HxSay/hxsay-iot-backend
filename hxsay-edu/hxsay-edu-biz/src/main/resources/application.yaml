@@ -1,0 +1,26 @@
+
+spring:
+  # 解决swagger3和spring boot 3.0的兼容性问题
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  main:
+    allow-circular-references: true # 允许循环依赖，因为项目是三层架构，无法避免这个情况。
+    allow-bean-definition-overriding: true # 允许 Bean 覆盖，例如说 Feign 等会存在重复定义的服务
+  profiles:
+    active: dev
+
+## swagger3.0相关配置
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+
+server:
+  port: 48080
+
+#mybatis-plus:
+#  mapper-locations: classpath:com/hxsay/module/system/user/mapper/xml/*.xml
+#  type-aliases-package: com.hxsay.module.system.user.domain.entity
+
