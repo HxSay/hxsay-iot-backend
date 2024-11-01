@@ -1,6 +1,6 @@
 package com.hxsay.module.edu.mapper;
 
-import com.hxsay.module.edu.edu.Categories;
+import com.hxsay.module.edu.domain.Categories;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
 

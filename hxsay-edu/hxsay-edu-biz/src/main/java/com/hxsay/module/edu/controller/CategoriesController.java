@@ -1,6 +1,6 @@
 package com.hxsay.module.edu.controller;
 
-import com.hxsay.module.edu.edu.Categories;
+import com.hxsay.module.edu.domain.Categories;
 import com.hxsay.module.edu.service.ICategoriesService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.Operation;

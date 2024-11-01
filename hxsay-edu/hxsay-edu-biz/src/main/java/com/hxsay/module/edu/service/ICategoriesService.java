@@ -1,6 +1,6 @@
 package com.hxsay.module.edu.service;
 
-import com.hxsay.module.edu.edu.Categories;
+import com.hxsay.module.edu.domain.Categories;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

@@ -4,33 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]系统模块，数据字典基础功能开发完毕">
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/src/main/webapp/index.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/EduServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application-dev.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/logback-spring.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/webapp/index.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/5985a974-4408-4fb5-9999-6e6c218548c8.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]考试系统的curd模块开发完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/dto/QuestionsDto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/CategoriesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/CategoriesController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/QuestionsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/QuestionsController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/edu/Categories.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Categories.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/edu/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/CategoriesMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/CategoriesMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/QuestionsMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/QuestionsMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/CategoriesServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/CategoriesServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/ICategoriesService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/ICategoriesService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/IQuestionsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/IQuestionsService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -211,7 +197,7 @@
       <workItem from="1718677001618" duration="6217000" />
       <workItem from="1718799602794" duration="786000" />
       <workItem from="1719284636566" duration="12088000" />
-      <workItem from="1730429363463" duration="6789000" />
+      <workItem from="1730429363463" duration="11091000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -339,7 +325,14 @@
       <option name="project" value="LOCAL" />
       <updated>1719301746224</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="[feat]考试系统的curd模块开发完成">
+      <created>1730444012292</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1730444012292</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -373,7 +366,8 @@
     <MESSAGE value="[feat]完成controller层开发" />
     <MESSAGE value="[feat]用户-岗位关联关系开发完毕" />
     <MESSAGE value="[feat]系统模块，数据字典基础功能开发完毕" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]系统模块，数据字典基础功能开发完毕" />
+    <MESSAGE value="[feat]考试系统的curd模块开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]考试系统的curd模块开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

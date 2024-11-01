@@ -1,6 +1,7 @@
 package com.hxsay.module.edu.controller;
 
-import com.hxsay.module.edu.edu.Questions;
+import com.hxsay.module.edu.domain.Questions;
+import com.hxsay.module.edu.domain.dto.QuestionsDto;
 import com.hxsay.module.edu.service.IQuestionsService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.Operation;
@@ -25,8 +26,8 @@ public class QuestionsController {
     @Operation(summary = "保存题目", description = "保存一个新的题目")
     @ApiResponse(responseCode = "200", description = "成功保存题目", content = @Content(mediaType = "application/json", schema = @Schema(implementation = Questions.class)))
     @PostMapping("/save")
-    public CommonResult<Boolean> save(@Parameter(description = "题目对象") @RequestBody Questions question) {
-        return CommonResult.success(questionsService.save(question));
+    public CommonResult<Boolean> save(@Parameter(description = "题目对象") @RequestBody QuestionsDto dto) {
+        return CommonResult.success(questionsService.saveQuestions(dto));
     }
 
     @Operation(summary = "更新题目", description = "更新一个已存在的题目")

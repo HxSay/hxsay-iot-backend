@@ -1,4 +1,4 @@
-package com.hxsay.module.edu.edu;
+package com.hxsay.module.edu.domain;
 
 import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
