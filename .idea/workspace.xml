@@ -4,19 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]考试系统的curd模块开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/dto/QuestionsDto.java" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]前端最基础的UI开发完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-edu/deploy.sh" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/CategoriesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/CategoriesController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/QuestionsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/QuestionsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/edu/Categories.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Categories.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/edu/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/CategoriesMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/CategoriesMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/QuestionsMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/mapper/QuestionsMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/CategoriesServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/CategoriesServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/ICategoriesService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/ICategoriesService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/IQuestionsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/IQuestionsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-api/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,32 +44,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "jdk.selected.JAVA_MODULE": "17",
-    "last_opened_file_path": "D:/src/hxsay-iot-backend/hxsay-edu/hxsay-edu-biz/src/main",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.21802938",
-    "settings.editor.selected.configurable": "configurable.group.language",
-    "spring.configuration.checksum": "ab8826b8f5214ae404c1831a2abb15a4",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/src/hxsay-iot-backend/hxsay-edu/hxsay-edu-biz/src/main&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.21802938&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.language&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;ab8826b8f5214ae404c1831a2abb15a4&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\src\hxsay-iot-backend\hxsay-edu\hxsay-edu-biz\src\main" />
@@ -100,7 +93,7 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.EduServiceApplication (1)">
+  <component name="RunManager" selected="Spring Boot.EduServiceApplication ">
     <configuration name="MPFastGenerator (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="MPFastGenerator" />
       <module name="hxsay-edu-biz" />
@@ -108,15 +101,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="MPFastGenerator" />
+    <configuration name="EduServiceApplication " type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
+      <option name="ACTIVE_PROFILES" />
       <module name="hxsay-iot-system-biz" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="EduServiceApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="hxsay-edu-biz" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
       <extension name="coverage">
         <pattern>
@@ -128,15 +115,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="EduServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="hxsay-edu-biz" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.moudule.edu.EduServiceApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.hxsay.moudule.edu.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
+    <configuration name="EduServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="hxsay-iot-system-biz (1)" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -153,18 +134,15 @@
     </configuration>
     <list>
       <item itemvalue="Application.MPFastGenerator (1)" />
-      <item itemvalue="Application.MPFastGenerator" />
       <item itemvalue="Spring Boot.EduServiceApplication" />
-      <item itemvalue="Spring Boot.EduServiceApplication (1)" />
+      <item itemvalue="Spring Boot.EduServiceApplication " />
       <item itemvalue="Spring Boot.SystemServiceApplication" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.EduServiceApplication (1)" />
-        <item itemvalue="Spring Boot.EduServiceApplication" />
+        <item itemvalue="Spring Boot.EduServiceApplication " />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.MPFastGenerator (1)" />
-        <item itemvalue="Application.MPFastGenerator" />
       </list>
     </recent_temporary>
   </component>

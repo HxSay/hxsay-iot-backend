@@ -10,7 +10,7 @@
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
-    <artifactId>hxsay-iot-system-biz</artifactId>
+    <artifactId>hxsay-edu-biz</artifactId>
     <packaging>jar</packaging>
     <name>hxsay-edu-biz</name>
     <url>http://maven.apache.org</url>
@@ -127,6 +127,25 @@
                     <include>**/*.yaml</include>
                 </includes>
             </resource>
+
         </resources>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>${spring.boot.version}</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <mainClass>com.hxsay.module.edu.EduServiceApplication</mainClass>
+                    <outputDirectory>${project.build.directory}</outputDirectory>
+                </configuration>
+            </plugin>
+        </plugins>
     </build>
 </project>
