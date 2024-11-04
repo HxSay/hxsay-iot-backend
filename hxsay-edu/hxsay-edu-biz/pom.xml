@@ -141,10 +141,6 @@
                         </goals>
                     </execution>
                 </executions>
-                <configuration>
-                    <mainClass>com.hxsay.module.edu.EduServiceApplication</mainClass>
-                    <outputDirectory>${project.build.directory}</outputDirectory>
-                </configuration>
             </plugin>
         </plugins>
     </build>

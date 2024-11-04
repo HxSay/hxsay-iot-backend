@@ -30,9 +30,7 @@
     <module>hxsay-iot-dependencies</module>
     <module>hxsay-iot-system</module>
     <module>hxsay-iot-common</module>
-      <module>hxsay-edu</module>
-      <module>hxsay-edu/hxsay-edu-api</module>
-      <module>hxsay-edu/hxsay-edu-biz</module>
+    <module>hxsay-edu</module>
   </modules>
 
   <dependencyManagement>
@@ -47,21 +45,34 @@
     </dependencies>
   </dependencyManagement>
 
-  <build>
-    <finalName>HxSayIot</finalName>
-  </build>
-
   <!-- 使用 huawei / aliyun 的 Maven 源，提升下载速度 -->
   <repositories>
-<!--    <repository>-->
-<!--      <id>huaweicloud</id>-->
-<!--      <name>huawei</name>-->
-<!--      <url>https://mirrors.huaweicloud.com/repository/maven/</url>-->
-<!--    </repository>-->
+    <repository>
+      <id>huaweicloud</id>
+      <name>huawei</name>
+      <url>https://mirrors.huaweicloud.com/repository/maven/</url>
+    </repository>
     <repository>
       <id>aliyunmaven</id>
       <name>aliyun</name>
       <url>https://maven.aliyun.com/repository/public</url>
+    </repository>
+
+    <repository>
+      <id>spring-milestones</id>
+      <name>Spring Milestones</name>
+      <url>https://repo.spring.io/milestone</url>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    <repository>
+      <id>spring-snapshots</id>
+      <name>Spring Snapshots</name>
+      <url>https://repo.spring.io/snapshot</url>
+      <releases>
+        <enabled>false</enabled>
+      </releases>
     </repository>
   </repositories>
 </project>

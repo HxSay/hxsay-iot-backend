@@ -9,8 +9,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>hxsay-iot-common</artifactId>
     <packaging>jar</packaging>
-    <name>hxsay-iot-common Maven Webapp</name>
-    <url>http://maven.apache.org</url>
+    <name>hxsay-iot-common</name>
 
     <dependencies>
 

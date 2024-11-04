@@ -16,4 +16,9 @@
         <maven.compiler.target>17</maven.compiler.target>
     </properties>
 
+    <modules>
+        <module>hxsay-edu-api</module>
+        <module>hxsay-edu-biz</module>
+    </modules>
+
 </project>
