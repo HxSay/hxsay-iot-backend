@@ -1,0 +1,17 @@
+@echo off
+echo "---deploy start---"
+
+rem 传输文件到远程服务器
+pscp -r D:\ctcs-tools-cloud\crsc-module-unitool-core\crsc-module-unitool-core-biz\target\crsc-module-unitool-core-biz.jar root@10.2.54.30:/root/web/crsc-unitool
+
+echo "---scp finish---"
+
+rem 检查并移除已存在的容器
+plink root@10.2.54.30 "if [ $(docker ps -aq --filter name=crsc-unitool-core) ]; then docker rm -f crsc-unitool-core; fi"
+
+echo "---docker remove success---"
+
+rem 启动新的 Docker 容器
+plink root@10.2.54.30 "docker run -d --name crsc-unitool-core --restart=always -v /root/web/crsc-unitool/crsc-module-unitool-core-biz.jar:/app/app.jar -p 48099:48099 meddream/jdk17 java -Dfile.encoding=GBK -jar /app/app.jar"
+
+echo "---finish!---"

@@ -5,10 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]打包问题解决,解决${reversion}无法识别的问题">
-      <change afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-edu/deploy.bat" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-edu/deploy.sh" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/deploy.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/dto/QuestionsDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/dto/QuestionsDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application-chengdu.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application-chengdu.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/bootstrap.yaml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,7 +64,7 @@
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.21802938&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.language&quot;,
-    &quot;spring.configuration.checksum&quot;: &quot;ecb7704034d701c8a4eaaaf68bc1e758&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;445b6896afc5bc9e212dab43ef057bcb&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
   &quot;keyToStringList&quot;: {
@@ -101,16 +105,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="EduServiceApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="hxsay-edu-biz" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="EduServiceApplication " type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
       <option name="ACTIVE_PROFILES" />
-      <module name="hxsay-iot-system-biz" />
+      <module name="hxsay-edu-biz" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
       <extension name="coverage">
         <pattern>
@@ -118,13 +115,6 @@
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="EduServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="hxsay-iot-system-biz (1)" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -141,8 +131,6 @@
     </configuration>
     <list>
       <item itemvalue="Application.MPFastGenerator (1)" />
-      <item itemvalue="Spring Boot.EduServiceApplication" />
-      <item itemvalue="Spring Boot.EduServiceApplication (1)" />
       <item itemvalue="Spring Boot.EduServiceApplication " />
       <item itemvalue="Spring Boot.SystemServiceApplication" />
     </list>
@@ -187,6 +175,11 @@
       <workItem from="1730708138236" duration="3904000" />
       <workItem from="1730712111465" duration="356000" />
       <workItem from="1730712495152" duration="2247000" />
+      <workItem from="1730787851340" duration="467000" />
+      <workItem from="1730788359816" duration="2060000" />
+      <workItem from="1730853396952" duration="691000" />
+      <workItem from="1730861939634" duration="162000" />
+      <workItem from="1730862272298" duration="1830000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -394,6 +387,11 @@
           <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java</url>
           <line>29</line>
           <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="8" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

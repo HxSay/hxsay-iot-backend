@@ -24,9 +24,6 @@ public class QuestionsServiceImpl extends ServiceImpl<QuestionsMapper, Questions
     @Override
     public boolean saveQuestions(QuestionsDto dto) {
         Questions questions = HxBeanUtils.safeCopyBean(dto, Questions.class);
-        if(dto.getOptionList()!=null) {
-            questions.setOptions(dto.getOptionList().toString());
-        }
         return questionsMapper.insert(questions) > 0;
     }
 }

@@ -7,5 +7,4 @@ import java.util.List;
 
 @Data
 public class QuestionsDto extends Questions {
-    private List<String> optionList;
 }

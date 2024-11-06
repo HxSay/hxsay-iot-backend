@@ -29,8 +29,17 @@ public class Questions implements Serializable {
     @TableField("question")
     private String question;
 
-    @TableField("options")
-    private String options;
+    @TableField("optionA")
+    private String optionA;
+
+    @TableField("optionB")
+    private String optionB;
+
+    @TableField("optionC")
+    private String optionC;
+
+    @TableField("optionD")
+    private String optionD;
 
     @TableField("ans")
     private String ans;
