@@ -6,9 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]选择题提交测试成功">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/deploy.bat" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/deploy.bat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Categories.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Categories.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -179,7 +178,7 @@
       <workItem from="1730946395271" duration="2537000" />
       <workItem from="1730950053798" duration="1000" />
       <workItem from="1732173224355" duration="2000" />
-      <workItem from="1734501679760" duration="1120000" />
+      <workItem from="1734501679760" duration="2569000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -342,7 +341,14 @@
       <option name="project" value="LOCAL" />
       <updated>1730864197103</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="[feat]选择题提交测试成功">
+      <created>1734502953880</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1734502953880</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

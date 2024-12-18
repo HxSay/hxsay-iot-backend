@@ -72,9 +72,9 @@ public class Questions implements Serializable {
     private String deleted;
 
     private String label;
-    private String year;
+    private LocalDateTime year;
     private String subject;
     private String major;
-    private String group;
+    private String companyGroup;
 
 }
