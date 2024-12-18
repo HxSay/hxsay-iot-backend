@@ -12,6 +12,6 @@ plink root@192.168.0.119 "if [ $(docker ps -aq --filter name=hxsay-edu) ]; then 
 echo "---docker remove success---"
 
 rem 启动新的 Docker 容器
-plink root@192.168.0.119 "docker run -d --name hxsay-edu --restart=always -v /root/web/hxsay/hxsay-edu-biz-1.0.0-snapshot.jar:/app/app.jar -p 18098:48080 meddream/jdk17 java -Dfile.encoding=UTF-8 -jar /app/app.jar"
+plink root@192.168.0.119 "docker run -d --name hxsay-edu --restart=always -v /root/web/hxsay/hxsay-edu-biz-1.0.0-snapshot.jar:/app/app.jar -p 28098:48080 meddream/jdk17 java -Dfile.encoding=UTF-8 -jar /app/app.jar"
 
 echo "---finish!---"

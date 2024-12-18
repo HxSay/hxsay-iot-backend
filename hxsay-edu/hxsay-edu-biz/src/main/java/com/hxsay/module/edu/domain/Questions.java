@@ -70,4 +70,11 @@ public class Questions implements Serializable {
 
     @TableField("deleted")
     private String deleted;
+
+    private String label;
+    private String year;
+    private String subject;
+    private String major;
+    private String group;
+
 }

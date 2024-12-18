@@ -56,4 +56,6 @@ public class Categories implements Serializable {
 
     @TableField("deleted")
     private String deleted;
+
+    private String categoriePath;
 }
