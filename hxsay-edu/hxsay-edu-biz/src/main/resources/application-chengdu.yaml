@@ -3,7 +3,7 @@ spring:
   # 数据源配置项,这里我们先配置单数据源，后面等需要配置多数据源的时候再配置
   datasource:
     type: com.alibaba.druid.pool.DruidDataSource
-    url: jdbc:mysql://192.168.0.119:13306/hxsay-edu?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Hongkong
+    url: jdbc:mysql://172.168.41.210:13306/hxsay-edu?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Hongkong
     username: root
     password: crsc@123
     driver-class-name: com.mysql.cj.jdbc.Driver
