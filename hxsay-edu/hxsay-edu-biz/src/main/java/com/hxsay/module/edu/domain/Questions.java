@@ -80,6 +80,6 @@ public class Questions implements Serializable {
     private String major;
     private String companyGroup;
     @TableField("parent_id")
-    private Long parentId;
+    private Long parentId=-1L;
 
 }
