@@ -79,6 +79,7 @@ public class Questions implements Serializable {
     private String subject;
     private String major;
     private String companyGroup;
+    @TableField("parent_id")
     private Long parentId;
 
 }
