@@ -26,7 +26,7 @@ public class QuestionsController {
     @Operation(summary = "保存题目", description = "保存一个新的题目")
     @ApiResponse(responseCode = "200", description = "成功保存题目", content = @Content(mediaType = "application/json", schema = @Schema(implementation = Questions.class)))
     @PostMapping("/save")
-    public CommonResult<Boolean> save(@Parameter(description = "题目对象") @RequestBody QuestionsDto dto) {
+    public CommonResult<Boolean> save(@Parameter(description = "题目对象") @RequestBody Questions dto) {
         return CommonResult.success(questionsService.saveQuestions(dto));
     }
 

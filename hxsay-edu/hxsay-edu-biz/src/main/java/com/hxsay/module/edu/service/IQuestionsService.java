@@ -15,5 +15,5 @@ import com.hxsay.module.edu.domain.dto.QuestionsDto;
 public interface IQuestionsService extends IService<Questions> {
 
     //新增
-    public boolean saveQuestions(QuestionsDto questions);
+    public boolean saveQuestions(Questions questions);
 }
