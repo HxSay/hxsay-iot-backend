@@ -8,6 +8,7 @@ import java.time.LocalDateTime;
 
 import lombok.Data;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
 
 /**
@@ -18,8 +19,7 @@ import lombok.Setter;
  * @author hxsay
  * @since 2024-11-01
  */
-@Getter
-@Setter
+
 @TableName("questions")
 @Data
 public class Questions implements Serializable {
@@ -80,6 +80,9 @@ public class Questions implements Serializable {
     private String major;
     private String companyGroup;
     @TableField("parent_id")
-    private Long parentId=-1L;
+    @NonNull
+    private String parentId;
+    @NonNull
+    private String explanation;
 
 }

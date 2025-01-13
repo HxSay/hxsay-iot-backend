@@ -1,7 +1,6 @@
 package com.hxsay.module.edu.controller;
 
 import com.hxsay.module.edu.domain.Questions;
-import com.hxsay.module.edu.domain.dto.QuestionsDto;
 import com.hxsay.module.edu.service.IQuestionsService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.Operation;

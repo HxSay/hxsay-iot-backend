@@ -1,10 +1,8 @@
 package com.hxsay.module.edu.service;
 
 import com.hxsay.module.edu.domain.Questions;
-import com.hxsay.module.edu.domain.dto.QuestionsDto;
 import com.hxsay.module.edu.mapper.QuestionsMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

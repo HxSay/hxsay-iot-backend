@@ -2,7 +2,6 @@ package com.hxsay.module.edu.service;
 
 import com.hxsay.module.edu.domain.Questions;
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.hxsay.module.edu.domain.dto.QuestionsDto;
 
 /**
  * <p>
