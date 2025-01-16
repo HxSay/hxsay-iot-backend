@@ -6,7 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]选择题提交测试成功">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Questions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Group.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/Group.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/login/controller/LoginController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/login/service/ILoginService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/login/service/impl/LoginServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/test/java/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/utils/MPFastGenerator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,6 +103,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="com.hxsay.module.edu.utils.MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hxsay.module.edu.utils.MPFastGenerator" />
+      <module name="hxsay-iot-system-biz" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="EduServiceApplication " type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
       <option name="ACTIVE_PROFILES" />
       <module name="hxsay-edu-biz" />
@@ -124,12 +135,14 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       <item itemvalue="Application.MPFastGenerator (1)" />
       <item itemvalue="Spring Boot.EduServiceApplication " />
       <item itemvalue="Spring Boot.SystemServiceApplication" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
         <item itemvalue="Spring Boot.EduServiceApplication " />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.MPFastGenerator (1)" />
@@ -190,6 +203,10 @@
       <workItem from="1736301863567" duration="1839000" />
       <workItem from="1736382750050" duration="593000" />
       <workItem from="1736383415288" duration="15000" />
+      <workItem from="1736746791614" duration="874000" />
+      <workItem from="1736760940609" duration="43000" />
+      <workItem from="1736923278988" duration="1255000" />
+      <workItem from="1736987390124" duration="1654000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -408,7 +425,14 @@
       <option name="project" value="LOCAL" />
       <updated>1735614779608</updated>
     </task>
-    <option name="localTasksCounter" value="32" />
+    <task id="LOCAL-00032" summary="[feat]选择题提交测试成功">
+      <created>1736746857736</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1736746857736</updated>
+    </task>
+    <option name="localTasksCounter" value="33" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -463,13 +487,8 @@
           <option name="timeStamp" value="5" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/QuestionsController.java</url>
-          <line>29</line>
-          <option name="timeStamp" value="8" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java</url>
-          <line>25</line>
+          <line>23</line>
           <option name="timeStamp" value="10" />
         </line-breakpoint>
       </breakpoints>
