@@ -1,6 +1,6 @@
 package com.hxsay.module.edu.service;
 
-import com.hxsay.module.edu.domain.Group;
+import com.hxsay.module.edu.domain.TblGroup;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @author hxsay
  * @since 2025-01-16
  */
-public interface IGroupService extends IService<Group> {
+public interface IGroupService extends IService<TblGroup> {
 
 }

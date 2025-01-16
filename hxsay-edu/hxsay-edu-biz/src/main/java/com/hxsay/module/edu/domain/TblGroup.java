@@ -18,8 +18,8 @@ import lombok.Setter;
  */
 @Getter
 @Setter
-@TableName("group")
-public class Group implements Serializable {
+@TableName("tbl_group")
+public class TblGroup implements Serializable {
 
     private static final long serialVersionUID = 1L;
 

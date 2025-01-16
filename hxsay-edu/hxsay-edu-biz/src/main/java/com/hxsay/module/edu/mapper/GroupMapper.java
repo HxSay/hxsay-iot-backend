@@ -1,7 +1,8 @@
 package com.hxsay.module.edu.mapper;
 
-import com.hxsay.module.edu.domain.Group;
+import com.hxsay.module.edu.domain.TblGroup;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import org.apache.ibatis.annotations.Mapper;
 
 /**
  * <p>
@@ -11,6 +12,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @author hxsay
  * @since 2025-01-16
  */
-public interface GroupMapper extends BaseMapper<Group> {
+@Mapper
+public interface GroupMapper extends BaseMapper<TblGroup> {
 
 }
