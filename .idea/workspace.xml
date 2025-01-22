@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]新增group相关接口的开发">
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]央企集团增删改查开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/GroupController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/GroupController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/TblGroup.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/domain/TblGroup.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/utils/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/utils/MPFastGenerator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,8 +93,10 @@
   </component>
   <component name="RunManager" selected="Spring Boot.EduServiceApplication">
     <configuration name="com.hxsay.module.edu.utils.MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
       <option name="MAIN_CLASS_NAME" value="com.hxsay.module.edu.utils.MPFastGenerator" />
-      <module name="hxsay-iot-system-biz" />
+      <module name="hxsay-edu-biz" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -138,8 +138,8 @@
     <recent_temporary>
       <list>
         <item itemvalue="Spring Boot.EduServiceApplication" />
-        <item itemvalue="Spring Boot.EduServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
+        <item itemvalue="Spring Boot.EduServiceApplication" />
       </list>
     </recent_temporary>
   </component>
@@ -205,7 +205,7 @@
       <workItem from="1737014758376" duration="1778000" />
       <workItem from="1737428074772" duration="6071000" />
       <workItem from="1737506466300" duration="579000" />
-      <workItem from="1737513455657" duration="5583000" />
+      <workItem from="1737513455657" duration="9402000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -452,7 +452,14 @@
       <option name="project" value="LOCAL" />
       <updated>1737018291881</updated>
     </task>
-    <option name="localTasksCounter" value="36" />
+    <task id="LOCAL-00036" summary="[feat]央企集团增删改查开发完成">
+      <created>1737530448591</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1737530448591</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -492,7 +499,8 @@
     <MESSAGE value="[feat]打包问题解决,解决${reversion}无法识别的问题" />
     <MESSAGE value="[feat]选择题提交测试成功" />
     <MESSAGE value="[feat]新增group相关接口的开发" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]新增group相关接口的开发" />
+    <MESSAGE value="[feat]央企集团增删改查开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]央企集团增删改查开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -516,6 +524,11 @@
           <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/GroupController.java</url>
           <line>49</line>
           <option name="timeStamp" value="13" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/TblPaperController.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="18" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
