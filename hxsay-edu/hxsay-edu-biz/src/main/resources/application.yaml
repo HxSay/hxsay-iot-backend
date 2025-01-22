@@ -20,7 +20,8 @@ springdoc:
 server:
   port: 48080
 
-#mybatis-plus:
-#  mapper-locations: classpath:com/hxsay/module/system/user/mapper/xml/*.xml
-#  type-aliases-package: com.hxsay.module.system.user.domain.entity
+mybatis-plus:
+  globalConfig:
+    ddbConfig:
+      id-type: auto
 
