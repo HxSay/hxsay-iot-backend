@@ -46,34 +46,25 @@ public class Questions implements Serializable {
 
     @TableField("ans")
     private String ans;
-
     /**
      * 题目类型	0 - 选择题	1 - 填空题	2 - 问答题
      */
     @TableField("question_type")
     private Byte questionType;
-
     @TableField("img_url")
     private String imgUrl;
-
     @TableField("code")
     private String code;
-
     @TableField("create_by")
     private String createBy;
-
     @TableField("create_time")
     private LocalDateTime createTime;
-
     @TableField("update_by")
     private String updateBy;
-
     @TableField("update_time")
     private LocalDateTime updateTime;
-
     @TableField("deleted")
     private String deleted;
-
     private String label;
     private LocalDateTime year;
     private String subject;
@@ -84,5 +75,6 @@ public class Questions implements Serializable {
     private String parentId;
     @NonNull
     private String explanation;
+    private Long paperId;
 
 }
