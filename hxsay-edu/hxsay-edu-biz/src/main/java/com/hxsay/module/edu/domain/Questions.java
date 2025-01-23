@@ -76,5 +76,6 @@ public class Questions implements Serializable {
     @NonNull
     private String explanation;
     private Long paperId;
+    private Long orderId;
 
 }
