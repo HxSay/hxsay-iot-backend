@@ -1,6 +1,7 @@
 package com.hxsay.module.system.user.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
+import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.user.domain.dto.UserDto;
 import com.hxsay.module.system.user.domain.entity.User;
 import com.hxsay.module.system.user.domain.vo.UserVo;
@@ -19,4 +20,7 @@ public interface IUserServie extends IService<User> {
     void deleteUser(@Param("id") Long id);
     void updateUser(@RequestBody UserDetails reqDto);
     User getUser(Long id);
+    User findByUsername(String userName);
+    // 新增的注册方法
+    User register(RegisterDTO dto);
 }
