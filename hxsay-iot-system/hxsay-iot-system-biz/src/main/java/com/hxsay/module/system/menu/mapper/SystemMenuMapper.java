@@ -3,6 +3,7 @@ package com.hxsay.module.system.menu.mapper;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.hxsay.module.system.menu.menu.entity.SystemMenu;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import org.apache.ibatis.annotations.Mapper;
 
 /**
  * <p>
@@ -12,6 +13,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @author hxsay
  * @since 2024-06-25
  */
+@Mapper
 public interface SystemMenuMapper extends BaseMapper<SystemMenu> {
     default SystemMenu selectByParentIdAndName(Long parentId,String name){
         return selectOne(new LambdaQueryWrapper<SystemMenu>()
