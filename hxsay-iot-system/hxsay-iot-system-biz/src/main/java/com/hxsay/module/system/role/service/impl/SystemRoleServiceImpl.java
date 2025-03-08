@@ -14,7 +14,6 @@ import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.util.StringUtils;
 
 import static hxsay.iot.common.exception.enums.ErrorCodeConstants.*;
 import static hxsay.iot.common.exception.util.ServiceExceptionUtil.exception;
@@ -84,9 +83,9 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
             throw exception(ROLE_NAME_DUPLICATE, name);
         }
         // 2. 是否存在相同编码的角色
-        if (!StringUtils.hasText(code)) {
-            return;
-        }
+//        if (!StringUtils.hasText(code)) {
+//            return;
+//        }
         // 该 code 编码被其它角色所使用
         role = roleMapper.selectByCode(code);
         if (role != null) {

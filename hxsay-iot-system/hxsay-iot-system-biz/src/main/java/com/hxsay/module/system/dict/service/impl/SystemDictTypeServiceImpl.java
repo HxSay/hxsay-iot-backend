@@ -13,7 +13,6 @@ import hxsay.iot.common.exception.util.ServiceExceptionUtil;
 import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import org.springframework.util.StringUtils;
 
 /**
  * <p>
@@ -88,9 +87,6 @@ public class SystemDictTypeServiceImpl extends ServiceImpl<SystemDictTypeMapper,
     }
 
     private void validDictTypeUnique(Long id,String type){
-        if(!StringUtils.hasText(type)){
-            return;
-        }
         SystemDictType dictType = dictTypeMapper.selectById(id);
         if(dictType == null) return;
         if(id == null){

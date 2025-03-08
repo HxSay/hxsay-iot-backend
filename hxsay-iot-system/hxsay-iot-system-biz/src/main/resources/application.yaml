@@ -7,13 +7,14 @@ spring:
   main:
     allow-circular-references: true # 允许循环依赖，因为项目是三层架构，无法避免这个情况。
     allow-bean-definition-overriding: true # 允许 Bean 覆盖，例如说 Feign 等会存在重复定义的服务
+    web-application-type: servlet
   profiles:
     active: dev
-  redis:
-    host: 127.0.0.1
-    port: 6379
-    password: yourpassword # 如果 Redis 有密码，需要填写
-    database: 0
+#  redis:
+#    host: 127.0.0.1
+#    port: 6379
+#    password: yourpassword # 如果 Redis 有密码，需要填写
+#    database: 0
 
 ## sa-token相关配置
 sa-token:
@@ -36,3 +37,9 @@ server:
 #  mapper-locations: classpath:com/hxsay/module/system/user/mapper/xml/*.xml
 #  type-aliases-package: com.hxsay.module.system.user.domain.entity
 
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml  # 如果有 XML 文件，指定 Mapper XML 文件的位置
+  type-aliases-package: com.hxsay.module.system.dept.entity  # 指定实体类的包路径
+# application.properties
+#debug: true

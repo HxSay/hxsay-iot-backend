@@ -2,6 +2,7 @@ package com.hxsay.module.system.auth.controller;
 
 import cn.dev33.satoken.stp.SaTokenInfo;
 import cn.dev33.satoken.stp.StpUtil;
+import com.baomidou.mybatisplus.core.toolkit.StringUtils;
 import com.hxsay.module.system.auth.dao.dto.LoginDTO;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.PasswordUtil;
@@ -9,7 +10,6 @@ import com.hxsay.module.system.user.domain.entity.User;
 import com.hxsay.module.system.user.service.IUserServie;
 import hxsay.iot.common.domain.entity.CommonResult;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
