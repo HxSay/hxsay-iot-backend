@@ -5,6 +5,8 @@ import com.baomidou.mybatisplus.extension.conditions.query.LambdaQueryChainWrapp
 import com.hxsay.module.system.user.domain.entity.SystemUserRole;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Param;
+import org.apache.ibatis.annotations.Select;
 
 import java.util.List;
 
@@ -65,4 +67,27 @@ public interface SystemUserRoleMapper extends BaseMapper<SystemUserRole> {
         return selectList(new LambdaQueryWrapper<SystemUserRole>()
                 .in(SystemUserRole::getRoleId,roleIds));
     }
+
+    /**
+     * 根据用户 ID 获取权限列表
+     * @param userId 用户 ID
+     * @return 权限列表
+     */
+    @Select("SELECT p.permission_name " +
+            "FROM system_user_role sur " +
+            "JOIN role_permission rp ON sur.role_id = rp.role_id " +
+            "JOIN permission p ON rp.permission_id = p.id " +
+            "WHERE sur.user_id = #{userId}")
+    List<String> getPermissionsByUserId(@Param("userId") Long userId);
+
+    /**
+     * 根据用户 ID 获取角色列表
+     * @param userId 用户 ID
+     * @return 角色列表
+     */
+    @Select("SELECT r.role_name " +
+            "FROM system_user_role sur " +
+            "JOIN role r ON sur.role_id = r.id " +
+            "WHERE sur.user_id = #{userId}")
+    List<String> getRolesByUserId(@Param("userId") Long userId);
 }

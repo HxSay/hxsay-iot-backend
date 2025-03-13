@@ -4,8 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4d29fa46-2f24-4740-92a1-3ecf056d7a4a" name="Changes" comment="[feat]代码集成security完成">
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
+    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]user相关逻辑添加成功">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/service/IAuthService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/service/impl/AuthServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/service/impl/StpInterfaceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/HxsaySaTokenConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/IUserRoleService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserRoleServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/SystemUserRoleMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/mapper/SystemUserRoleMapper.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,9 +23,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Enum" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -27,14 +35,9 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="MavenImportPreferences">
-    <option name="generalSettings">
-      <MavenGeneralSettings>
-        <option name="mavenHome" value="Use Maven wrapper" />
-        <option name="useMavenConfig" value="true" />
-      </MavenGeneralSettings>
-    </option>
-  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="2h7UENdE7b5qQiyt9PXcxTBG0a8" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -44,6 +47,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Maven.HxSayIot [clean].executor&quot;: &quot;Run&quot;,
     &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
     &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
     &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
@@ -54,17 +58,22 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.SystemServiceApplication.executor&quot;: &quot;Run&quot;,
     &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/src/my/hxsay-iot-backend&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/src/my/hxsay-iot-backend/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/sys&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.21802938&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
     &quot;spring.configuration.checksum&quot;: &quot;445b6896afc5bc9e212dab43ef057bcb&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
@@ -74,8 +83,12 @@
     ]
   }
 }</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\src\my\hxsay-iot-backend\hxsay-iot-system\hxsay-iot-system-biz\src\main\java\com\hxsay\sys" />
       <recent name="D:\src\hxsay-iot-backend\hxsay-edu\hxsay-edu-biz\src\main\resources" />
       <recent name="D:\src\hxsay-iot-backend\hxsay-edu\hxsay-edu-biz\src\main" />
       <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources" />
@@ -92,13 +105,14 @@
       <recent name="" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.hxsay.module.system.user.service.impl" />
       <recent name="com.hxsay.module.system.dict.domain.dto" />
       <recent name="com.hxsay.module.system.user.controller" />
       <recent name="com.hxsay.module.system.post.domain.dto" />
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.SystemServiceApplication">
+  <component name="RunManager" selected="Spring Boot.EduServiceApplication">
     <configuration name="SystemServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.hxsay.module.system.SystemServiceApplication" />
       <module name="hxsay-iot-system-biz" />
@@ -124,18 +138,10 @@
     <configuration name="Debug Application" type="JavascriptDebugType" uri="http://localhost:8080">
       <method v="2" />
     </configuration>
-    <configuration name="EduServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+    <configuration name="EduServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
       <option name="ACTIVE_PROFILES" />
-      <option name="ALTERNATIVE_JRE_PATH" value="17" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
       <module name="hxsay-edu-biz" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.edu.EduServiceApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.hxsay.module.edu.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -147,19 +153,6 @@
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.hxsay.module.edu.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="SystemServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="hxsay-iot-system-biz" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.system.SystemServiceApplication" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.hxsay.module.system.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -171,23 +164,28 @@
       <item itemvalue="Application.SystemServiceApplication" />
       <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       <item itemvalue="JavaScript Debug.Debug Application" />
-      <item itemvalue="Spring Boot.SystemServiceApplication" />
       <item itemvalue="Spring Boot.EduServiceApplication" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
-        <item itemvalue="Spring Boot.EduServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
         <item itemvalue="Spring Boot.EduServiceApplication" />
       </list>
     </recent_temporary>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="4d29fa46-2f24-4740-92a1-3ecf056d7a4a" name="Changes" comment="[feat]新增登录/注册功能SpUtil和redis关联" />
+      <changelist id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="" />
       <created>1716944498210</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
@@ -259,18 +257,12 @@
       <workItem from="1741242351165" duration="416000" />
       <workItem from="1741242802461" duration="2153000" />
       <workItem from="1741245315314" duration="3180000" />
-      <workItem from="1741248707989" duration="3143000" />
-      <workItem from="1741308908960" duration="1969000" />
-      <workItem from="1741312469614" duration="228000" />
-      <workItem from="1741312728598" duration="22000" />
-      <workItem from="1741835161342" duration="355000" />
-      <workItem from="1741836408406" duration="768000" />
-      <workItem from="1741837229660" duration="333000" />
-      <workItem from="1741838040643" duration="1372000" />
-      <workItem from="1741841343170" duration="1561000" />
-      <workItem from="1741842957520" duration="1306000" />
-      <workItem from="1741844312628" duration="1966000" />
-      <workItem from="1741846334735" duration="323000" />
+      <workItem from="1741248707989" duration="1757000" />
+      <workItem from="1741442980376" duration="254000" />
+      <workItem from="1741443238576" duration="1603000" />
+      <workItem from="1741444848168" duration="2260000" />
+      <workItem from="1741447135629" duration="1912000" />
+      <workItem from="1741512352135" duration="1760000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -566,21 +558,7 @@
       <option name="project" value="LOCAL" />
       <updated>1741249225398</updated>
     </task>
-    <task id="LOCAL-00043" summary="[feat]新增登录/注册功能SpUtil和redis关联">
-      <created>1741250633481</created>
-      <option name="number" value="00043" />
-      <option name="presentableId" value="LOCAL-00043" />
-      <option name="project" value="LOCAL" />
-      <updated>1741250633481</updated>
-    </task>
-    <task id="LOCAL-00044" summary="[feat]代码集成security完成">
-      <created>1741846505810</created>
-      <option name="number" value="00044" />
-      <option name="presentableId" value="LOCAL-00044" />
-      <option name="project" value="LOCAL" />
-      <updated>1741846505810</updated>
-    </task>
-    <option name="localTasksCounter" value="45" />
+    <option name="localTasksCounter" value="43" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -599,6 +577,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <MESSAGE value="[feat]user模块的基础组件搭建完成" />
+    <MESSAGE value="[feat]系统模块-封装通用返回类完成" />
     <MESSAGE value="[feat]系统模块-用户管理-增删改查基本逻辑开发完成" />
     <MESSAGE value="[feat]系统模块-用户管理-配置完成" />
     <MESSAGE value="[feat]swagger3.0导入完成" />
@@ -622,9 +602,7 @@
     <MESSAGE value="[feat]本地编译通过" />
     <MESSAGE value="[feat]新增菜单管理枚举" />
     <MESSAGE value="[feat]新增登录/注册功能" />
-    <MESSAGE value="[feat]新增登录/注册功能SpUtil和redis关联" />
-    <MESSAGE value="[feat]代码集成security完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]代码集成security完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]新增登录/注册功能" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
