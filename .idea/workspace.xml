@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="[feat]新增登录/注册功能SpUtil和redis关联">
+    <list default="true" id="4d29fa46-2f24-4740-92a1-3ecf056d7a4a" name="Changes" comment="[feat]新增登录/注册功能SpUtil和redis关联">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/config/SaTokenRedisConfig.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -190,7 +189,7 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="478660ac-1fae-49aa-ae28-b716f5c00ebd" name="Changes" comment="" />
+      <changelist id="4d29fa46-2f24-4740-92a1-3ecf056d7a4a" name="Changes" comment="[feat]新增登录/注册功能SpUtil和redis关联" />
       <created>1716944498210</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
@@ -267,6 +266,8 @@
       <workItem from="1741312469614" duration="228000" />
       <workItem from="1741312728598" duration="22000" />
       <workItem from="1741835161342" duration="355000" />
+      <workItem from="1741836408406" duration="768000" />
+      <workItem from="1741837229660" duration="333000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
