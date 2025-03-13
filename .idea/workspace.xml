@@ -5,6 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4d29fa46-2f24-4740-92a1-3ecf056d7a4a" name="Changes" comment="[feat]新增登录/注册功能SpUtil和redis关联">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/JwtTokenProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserDetailsImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/pom.xml" afterDir="false" />
@@ -58,7 +62,7 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
     &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/src/hxsay-iot-backend/hxsay-iot-system/hxsay-iot-system-biz&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/src/my/hxsay-iot-backend&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
@@ -268,6 +272,10 @@
       <workItem from="1741835161342" duration="355000" />
       <workItem from="1741836408406" duration="768000" />
       <workItem from="1741837229660" duration="333000" />
+      <workItem from="1741838040643" duration="1372000" />
+      <workItem from="1741841343170" duration="1561000" />
+      <workItem from="1741842957520" duration="1306000" />
+      <workItem from="1741844312628" duration="1966000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
