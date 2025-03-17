@@ -11,6 +11,12 @@
     <file url="file://$PROJECT_DIR$/hxsay-iot-common/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hxsay-iot-dependencies/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hxsay-iot-dependencies/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hxsay-iot-device/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-api/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-api/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java" charset="UTF-8" />
