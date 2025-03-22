@@ -4,26 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]新增登录/注册功能">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/DeviceServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]添加SystemUserRole模块">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -652,16 +637,6 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java</url>
-          <line>33</line>
-          <option name="timeStamp" value="4" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java</url>
-          <line>32</line>
-          <option name="timeStamp" value="5" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/service/QuestionsServiceImpl.java</url>
           <line>23</line>
           <option name="timeStamp" value="10" />
@@ -670,6 +645,31 @@
           <url>file://$PROJECT_DIR$/hxsay-edu/hxsay-edu-biz/src/main/java/com/hxsay/module/edu/controller/TblPaperController.java</url>
           <line>26</line>
           <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="19" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/service/impl/StpInterfaceImpl.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/service/impl/StpInterfaceImpl.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/user/service/impl/UserServiceImpl.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="24" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

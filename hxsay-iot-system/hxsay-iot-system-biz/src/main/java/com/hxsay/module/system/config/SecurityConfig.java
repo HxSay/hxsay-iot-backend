@@ -62,7 +62,7 @@ public class SecurityConfig {
                 // 资源接口（细粒度权限）
                 .requestMatchers(HttpMethod.POST, "/api/order").hasAuthority("order:create")
                 // 其他接口需认证
-                .anyRequest().authenticated()
+                .anyRequest().permitAll()
             )
             // 异常处理
             .exceptionHandling(ex -> ex
