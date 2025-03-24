@@ -21,6 +21,9 @@ public interface IUserServie extends IService<User> {
     void updateUser(@RequestBody UserDetails reqDto);
     User getUser(Long id);
     User findByUsername(String userName);
+
+    User findByPhone(String phoneNumber);
+
     // 新增的注册方法
     User register(RegisterDTO dto);
 }

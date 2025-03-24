@@ -5,7 +5,6 @@ import cn.dev33.satoken.stp.StpUtil;
 import com.hxsay.module.system.auth.dao.dto.LoginDTO;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.IAuthService;
-import com.hxsay.module.system.auth.service.PasswordUtil;
 import com.hxsay.module.system.user.domain.dto.UserDto;
 import com.hxsay.module.system.user.domain.entity.User;
 import com.hxsay.module.system.user.service.IUserServie;
@@ -14,6 +13,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 
+import java.util.Objects;
+
 @Service
 public class AuthServiceImpl implements IAuthService {
     @Autowired
@@ -21,16 +22,17 @@ public class AuthServiceImpl implements IAuthService {
     @Override
     public User register(RegisterDTO dto) {
         // 检查用户名是否已存在
-        User existingUser = userServie.findByUsername(dto.getUsername());
+        User existingUser = userServie.findByUsername(dto.getPhone());
         if (existingUser != null) {
             return null; // 用户名已存在，返回 null
         }
 
         // 创建新用户对象
         User user = new User();
-        user.setUserName(dto.getUsername());
+        user.setUserName(dto.getPhone());
         // 使用 PasswordUtil 对密码进行加密
-        user.setPassword(PasswordUtil.encode(dto.getPassword()));
+        user.setPassword(dto.getPassword());
+//        user.setPassword(PasswordUtil.encode(dto.getPassword()));
         user.setStatus(1); // 假设 1 表示账号正常
 
         // 将用户信息保存到数据库
@@ -42,13 +44,17 @@ public class AuthServiceImpl implements IAuthService {
     @Override
     public SaTokenInfo login(LoginDTO loginDTO) {
         // 1. 参数校验
-        if (StringUtils.isEmpty(loginDTO.getUsername()) || StringUtils.isEmpty(loginDTO.getPassword())) {
+        if (StringUtils.isEmpty(loginDTO.getPhone()) || StringUtils.isEmpty(loginDTO.getPassword())) {
             throw new IllegalArgumentException("用户名密码不能为空");
         }
 
         // 2. 查询用户
-        User user = userServie.findByUsername(loginDTO.getUsername());
-        if (user == null || !PasswordUtil.matches(loginDTO.getPassword(), user.getPassword())) {
+        User user = userServie.findByUsername(loginDTO.getPhone());
+//        if (user == null || !PasswordUtil.matches(loginDTO.getPassword(), user.getPassword())) {
+//            throw new IllegalArgumentException("用户名或密码错误");
+//        }
+
+        if (user == null || !Objects.equals(loginDTO.getPassword(), user.getPassword())) {
             throw new IllegalArgumentException("用户名或密码错误");
         }
 

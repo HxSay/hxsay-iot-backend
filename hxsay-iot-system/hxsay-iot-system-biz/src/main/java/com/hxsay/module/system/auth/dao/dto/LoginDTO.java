@@ -8,8 +8,8 @@ import lombok.Data;
 @Data
 public class LoginDTO {
     // 使用 @NotBlank 注解确保用户名不为空且长度大于 0
-    @NotBlank(message = "用户名不能为空")
-    private String username;
+    @NotBlank(message = "手机号不能为空")
+    private String phone;
 
     // 使用 @NotBlank 注解确保密码不为空且长度大于 0
     @NotBlank(message = "密码不能为空")

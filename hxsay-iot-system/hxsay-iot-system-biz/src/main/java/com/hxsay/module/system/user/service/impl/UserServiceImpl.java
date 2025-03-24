@@ -77,16 +77,26 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
     }
 
     @Override
+    public User findByPhone(String phoneNumber) {
+        LambdaQueryWrapper<User> queryWrapper = new LambdaQueryWrapper<>();
+        queryWrapper.eq(User::getPhone,phoneNumber);
+        if(userMapper.selectOne(queryWrapper) != null){
+            return userMapper.selectOne(queryWrapper);
+        }
+        return null;
+    }
+
+    @Override
     public User register(RegisterDTO dto) {
         // 检查用户名是否已存在
-        User existingUser = findByUsername(dto.getUsername());
+        User existingUser = findByUsername(dto.getPhone());
         if (existingUser != null) {
             return null; // 用户名已存在，返回 null
         }
 
         // 创建新用户对象
         User user = new User();
-        user.setUserName(dto.getUsername());
+        user.setUserName(dto.getPhone());
         // 使用 PasswordUtil 对密码进行加密
         user.setPassword(PasswordUtil.encode(dto.getPassword()));
         user.setStatus(1); // 假设 1 表示账号正常
