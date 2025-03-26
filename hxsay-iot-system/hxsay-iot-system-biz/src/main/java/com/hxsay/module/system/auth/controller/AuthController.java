@@ -51,4 +51,11 @@ public class AuthController {
         // 3. 返回注册成功信息
         return CommonResult.success("注册成功");
     }
+
+    @PostMapping("/logout")
+    public CommonResult<String> logout() {
+        // 调用 Sa-Token 的注销登录方法
+        StpUtil.logout();
+        return CommonResult.success("注销登录成功");
+    }
 }

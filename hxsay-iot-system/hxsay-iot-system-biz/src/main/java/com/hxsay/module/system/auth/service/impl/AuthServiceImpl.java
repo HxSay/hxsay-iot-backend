@@ -63,8 +63,9 @@ public class AuthServiceImpl implements IAuthService {
             throw new IllegalArgumentException("账号已被禁用");
         }
 
-        // 4. Sa-Token登录
-        StpUtil.login(user.getId());
+        // 4. Sa-Token登录,设置 token 有效期为 1 天（单位：秒）
+
+        StpUtil.login(user.getId(),60*60*24);
 
         // 5. 返回Token信息
         return StpUtil.getTokenInfo();
