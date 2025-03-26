@@ -1,6 +1,8 @@
 package com.hxsay.module.system.user.service.impl;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.PasswordUtil;
@@ -52,7 +54,7 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
     }
 
     @Override
-    public void updateUser(UserDetails reqDto) {
+    public void updateUser(UserDto reqDto) {
         // 校验正确性
         User user = HxBeanUtils.safeCopyBean(reqDto,User.class);
         validateUserForCreateOrUpdate(user);
@@ -126,4 +128,10 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
         // 校验部门处于开启状态
         // 校验岗位处于开启状态
     }
+
+    @Override
+    public IPage<User> getAllUsersByPage(Page<User> page) {
+        return this.page(page);
+    }
+
 }

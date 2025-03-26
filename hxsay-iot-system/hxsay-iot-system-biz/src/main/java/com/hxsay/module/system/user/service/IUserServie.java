@@ -1,5 +1,7 @@
 package com.hxsay.module.system.user.service;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.user.domain.dto.UserDto;
@@ -18,7 +20,7 @@ public interface IUserServie extends IService<User> {
 
     @Transactional(rollbackFor = Exception.class)
     void deleteUser(@Param("id") Long id);
-    void updateUser(@RequestBody UserDetails reqDto);
+    void updateUser(@RequestBody UserDto reqDto);
     User getUser(Long id);
     User findByUsername(String userName);
 
@@ -26,4 +28,6 @@ public interface IUserServie extends IService<User> {
 
     // 新增的注册方法
     User register(RegisterDTO dto);
+
+    IPage<User> getAllUsersByPage(Page<User> page);
 }

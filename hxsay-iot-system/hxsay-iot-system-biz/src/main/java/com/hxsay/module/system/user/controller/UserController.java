@@ -1,5 +1,7 @@
 package com.hxsay.module.system.user.controller;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hxsay.module.system.user.domain.dto.UserDto;
 import com.hxsay.module.system.user.domain.entity.User;
 import com.hxsay.module.system.user.domain.vo.UserVo;
@@ -63,7 +65,7 @@ public class UserController {
 
     @PutMapping("update")
     @Operation(summary = "修改用户")
-    public CommonResult<Boolean> updateUser(@Valid @RequestBody UserDetails reqDto) {
+    public CommonResult<Boolean> updateUser(@Valid @RequestBody UserDto reqDto) {
         try {
             userServie.updateUser(reqDto);
             return success(true);
@@ -80,5 +82,14 @@ public class UserController {
         User user = userServie.getUser(id);
         //todo  获得部门数据
         return success(HxBeanUtils.safeCopyBean(user,UserVo.class));
+    }
+
+    @GetMapping("/list")
+    public CommonResult<IPage<User>> getAllUsersByPage(
+            @RequestParam("pageSize") Integer pageSize,
+            @RequestParam("size")  Integer size
+    ) {
+        Page<User> page = new Page<>(pageSize, size);
+        return CommonResult.success(userServie.getAllUsersByPage(page));
     }
 }
