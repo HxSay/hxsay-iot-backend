@@ -1,5 +1,6 @@
 package com.hxsay.module.system.role.service.impl;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.hxsay.module.system.role.role.dto.SystemRoleDto;
 import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.hxsay.module.system.role.mapper.SystemRoleMapper;
@@ -71,6 +72,11 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
         validateRoleForUpdate(id);
         // 标记删除
         roleMapper.deleteById(id);
+    }
+
+    @Override
+    public IPage<SystemRole> getRoleList(IPage<SystemRole> page) {
+        return this.page(page);
     }
 
     void validateRoleDuplicate(String name, String code) {

@@ -1,5 +1,7 @@
 package com.hxsay.module.system.role.controller;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hxsay.module.system.role.role.dto.SystemRoleDto;
 import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.hxsay.module.system.role.role.vo.SystemRoleVo;
@@ -58,5 +60,16 @@ public class SystemRoleController {
     public CommonResult<SystemRoleVo> getRole(@RequestParam("id") Long id) {
         SystemRole role = roleService.getRole(id);
         return success(HxBeanUtils.safeCopyBean(role,SystemRoleVo.class));
+    }
+
+
+    @GetMapping("/list")
+    @Operation(summary = "获取角色信息列表")
+    public CommonResult<IPage<SystemRole>> getRoleList(
+           @RequestParam("pageNum") Integer pageNum,
+            @RequestParam("pageSize") Integer pageSize
+    ) {
+        Page<SystemRole> page = new Page<>(pageNum, pageSize);
+        return CommonResult.success(roleService.getRoleList(page));
     }
 }

@@ -1,5 +1,6 @@
 package com.hxsay.module.system.role.service;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.hxsay.module.system.role.role.dto.SystemRoleDto;
 import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.baomidou.mybatisplus.extension.service.IService;
@@ -25,4 +26,6 @@ public interface ISystemRoleService extends IService<SystemRole> {
 
     @Transactional(rollbackFor = Exception.class)
     void deleteRole(Long id);
+
+    IPage<SystemRole> getRoleList(IPage<SystemRole> page);
 }
