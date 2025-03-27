@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]修改权限上的一些功能">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/config/MyBatisPlusConfig.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]角色管理功能前端联调完毕">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/controller/SystemRoleController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/controller/SystemRoleController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/ISystemRoleService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/ISystemRoleService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/impl/SystemRoleServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/impl/SystemRoleServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/controller/SystemDeptController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/controller/SystemDeptController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/ISystemDeptService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/ISystemDeptService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/SystemDeptServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/dept/service/SystemDeptServiceImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -296,7 +295,7 @@
       <workItem from="1742794697169" duration="3463000" />
       <workItem from="1742862321200" duration="10195000" />
       <workItem from="1742948589377" duration="6898000" />
-      <workItem from="1743036418012" duration="8654000" />
+      <workItem from="1743036418012" duration="10826000" />
     </task>
     <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
       <created>1717040637350</created>
@@ -613,7 +612,14 @@
       <option name="project" value="LOCAL" />
       <updated>1742969359792</updated>
     </task>
-    <option name="localTasksCounter" value="46" />
+    <task id="LOCAL-00046" summary="[feat]角色管理功能前端联调完毕">
+      <created>1743061024319</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1743061024319</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -632,7 +638,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]系统模块-用户管理-配置完成" />
     <MESSAGE value="[feat]swagger3.0导入完成" />
     <MESSAGE value="[feat]角色新增功能开发完成" />
     <MESSAGE value="[feat]用户-岗位关联功能开发模板代码生成完毕" />
@@ -657,7 +662,8 @@
     <MESSAGE value="[feat]修改登录注册的一些问题" />
     <MESSAGE value="[feat]登录注册功能调试完成" />
     <MESSAGE value="[feat]修改权限上的一些功能" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]修改权限上的一些功能" />
+    <MESSAGE value="[feat]角色管理功能前端联调完毕" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]角色管理功能前端联调完毕" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

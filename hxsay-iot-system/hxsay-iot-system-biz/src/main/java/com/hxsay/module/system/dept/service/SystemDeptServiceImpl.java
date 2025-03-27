@@ -1,6 +1,7 @@
 package com.hxsay.module.system.dept.service;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.hxsay.module.system.dept.domain.dto.SystemDetpDto;
 import com.hxsay.module.system.dept.domain.entity.SystemDept;
 import com.hxsay.module.system.dept.domain.vo.DeptTreeVo;
@@ -80,6 +81,11 @@ public class SystemDeptServiceImpl extends ServiceImpl<SystemDeptMapper, SystemD
         root.setDepth(0);
         root.setChildrenList(getDeptTreeCore(root,depth,0));
         return root;
+    }
+
+    @Override
+    public IPage<SystemDept> getDeptList(IPage<SystemDept> page) {
+        return this.page(page);
     }
 
     private List<DeptTreeVo> getDeptTreeCore(DeptTreeVo deptTreeVo,Integer depth,Integer n){

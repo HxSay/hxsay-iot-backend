@@ -1,5 +1,7 @@
 package com.hxsay.module.system.dept.controller;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hxsay.module.system.dept.domain.dto.SystemDetpDto;
 import com.hxsay.module.system.dept.domain.entity.SystemDept;
 import com.hxsay.module.system.dept.domain.vo.DeptTreeVo;
@@ -23,7 +25,7 @@ import java.util.List;
  */
 @Tag(name = "系统模块-部门管理")
 @RestController
-@RequestMapping("/systemDept")
+@RequestMapping("/system/dept")
 @Validated
 public class SystemDeptController {
     @Autowired
@@ -62,5 +64,14 @@ public class SystemDeptController {
     public CommonResult<DeptTreeVo> getDeptTree(Integer depth){
         DeptTreeVo treeVo = deptService.getDeptTree(depth);
         return CommonResult.success(treeVo);
+    }
+
+    @GetMapping("/list")
+    @Operation(summary = "获取部门列表")
+    public CommonResult<IPage<SystemDept>> listDept(
+            @RequestParam(name = "pageNum") Integer pageNum,
+            @RequestParam(name = "pageSize") Integer pageSize
+    ){
+        return CommonResult.success(deptService.getDeptList(new Page<>(pageNum, pageSize)));
     }
 }

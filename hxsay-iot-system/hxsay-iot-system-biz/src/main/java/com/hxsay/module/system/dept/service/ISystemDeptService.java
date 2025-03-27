@@ -1,5 +1,6 @@
 package com.hxsay.module.system.dept.service;
 
+import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.hxsay.module.system.dept.domain.dto.SystemDetpDto;
 import com.hxsay.module.system.dept.domain.entity.SystemDept;
 import com.baomidou.mybatisplus.extension.service.IService;
@@ -29,4 +30,6 @@ public interface ISystemDeptService extends IService<SystemDept> {
      * 获取整体部门树,当部门层次过深的时候，非常不建议前端使用
      */
     public DeptTreeVo getDeptTree(Integer depth);
+
+    IPage<SystemDept> getDeptList(IPage<SystemDept> page);
 }
