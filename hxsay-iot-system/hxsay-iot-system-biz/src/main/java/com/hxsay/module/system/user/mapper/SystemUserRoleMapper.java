@@ -75,7 +75,7 @@ public interface SystemUserRoleMapper extends BaseMapper<SystemUserRole> {
      */
     @Select("SELECT p.permission_name " +
             "FROM system_user_role sur " +
-            "JOIN role_permission rp ON sur.role_id = rp.role_id " +
+            "JOIN role_permission rp ON sur.id = rp.role_id " +
             "JOIN permission p ON rp.permission_id = p.id " +
             "WHERE sur.user_id = #{userId}")
     List<String> getPermissionsByUserId(@Param("userId") Long userId);

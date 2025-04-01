@@ -1,5 +1,6 @@
 package com.hxsay.module.system.role.controller;
 
+import cn.dev33.satoken.annotation.SaCheckLogin;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hxsay.module.system.role.role.dto.SystemRoleDto;
@@ -35,6 +36,7 @@ public class SystemRoleController {
     @Autowired
     ISystemRoleService roleService;
     @PostMapping("/create")
+    @SaCheckLogin
     @Operation(summary = "创建角色")
     public CommonResult<Long> createRole(@Valid @RequestBody SystemRoleDto reqDto) {
         return success(roleService.createRole(reqDto));

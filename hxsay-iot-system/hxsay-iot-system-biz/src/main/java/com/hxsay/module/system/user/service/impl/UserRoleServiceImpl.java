@@ -4,6 +4,8 @@ import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.PasswordUtil;
+import com.hxsay.module.system.role.mapper.SystemRoleMapper;
+import com.hxsay.module.system.role.role.entity.SystemRole;
 import com.hxsay.module.system.user.domain.dto.UserDto;
 import com.hxsay.module.system.user.domain.entity.SystemUserRole;
 import com.hxsay.module.system.user.domain.entity.User;
@@ -28,11 +30,24 @@ import static hxsay.iot.common.exception.util.ServiceExceptionUtil.exception;
 public class UserRoleServiceImpl extends ServiceImpl<SystemUserRoleMapper, SystemUserRole> implements IUserRoleService {
 
     @Autowired
+    SystemRoleMapper roleMapper;
+    @Autowired
     private SystemUserRoleMapper systemUserRoleMapper;
 
     @Override
     public List<String> getPermissionsByUserId(Long userId) {
-        return  systemUserRoleMapper.getPermissionsByUserId(userId);
+        //查询用户角色关联关系
+        LambdaQueryWrapper<SystemUserRole> queryWrapper = new LambdaQueryWrapper<>();
+        queryWrapper.eq(SystemUserRole::getUserId,userId);
+        queryWrapper.select(SystemUserRole::getRoleId);
+        List<Long> roleIds = systemUserRoleMapper.selectList(queryWrapper).stream().map(SystemUserRole::getRoleId).toList();
+        if (roleIds.isEmpty()){
+            return null;
+        }
+        //查询权限
+        LambdaQueryWrapper<SystemRole> roleQueryWrapper = new LambdaQueryWrapper<>();
+        roleQueryWrapper.in(SystemRole::getId,roleIds);
+        return roleMapper.selectList(roleQueryWrapper).stream().map(SystemRole::getPermission).toList();
     }
 
     @Override

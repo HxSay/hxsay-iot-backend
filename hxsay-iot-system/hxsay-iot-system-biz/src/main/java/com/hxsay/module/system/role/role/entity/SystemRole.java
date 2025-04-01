@@ -39,8 +39,8 @@ public class SystemRole implements Serializable {
     /**
      * 角色权限字符串
      */
-    @TableField("code")
-    private String code;
+    @TableField("permission")
+    private String permission;
 
     /**
      * 显示顺序
