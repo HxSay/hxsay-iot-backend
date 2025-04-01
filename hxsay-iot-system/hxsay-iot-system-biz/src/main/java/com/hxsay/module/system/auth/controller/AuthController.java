@@ -53,9 +53,24 @@ public class AuthController {
     }
 
     @PostMapping("/logout")
-    public CommonResult<String> logout() {
+    public CommonResult<String> logout(Long loginId) {
         // 调用 Sa-Token 的注销登录方法
-        StpUtil.logout();
+        StpUtil.logout(loginId);
         return CommonResult.success("注销登录成功");
     }
+
+    @PostMapping("/kickout")
+    public CommonResult<String> kickout(Long loginId) {
+        // 调用 Sa-Token 的踢出方法
+        authService.kickUser(loginId);
+        return CommonResult.success("踢出成功");
+    }
+
+    @PostMapping("/replaced")
+    public CommonResult<String> replaced(Long loginId) {
+        // 调用 Sa-Token 的登录方法
+        StpUtil.replaced(loginId,"PC");
+        return CommonResult.success("登录成功");
+    }
+
 }
