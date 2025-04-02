@@ -5,7 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]删除jwt的鉴权功能相关逻辑，后续添加sa-token的相关鉴权逻辑">
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/impl/SystemRoleServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/service/impl/SystemRoleServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/intercepter/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/intercepter/JwtTokenProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/intercepter/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/auth/controller/AuthController.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -299,14 +303,7 @@
       <workItem from="1743121961761" duration="3649000" />
       <workItem from="1743407164388" duration="1620000" />
       <workItem from="1743467142135" duration="9625000" />
-      <workItem from="1743554572769" duration="2629000" />
-    </task>
-    <task id="LOCAL-00001" summary="[feat]完成项目的基础搭建">
-      <created>1717040637350</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1717040637350</updated>
+      <workItem from="1743554572769" duration="4601000" />
     </task>
     <task id="LOCAL-00002" summary="[feat]user模块的基础组件搭建完成">
       <created>1717060804538</created>
@@ -644,7 +641,14 @@
       <option name="project" value="LOCAL" />
       <updated>1743575733504</updated>
     </task>
-    <option name="localTasksCounter" value="50" />
+    <task id="LOCAL-00050" summary="[feat]删除jwt的鉴权功能相关逻辑，后续添加sa-token的相关鉴权逻辑">
+      <created>1743575944809</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1743575944811</updated>
+    </task>
+    <option name="localTasksCounter" value="51" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

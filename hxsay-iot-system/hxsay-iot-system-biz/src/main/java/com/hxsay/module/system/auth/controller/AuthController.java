@@ -11,7 +11,7 @@ import hxsay.iot.common.domain.entity.CommonResult;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.util.StringUtils;
 import org.springframework.web.bind.annotation.*;
-
+@CrossOrigin
 @RestController
 @RequestMapping("/auth")
 public class AuthController {
@@ -23,7 +23,6 @@ public class AuthController {
     private IUserServie userServie;
 
     @PostMapping("/login")
-    @CrossOrigin
     public CommonResult<SaTokenInfo> login(@RequestBody LoginDTO dto) {
         authService.login(dto);
         return CommonResult.success(StpUtil.getTokenInfo());
