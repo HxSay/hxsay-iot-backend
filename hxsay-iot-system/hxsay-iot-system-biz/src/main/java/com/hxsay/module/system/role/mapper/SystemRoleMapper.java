@@ -23,7 +23,7 @@ public interface SystemRoleMapper extends BaseMapper<SystemRole> {
 
     default SystemRole selectByCode(String code){
         LambdaQueryWrapper<SystemRole> queryWrapper = new LambdaQueryWrapper<>();
-        queryWrapper.eq(SystemRole::getCode,code);
+        queryWrapper.eq(SystemRole::getPermission,code);
         return selectOne(queryWrapper);
     }
 }
