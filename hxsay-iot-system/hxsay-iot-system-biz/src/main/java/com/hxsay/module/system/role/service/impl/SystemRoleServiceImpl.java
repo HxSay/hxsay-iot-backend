@@ -38,7 +38,7 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
     @Transactional(rollbackFor = Exception.class)
     public Long createRole(SystemRoleDto dto) {
         //校验角色是否重复
-        validateRoleDuplicate(dto.getName(),dto.getCode());
+        validateRoleDuplicate(dto.getName(),dto.getPermission());
         //插入角色到数据库
         SystemRole systemRole = HxBeanUtils.safeCopyBean(dto, SystemRole.class);
         systemRole.setStatus(CommonStatusEnum.ENABLE.getStatus());
@@ -53,7 +53,7 @@ public class SystemRoleServiceImpl extends ServiceImpl<SystemRoleMapper, SystemR
         // 校验是否可以更新
         validateRoleForUpdate(reqDto.getId());
         // 校验角色的唯一字段是否重复
-        validateRoleDuplicate(reqDto.getName(), reqDto.getCode());
+        validateRoleDuplicate(reqDto.getName(), reqDto.getPermission());
         // 更新到数据库
         SystemRole updateObj = HxBeanUtils.safeCopyBean(reqDto,SystemRole.class);
         roleMapper.updateById(updateObj);
