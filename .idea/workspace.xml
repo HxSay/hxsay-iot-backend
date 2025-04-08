@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备管理模块功能开发完成">
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备位置信息相关模块开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/xml/DevicesMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/xml/DevicesMapper.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/IDevicesService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/IDevicesService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -326,13 +323,6 @@
       <workItem from="1743647954736" duration="1542000" />
       <workItem from="1743649562517" duration="3452000" />
       <workItem from="1744093409101" duration="1340000" />
-    </task>
-    <task id="LOCAL-00003" summary="[feat]系统模块-封装通用返回类完成">
-      <created>1717139547748</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1717139547748</updated>
     </task>
     <task id="LOCAL-00004" summary="[feat]系统模块-用户管理-增删改查基本逻辑开发完成">
       <created>1717388420210</created>
@@ -670,7 +660,14 @@
       <option name="project" value="LOCAL" />
       <updated>1743579616796</updated>
     </task>
-    <option name="localTasksCounter" value="52" />
+    <task id="LOCAL-00052" summary="[feat]设备位置信息相关模块开发完成">
+      <created>1744097709461</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1744097709461</updated>
+    </task>
+    <option name="localTasksCounter" value="53" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -689,7 +686,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]岗位的Service层开发完毕" />
     <MESSAGE value="[feat]岗位controller层新增完成" />
     <MESSAGE value="[feat]部门模板代码生成完成" />
     <MESSAGE value="[feat]新增部门service层的所有接口的代码逻辑" />
@@ -714,7 +710,8 @@
     <MESSAGE value="[feat]权限查询接口开发完毕" />
     <MESSAGE value="[feat]删除jwt的鉴权功能相关逻辑，后续添加sa-token的相关鉴权逻辑" />
     <MESSAGE value="[feat]找回一些鉴权的功能" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]找回一些鉴权的功能" />
+    <MESSAGE value="[feat]设备位置信息相关模块开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]设备位置信息相关模块开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

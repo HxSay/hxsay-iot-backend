@@ -15,7 +15,7 @@ public class MPFastGenerator {
     private static final String servicePackageName = "service";
     private static final String serviceImplPackageName = "service";
     private static final String mapperXMLPackageName = "mappers";
-    private static final String tableName = "device_location";
+    private static final String tableName = "device_status";
 
     public static void main(String[] args) {
         // 使用 FastAutoGenerator 快速配置代码生成器
