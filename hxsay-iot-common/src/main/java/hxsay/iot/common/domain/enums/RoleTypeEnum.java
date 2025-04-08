@@ -9,6 +9,7 @@ public enum RoleTypeEnum {
 
     /**
      * 内置角色
+     * 内置角色
      */
     SYSTEM(1),
     /**

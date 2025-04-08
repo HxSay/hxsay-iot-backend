@@ -163,4 +163,8 @@ public interface ErrorCodeConstants {
     // ========== 站内信发送 1002028000 ==========
     ErrorCode NOTIFY_SEND_TEMPLATE_PARAM_MISS = new ErrorCode(1002028000, "模板参数({})缺失");
 
+    // ========== 设备管理相关 1002029000 ==========
+    ErrorCode DEVICES_NOT_EXISTS = new ErrorCode(1002029000, "设备不存在");
+    ErrorCode DEVICES_EXISTS = new ErrorCode(1002029001, "设备已存在");
+
 }
