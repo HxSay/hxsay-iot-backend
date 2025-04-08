@@ -1,8 +1,10 @@
-package com.hxsay.device.service;
+package com.hxsay.device.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.dao.SensorData;
 import com.hxsay.device.mapper.SensorDataMapper;
+import com.hxsay.device.service.IDevicesService;
+import com.hxsay.device.service.ISensorDataService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
