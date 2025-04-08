@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备传感器功能开发完成">
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备报警功能开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/DeviceStatusServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DeviceStatusServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/SensorDataServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/SensorDataServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,7 +110,7 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MPFastGenerator">
+  <component name="RunManager" selected="Spring Boot.DeviceServiceApplication">
     <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.MPFastGenerator" />
       <module name="hxsay-iot-device-biz" />
@@ -210,8 +208,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MPFastGenerator" />
         <item itemvalue="Spring Boot.DeviceServiceApplication" />
+        <item itemvalue="Application.MPFastGenerator" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
@@ -325,13 +323,6 @@
       <workItem from="1743647954736" duration="1542000" />
       <workItem from="1743649562517" duration="3452000" />
       <workItem from="1744093409101" duration="1340000" />
-    </task>
-    <task id="LOCAL-00006" summary="[feat]swagger3.0导入完成">
-      <created>1717428306353</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1717428306353</updated>
     </task>
     <task id="LOCAL-00007" summary="[feat]角色新增功能开发完成">
       <created>1718197143903</created>
@@ -669,7 +660,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744099911854</updated>
     </task>
-    <option name="localTasksCounter" value="55" />
+    <task id="LOCAL-00055" summary="[feat]设备报警功能开发完成">
+      <created>1744100303909</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1744100303909</updated>
+    </task>
+    <option name="localTasksCounter" value="56" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -688,7 +686,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]新增部门service层的所有接口的代码逻辑" />
     <MESSAGE value="[feat]完成controller层开发" />
     <MESSAGE value="[feat]用户-岗位关联关系开发完毕" />
     <MESSAGE value="[feat]系统模块，数据字典基础功能开发完毕" />
@@ -713,7 +710,8 @@
     <MESSAGE value="[feat]设备位置信息相关模块开发完成" />
     <MESSAGE value="[feat]设备状态功能开发完成" />
     <MESSAGE value="[feat]设备传感器功能开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]设备传感器功能开发完成" />
+    <MESSAGE value="[feat]设备报警功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]设备报警功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

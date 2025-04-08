@@ -15,13 +15,15 @@ spring:
     password: yourpassword # 如果 Redis 有密码，需要填写
     database: 0
 
-## sa-token相关配置
+# sa-token相关配置
 sa-token:
   token-name: satoken       # Token名称
   timeout: 1800             # 有效期(秒)
   activity-timeout: -1      # 无操作自动续签
   is-concurrent: true       # 允许并发登录
   is-share: true            # 共享Cookie
+
+
 ## swagger3.0相关配置
 springdoc:
   api-docs:
