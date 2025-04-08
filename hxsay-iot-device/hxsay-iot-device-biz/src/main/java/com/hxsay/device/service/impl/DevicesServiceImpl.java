@@ -9,7 +9,6 @@ import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import hxsay.iot.common.exception.enums.ErrorCodeConstants;
 import hxsay.iot.common.exception.util.ServiceExceptionUtil;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.security.web.PortResolverImpl;
 import org.springframework.stereotype.Service;
 
 /**
@@ -37,6 +36,16 @@ public class DevicesServiceImpl extends ServiceImpl<DevicesMapper, Device> imple
         String deviceNo = device.getDeviceNo();
         LambdaQueryWrapper<Device> queryWrapper = new LambdaQueryWrapper<>();
         queryWrapper.eq(Device::getDeviceName,deviceName).or().eq(Device::getDeviceNo,deviceNo);
+        Long count = devicesMapper.selectCount(queryWrapper);
+        if(count > 0){
+            throw ServiceExceptionUtil.exception(ErrorCodeConstants.DEVICES_EXISTS);
+        }
+    }
+
+    @Override
+    public void checkDeviceExist(Long deviceId){
+        LambdaQueryWrapper<Device> queryWrapper = new LambdaQueryWrapper<>();
+        queryWrapper.eq(Device::getId,deviceId);
         Long count = devicesMapper.selectCount(queryWrapper);
         if(count > 0){
             throw ServiceExceptionUtil.exception(ErrorCodeConstants.DEVICES_EXISTS);

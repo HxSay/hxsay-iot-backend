@@ -4,27 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]找回一些鉴权的功能">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备管理模块功能开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/.npmrc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/babel.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/jsconfig.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/pnpm-lock.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/public/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/public/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/src/App.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/src/assets/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/src/components/HelloWorld.vue" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/src/main.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxiot-web/vue.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/enums/RoleTypeEnum.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/domain/enums/RoleTypeEnum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/dao/Device.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/dao/Device.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/xml/DevicesMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/xml/DevicesMapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/IDevicesService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/IDevicesService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,7 +113,7 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.DeviceServiceApplication">
+  <component name="RunManager" selected="Application.MPFastGenerator">
     <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.MPFastGenerator" />
       <module name="hxsay-iot-device-biz" />
@@ -226,8 +211,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Spring Boot.DeviceServiceApplication" />
         <item itemvalue="Application.MPFastGenerator" />
+        <item itemvalue="Spring Boot.DeviceServiceApplication" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
