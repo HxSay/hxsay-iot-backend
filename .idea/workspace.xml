@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]设备报警功能开发完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/intercepter/SecurityConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/DevicesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/DevicesController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/bootstrap.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

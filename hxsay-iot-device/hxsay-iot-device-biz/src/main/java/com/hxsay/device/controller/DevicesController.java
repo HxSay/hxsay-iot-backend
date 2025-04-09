@@ -25,22 +25,26 @@ public class DevicesController {
     private IDevicesService devicesService;
 
     @PostMapping("/add")
-    public void addDevice(@RequestBody Device device) {
-        devicesService.save(device);
+    public CommonResult<String> addDevice(@RequestBody Device device) {
+        devicesService.addDevice(device);
+        return CommonResult.success("添加成功");
     }
 
     @PutMapping("/update")
-    public void updateDevice(@RequestBody Device device) {
+    public CommonResult<String> updateDevice(@RequestBody Device device) {
         devicesService.updateById(device);
+        return CommonResult.success("修改成功");
     }
 
     @DeleteMapping("/delete")
-    public void deleteDevice(@RequestBody Device device) {
+    public CommonResult<String> deleteDevice(@RequestBody Device device) {
         devicesService.removeById(device);
+        return CommonResult.success("删除成功");
     }
 
     @GetMapping("/list")
-    public CommonResult<IPage<Device>> listDevices(Integer pageSize,Integer pageNum) {
+    public CommonResult<IPage<Device>> listDevices( @RequestParam("pageSize")  Integer pageSize,
+                                                    @RequestParam("pageNum") Integer pageNum) {
         IPage<Device> page = new Page<>(pageNum, pageSize);
         IPage<Device> deviceIPage = devicesService.listDevices(page);
         return CommonResult.success(deviceIPage);
