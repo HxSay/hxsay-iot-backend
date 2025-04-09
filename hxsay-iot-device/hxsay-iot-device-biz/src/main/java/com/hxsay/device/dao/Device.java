@@ -7,6 +7,8 @@ import com.baomidou.mybatisplus.annotation.TableName;
 import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+
+import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -18,8 +20,7 @@ import lombok.Setter;
  * @author hxsay
  * @since 2025-04-08
  */
-@Getter
-@Setter
+@Data
 @TableName("devices")
 public class Device implements Serializable {
 
@@ -60,4 +61,10 @@ public class Device implements Serializable {
 
     @TableField("update_time")
     private LocalDateTime updateTime;
+
+    @TableField("parentId")
+    private Long parentId = -1L;
+
+    private Long level;
+    private Integer nodeType;
 }

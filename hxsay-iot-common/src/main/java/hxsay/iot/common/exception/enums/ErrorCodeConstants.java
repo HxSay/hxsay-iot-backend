@@ -165,6 +165,10 @@ public interface ErrorCodeConstants {
 
     // ========== 设备管理相关 1002029000 ==========
     ErrorCode DEVICES_NOT_EXISTS = new ErrorCode(1002029000, "设备不存在");
+    //父设备不存在
+    ErrorCode DEVICES_PARENT_NOT_EXISTS = new ErrorCode(1002029002, "父设备不存在");
     ErrorCode DEVICES_EXISTS = new ErrorCode(1002029001, "设备已存在");
+    //设备ID非法
+    ErrorCode DEVICES_ID_ILLEGAL = new ErrorCode(1002029003, "设备ID非法");
 
 }

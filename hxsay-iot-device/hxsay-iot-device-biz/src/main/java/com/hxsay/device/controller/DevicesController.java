@@ -24,9 +24,9 @@ public class DevicesController {
     @Autowired
     private IDevicesService devicesService;
 
-    @PostMapping("/add")
-    public CommonResult<String> addDevice(@RequestBody Device device) {
-        devicesService.addDevice(device);
+    @PostMapping("/addRootDevice")
+    public CommonResult<String> addRootDevice(@RequestBody Device device) {
+        devicesService.addRootDevice(device);
         return CommonResult.success("添加成功");
     }
 
@@ -48,6 +48,12 @@ public class DevicesController {
         IPage<Device> page = new Page<>(pageNum, pageSize);
         IPage<Device> deviceIPage = devicesService.listDevices(page);
         return CommonResult.success(deviceIPage);
+    }
+
+    @PostMapping("/addChildDevice")
+    public CommonResult<String> addChildDevice(@RequestBody Device device) {
+        devicesService.addChildDevice(device);
+        return CommonResult.success("添加成功");
     }
 
 }
