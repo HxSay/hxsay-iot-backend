@@ -1,5 +1,6 @@
 package com.hxsay.device.controller;
 
+import com.hxsay.device.dao.param.SparePartStockInParam;
 import com.hxsay.device.dao.pojo.SparePart;
 import com.hxsay.device.dao.vo.BatchSparePartVo;
 import com.hxsay.device.service.ISparePartService;
@@ -33,6 +34,11 @@ public class SparePartController {
     public CommonResult<List<BatchSparePartVo>> batchSparePartLegder(@RequestBody List<SparePart> sparePart){
         List<BatchSparePartVo> voList = sparePartService.batchSparePartLegder(sparePart);
         return CommonResult.success(voList);
+    }
+
+    @PostMapping("/sparePartStockIn")
+    public CommonResult<Boolean> sparePartStockIn(@RequestBody SparePartStockInParam stockInParam){
+        return CommonResult.success(true);
     }
 
 }

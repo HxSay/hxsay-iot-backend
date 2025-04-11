@@ -2,6 +2,7 @@ package com.hxsay.device.service;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.service.IService;
+import com.hxsay.device.dao.param.SparePartStockInParam;
 import com.hxsay.device.dao.pojo.SparePart;
 import com.hxsay.device.dao.vo.BatchSparePartVo;
 
@@ -22,4 +23,5 @@ public interface ISparePartService extends IService<SparePart> {
     public IPage<SparePart> listSparePart(IPage<SparePart> page);
     public void sparePartLegder(SparePart sparePart);
     public List<BatchSparePartVo> batchSparePartLegder(List<SparePart> sparePart);
+    public void sparePartStockIn(SparePartStockInParam stockInParam);
 }

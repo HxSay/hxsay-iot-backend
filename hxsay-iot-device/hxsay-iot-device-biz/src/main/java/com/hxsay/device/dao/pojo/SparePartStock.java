@@ -6,6 +6,8 @@ import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import java.io.Serializable;
 import java.time.LocalDateTime;
+
+import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -20,6 +22,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @TableName("spare_part_stock")
+@Builder
 public class SparePartStock implements Serializable {
 
     private static final long serialVersionUID = 1L;
@@ -30,8 +33,8 @@ public class SparePartStock implements Serializable {
     /**
      * 备件id
      */
-    @TableField("spare_part_id")
-    private Long sparePartId;
+    @TableField("spare_part_no")
+    private String sparePartNo;
 
     /**
      * 库存数量

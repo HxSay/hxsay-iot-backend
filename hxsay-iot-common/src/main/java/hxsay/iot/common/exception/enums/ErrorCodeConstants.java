@@ -174,4 +174,8 @@ public interface ErrorCodeConstants {
     //备品备件相关
     //备件台账已存在
     ErrorCode SPARE_PART_LEGDER_EXISTS = new ErrorCode(1002030000, "备件台账已存在");
+    //备件台账信息不存在
+    ErrorCode SPARE_PART_LEGDER_NOT_EXISTS = new ErrorCode(1002030001, "备件台账信息不存在");
+    //SPARE_PART_STOCK_IN_QUANTITY_LESS_THAN_ZERO
+    ErrorCode SPARE_PART_STOCK_IN_QUANTITY_LESS_THAN_ZERO = new ErrorCode(1002030002, "备件入库数量不能小于0");
 }
