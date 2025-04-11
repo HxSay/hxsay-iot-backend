@@ -171,4 +171,7 @@ public interface ErrorCodeConstants {
     //设备ID非法
     ErrorCode DEVICES_ID_ILLEGAL = new ErrorCode(1002029003, "设备ID非法");
 
+    //备品备件相关
+    //备件台账已存在
+    ErrorCode SPARE_PART_LEGDER_EXISTS = new ErrorCode(1002030000, "备件台账已存在");
 }
