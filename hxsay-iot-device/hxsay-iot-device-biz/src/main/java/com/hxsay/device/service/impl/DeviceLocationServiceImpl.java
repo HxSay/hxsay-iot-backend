@@ -1,6 +1,6 @@
 package com.hxsay.device.service.impl;
 
-import com.hxsay.device.dao.DeviceLocation;
+import com.hxsay.device.dao.pojo.DeviceLocation;
 import com.hxsay.device.mapper.DeviceLocationMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.service.IDeviceLocationService;

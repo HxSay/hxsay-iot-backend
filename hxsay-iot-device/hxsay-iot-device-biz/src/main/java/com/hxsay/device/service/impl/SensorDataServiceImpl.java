@@ -1,7 +1,7 @@
 package com.hxsay.device.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.hxsay.device.dao.SensorData;
+import com.hxsay.device.dao.pojo.SensorData;
 import com.hxsay.device.mapper.SensorDataMapper;
 import com.hxsay.device.service.IDevicesService;
 import com.hxsay.device.service.ISensorDataService;

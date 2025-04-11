@@ -2,7 +2,7 @@ package com.hxsay.device.service;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.hxsay.device.dao.SparePart;
+import com.hxsay.device.dao.pojo.SparePart;
 import com.hxsay.device.dao.vo.BatchSparePartVo;
 
 import java.util.List;

@@ -1,6 +1,6 @@
 package com.hxsay.device.service.impl;
 
-import com.hxsay.device.dao.DeviceAlarm;
+import com.hxsay.device.dao.pojo.DeviceAlarm;
 import com.hxsay.device.mapper.DeviceAlarmMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.service.IDeviceAlarmService;

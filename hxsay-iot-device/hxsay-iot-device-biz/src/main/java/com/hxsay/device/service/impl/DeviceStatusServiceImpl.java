@@ -1,7 +1,7 @@
 package com.hxsay.device.service.impl;
 
 
-import com.hxsay.device.dao.DeviceStatus;
+import com.hxsay.device.dao.pojo.DeviceStatus;
 import com.hxsay.device.mapper.DeviceStatusMapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.service.IDeviceStatusService;

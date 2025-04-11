@@ -1,4 +1,4 @@
-package com.hxsay.device.dao;
+package com.hxsay.device.dao.pojo;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
@@ -20,37 +20,28 @@ import lombok.Setter;
  */
 @Getter
 @Setter
-@TableName("sensor_data")
-public class SensorData implements Serializable {
+@TableName("device_alarm")
+public class DeviceAlarm implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
 
-    /**
-     * 设备id，对应设备表的主键
-     */
     @TableField("device_id")
     private Long deviceId;
 
-    /**
-     * 传感器类型
-     */
-    @TableField("sensor_type")
-    private String sensorType;
+    @TableField("alarm_type")
+    private Byte alarmType;
 
-    /**
-     * 值
-     */
-    @TableField("value")
-    private BigDecimal value;
+    @TableField("alarm_time")
+    private LocalDateTime alarmTime;
 
-    /**
-     * 收集时间
-     */
-    @TableField("collect_time")
-    private LocalDateTime collectTime;
+    @TableField("description")
+    private String description;
+
+    @TableField("is_handled")
+    private Byte isHandled;
 
     /**
      * 创建时间
@@ -83,8 +74,8 @@ public class SensorData implements Serializable {
     private Boolean delFlag;
 
     /**
-     * 传感器名称
+     * 海拔
      */
-    @TableField("sensor_name")
-    private String sensorName;
+    @TableField("altitude")
+    private BigDecimal altitude;
 }

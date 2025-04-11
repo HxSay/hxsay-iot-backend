@@ -3,7 +3,7 @@ package com.hxsay.device.service.impl;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.hxsay.device.Constants.DeviceNodeEnum;
-import com.hxsay.device.dao.Device;
+import com.hxsay.device.dao.pojo.Device;
 import com.hxsay.device.mapper.DevicesMapper;
 import com.hxsay.device.service.IDevicesService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;

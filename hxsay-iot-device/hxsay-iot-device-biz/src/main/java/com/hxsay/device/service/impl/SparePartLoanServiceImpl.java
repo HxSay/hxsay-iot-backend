@@ -3,7 +3,7 @@ package com.hxsay.device.service.impl;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.hxsay.device.dao.SparePartLoan;
+import com.hxsay.device.dao.pojo.SparePartLoan;
 import com.hxsay.device.mapper.SparePartLoanMapper;
 import com.hxsay.device.service.ISparePartLoanService;
 import org.springframework.stereotype.Service;

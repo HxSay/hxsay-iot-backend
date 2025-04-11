@@ -1,4 +1,4 @@
-package com.hxsay.device.dao;
+package com.hxsay.device.dao.pojo;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;

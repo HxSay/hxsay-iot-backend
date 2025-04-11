@@ -1,5 +1,5 @@
 package com.hxsay.device.service;
-import com.hxsay.device.dao.DeviceAlarm;
+import com.hxsay.device.dao.pojo.DeviceAlarm;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**

@@ -2,7 +2,7 @@ package com.hxsay.device.controller;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.hxsay.device.dao.Device;
+import com.hxsay.device.dao.pojo.Device;
 import com.hxsay.device.service.IDevicesService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.tags.Tag;

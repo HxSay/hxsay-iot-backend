@@ -1,6 +1,6 @@
 package com.hxsay.device.service.impl;
 
-import com.hxsay.device.dao.DeviceSparePartRelation;
+import com.hxsay.device.dao.pojo.DeviceSparePartRelation;
 import com.hxsay.device.mapper.DeviceSparePartRelationMapper;
 import com.hxsay.device.service.IDeviceSparePartRelationService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;

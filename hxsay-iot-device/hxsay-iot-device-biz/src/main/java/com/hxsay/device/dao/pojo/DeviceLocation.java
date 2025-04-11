@@ -1,4 +1,4 @@
-package com.hxsay.device.dao;
+package com.hxsay.device.dao.pojo;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
@@ -9,8 +9,8 @@ import java.time.LocalDateTime;
 
 import jakarta.validation.constraints.NotBlank;
 import lombok.Getter;
+import lombok.NonNull;
 import lombok.Setter;
-import org.springframework.lang.NonNull;
 
 /**
  * <p>
@@ -22,8 +22,8 @@ import org.springframework.lang.NonNull;
  */
 @Getter
 @Setter
-@TableName("device_status")
-public class DeviceStatus implements Serializable {
+@TableName("device_location")
+public class DeviceLocation implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
@@ -31,41 +31,35 @@ public class DeviceStatus implements Serializable {
     private Long id;
 
     /**
-     * 设备id，关键设备表主键id
+     * 设备ID，关联设备表的主键ID
      */
     @TableField("device_id")
-    @NotBlank(message = "设备id不能为空")
+    @NotBlank(message = "设备ID不能为空")
     private Long deviceId;
 
     /**
-     * 设备状态码，0-启用、1-禁用、-1-未知
+     * 矿区	
      */
-    @TableField("status_code")
-    private Byte statusCode;
+    @TableField("mine_area")
+    private String mineArea;
 
     /**
-     * 设备描述、设备备注
+     * 区域
      */
-    @TableField("status_desc")
-    private String statusDesc;
+    @TableField("region")
+    private String region;
 
     /**
-     * 设备运行时间
+     * 经度
      */
-    @TableField("runtime")
-    private Integer runtime;
+    @TableField("longitude")
+    private BigDecimal longitude;
 
     /**
-     * 设备运行温度
+     * 纬度
      */
-    @TableField("temperature")
-    private BigDecimal temperature;
-
-    /**
-     * 设备运行压力
-     */
-    @TableField("pressure")
-    private BigDecimal pressure;
+    @TableField("latitude")
+    private BigDecimal latitude;
 
     /**
      * 创建时间
@@ -96,4 +90,10 @@ public class DeviceStatus implements Serializable {
      */
     @TableField("del_flag")
     private Boolean delFlag;
+
+    /**
+     * 海拔
+     */
+    @TableField("altitude")
+    private BigDecimal altitude;
 }

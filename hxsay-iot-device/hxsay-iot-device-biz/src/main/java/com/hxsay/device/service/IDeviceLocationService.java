@@ -1,7 +1,7 @@
 package com.hxsay.device.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.hxsay.device.dao.DeviceLocation;
+import com.hxsay.device.dao.pojo.DeviceLocation;
 import org.apache.ibatis.annotations.Mapper;
 
 /**

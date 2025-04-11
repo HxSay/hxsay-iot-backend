@@ -1,7 +1,7 @@
 package com.hxsay.device.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.hxsay.device.dao.DeviceSparePartRelation;
+import com.hxsay.device.dao.pojo.DeviceSparePartRelation;
 import org.apache.ibatis.annotations.Mapper;
 
 /**

@@ -1,7 +1,7 @@
 package com.hxsay.device.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.hxsay.device.dao.DeviceSparePartRelation;
+import com.hxsay.device.dao.pojo.DeviceSparePartRelation;
 
 /**
  * <p>

@@ -1,10 +1,11 @@
-package com.hxsay.device.dao;
+package com.hxsay.device.dao.pojo;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import java.io.Serializable;
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import lombok.Getter;
 import lombok.Setter;
@@ -15,12 +16,12 @@ import lombok.Setter;
  * </p>
  *
  * @author hxsay
- * @since 2025-04-11
+ * @since 2025-04-08
  */
 @Getter
 @Setter
-@TableName("spare_part_stock")
-public class SparePartStock implements Serializable {
+@TableName("sensor_data")
+public class SensorData implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
@@ -28,34 +29,28 @@ public class SparePartStock implements Serializable {
     private Long id;
 
     /**
-     * 备件id
+     * 设备id，对应设备表的主键
      */
-    @TableField("spare_part_id")
-    private Long sparePartId;
+    @TableField("device_id")
+    private Long deviceId;
 
     /**
-     * 库存数量
+     * 传感器类型
      */
-    @TableField("stock_quantity")
-    private Integer stockQuantity;
+    @TableField("sensor_type")
+    private String sensorType;
 
     /**
-     * 仓库位置
+     * 值
      */
-    @TableField("storage_location")
-    private String storageLocation;
+    @TableField("value")
+    private BigDecimal value;
 
     /**
-     * 安全库存预警值（低于此值触发预警）
+     * 收集时间
      */
-    @TableField("safety_stock")
-    private Integer safetyStock;
-
-    /**
-     * 库存更新时间	
-     */
-    @TableField("last_update_time")
-    private LocalDateTime lastUpdateTime;
+    @TableField("collect_time")
+    private LocalDateTime collectTime;
 
     /**
      * 创建时间
@@ -86,4 +81,10 @@ public class SparePartStock implements Serializable {
      */
     @TableField("del_flag")
     private Boolean delFlag;
+
+    /**
+     * 传感器名称
+     */
+    @TableField("sensor_name")
+    private String sensorName;
 }

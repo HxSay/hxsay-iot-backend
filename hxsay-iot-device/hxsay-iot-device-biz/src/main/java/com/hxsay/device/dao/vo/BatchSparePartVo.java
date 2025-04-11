@@ -1,6 +1,6 @@
 package com.hxsay.device.dao.vo;
 
-import com.hxsay.device.dao.SparePart;
+import com.hxsay.device.dao.pojo.SparePart;
 import lombok.Builder;
 import lombok.Data;
 

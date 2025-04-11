@@ -1,6 +1,6 @@
 package com.hxsay.device.mapper;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.hxsay.device.dao.Device;
+import com.hxsay.device.dao.pojo.Device;
 import org.apache.ibatis.annotations.Mapper;
 
 /**

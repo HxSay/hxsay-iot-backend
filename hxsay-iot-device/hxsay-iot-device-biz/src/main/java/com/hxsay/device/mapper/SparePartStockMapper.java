@@ -1,7 +1,7 @@
 package com.hxsay.device.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.hxsay.device.dao.SparePartStock;
+import com.hxsay.device.dao.pojo.SparePartStock;
 
 /**
  * <p>
