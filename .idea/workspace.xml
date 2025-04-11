@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备品备件基础信息表开发完成">
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备件领用归还记录基本功能开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/MPFastGenerator.java" afterDir="false" />
     </list>
@@ -323,14 +323,7 @@
       <workItem from="1743647954736" duration="1542000" />
       <workItem from="1743649562517" duration="3452000" />
       <workItem from="1744093409101" duration="1340000" />
-      <workItem from="1744337114257" duration="2404000" />
-    </task>
-    <task id="LOCAL-00009" summary="[feat]用户-岗位关联功能开发模板代码生成完毕">
-      <created>1718270684942</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1718270684942</updated>
+      <workItem from="1744337114257" duration="2668000" />
     </task>
     <task id="LOCAL-00010" summary="[feat]岗位的Service层开发完毕">
       <created>1718347920800</created>
@@ -668,7 +661,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744339683934</updated>
     </task>
-    <option name="localTasksCounter" value="58" />
+    <task id="LOCAL-00058" summary="[feat]备件领用归还记录基本功能开发完成">
+      <created>1744340339386</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1744340339386</updated>
+    </task>
+    <option name="localTasksCounter" value="59" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -687,7 +687,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]系统模块，数据字典基础功能开发完毕" />
     <MESSAGE value="[feat]考试系统的curd模块开发完成" />
     <MESSAGE value="[feat]项目打包bug修复完成" />
     <MESSAGE value="[feat]打包问题解决" />
@@ -712,7 +711,8 @@
     <MESSAGE value="[feat]设备报警功能开发完成" />
     <MESSAGE value="[feat]设备管理模块开发完成" />
     <MESSAGE value="[feat]备品备件基础信息表开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]备品备件基础信息表开发完成" />
+    <MESSAGE value="[feat]备件领用归还记录基本功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]备件领用归还记录基本功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
