@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备件入库和批量备件入库开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/dao/param/SparePartStockInParam.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备件入库功能开发完成">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/SparePartController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/SparePartController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/dao/pojo/SparePartStock.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/dao/pojo/SparePartStock.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/ISparePartService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/ISparePartService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/SparePartServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/SparePartServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/SparePartMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/SparePartMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/SparePartStockMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/mapper/SparePartStockMapper.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -115,7 +111,7 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MPFastGenerator">
+  <component name="RunManager" selected="Spring Boot.DeviceServiceApplication">
     <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.MPFastGenerator" />
       <module name="hxsay-iot-device-biz" />
@@ -213,8 +209,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MPFastGenerator" />
         <item itemvalue="Spring Boot.DeviceServiceApplication" />
+        <item itemvalue="Application.MPFastGenerator" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
@@ -328,14 +324,9 @@
       <workItem from="1743647954736" duration="1542000" />
       <workItem from="1743649562517" duration="3452000" />
       <workItem from="1744093409101" duration="1340000" />
-      <workItem from="1744337114257" duration="7845000" />
-    </task>
-    <task id="LOCAL-00014" summary="[feat]部门模板代码生成完成">
-      <created>1718353503527</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1718353503527</updated>
+      <workItem from="1744337114257" duration="7931000" />
+      <workItem from="1744356021447" duration="1625000" />
+      <workItem from="1744591346925" duration="2631000" />
     </task>
     <task id="LOCAL-00015" summary="[feat]新增部门service层的所有接口的代码逻辑">
       <created>1718632925989</created>
@@ -673,7 +664,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744353132885</updated>
     </task>
-    <option name="localTasksCounter" value="63" />
+    <task id="LOCAL-00063" summary="[feat]备件入库功能开发完成">
+      <created>1744354708361</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1744354708361</updated>
+    </task>
+    <option name="localTasksCounter" value="64" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -692,7 +690,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]打包问题解决,解决${reversion}无法识别的问题" />
     <MESSAGE value="[feat]选择题提交测试成功" />
     <MESSAGE value="[feat]新增group相关接口的开发" />
     <MESSAGE value="[feat]央企集团增删改查开发完成" />
@@ -717,7 +714,8 @@
     <MESSAGE value="[feat]备件库存基本功能开发完成" />
     <MESSAGE value="[feat]设备与备件关联功能开发完成" />
     <MESSAGE value="[feat]备件入库和批量备件入库开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]备件入库和批量备件入库开发完成" />
+    <MESSAGE value="[feat]备件入库功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]备件入库功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

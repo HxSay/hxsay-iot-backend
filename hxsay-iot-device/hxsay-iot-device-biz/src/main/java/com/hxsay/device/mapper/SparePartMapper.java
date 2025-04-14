@@ -2,6 +2,7 @@ package com.hxsay.device.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.hxsay.device.dao.pojo.SparePart;
+import org.apache.ibatis.annotations.Mapper;
 
 /**
  * <p>
@@ -11,6 +12,7 @@ import com.hxsay.device.dao.pojo.SparePart;
  * @author hxsay
  * @since 2025-04-11
  */
+@Mapper
 public interface SparePartMapper extends BaseMapper<SparePart> {
 
 }
