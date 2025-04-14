@@ -1,5 +1,7 @@
 
 spring:
+  application:
+    name: hxsay-iot-device
   # 解决swagger3和spring boot 3.0的兼容性问题
   mvc:
     pathmatch:

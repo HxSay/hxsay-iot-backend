@@ -18,13 +18,13 @@
         <flatten-maven-plugin.version>1.6.0</flatten-maven-plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <spring-boot.version>3.3.5</spring-boot.version>
+        <spring-boot.version>3.0.2</spring-boot.version>
         <spring-cloud-alibaba.version>2022.0.0.0-RC2</spring-cloud-alibaba.version>
         <mybatis-plus.version>3.2.0</mybatis-plus.version>
         <mybatis-plus-boot-starter.version>3.5.5</mybatis-plus-boot-starter.version>
         <mybatis-plus-join-boot-starter.version>1.4.5</mybatis-plus-join-boot-starter.version>
         <lombok.version>1.18.22</lombok.version>
-        <security.version>6.3.4</security.version>
+        <security.version>6.0.1</security.version>
         <druid.version>1.2.8</druid.version>
         <sl4j.version>2.0.9</sl4j.version>
         <mysql.connector>8.0.28</mysql.connector>
@@ -39,11 +39,12 @@
         <spring-core.version>6.1.14</spring-core.version>
         <spring-security.version>3.3.5</spring-security.version>
         <jwt-token.version>0.11.5</jwt-token.version>
-        <bcrypt.verion>6.3.4</bcrypt.verion>
+        <bcrypt.verion>6.0.1</bcrypt.verion>
         <jackson.version>2.17.2</jackson.version>
         <spring-expression.version>6.1.14</spring-expression.version>
-
-
+        <logback.version>1.4.5</logback.version>
+        <logback-adapter.version>1.0.0</logback-adapter.version>
+        <nacos.client.version>2.2.1</nacos.client.version>
     </properties>
 
     <dependencyManagement>
@@ -99,11 +100,7 @@
                 <artifactId>spring-expression</artifactId>
                 <version>${spring-expression.version}</version>
             </dependency>
-            <dependency>
-                <groupId>io.jsonwebtoken</groupId>
-                <artifactId>jjwt</artifactId>
-                <version>${jwt-token.version}</version>
-            </dependency>
+
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-starter-security</artifactId>
@@ -165,6 +162,30 @@
             <dependency>
                 <groupId>com.alibaba.cloud</groupId>
                 <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
+                <version>${spring-cloud-alibaba.version}</version>
+            </dependency>
+
+            <!-- Maven 示例 -->
+<!--            <dependency>-->
+<!--                <groupId>ch.qos.logback</groupId>-->
+<!--                <artifactId>logback-classic</artifactId>-->
+<!--                <version>${logback.version}</version>-->
+<!--            </dependency>-->
+<!--            <dependency>-->
+<!--                <groupId>com.alibaba.nacos</groupId>-->
+<!--                <artifactId>logback-adapter</artifactId>-->
+<!--                <version>${logback-adapter.version}</version>-->
+<!--            </dependency>-->
+<!--            <dependency>-->
+<!--                <groupId>com.alibaba.nacos</groupId>-->
+<!--                <artifactId>nacos-client</artifactId>-->
+<!--                <version>${nacos.client.version}</version>-->
+<!--            </dependency>-->
+
+            <!-- Spring Cloud Alibaba Nacos Config -->
+            <dependency>
+                <groupId>com.alibaba.cloud</groupId>
+                <artifactId>spring-cloud-starter-alibaba-nacos-config</artifactId>
                 <version>${spring-cloud-alibaba.version}</version>
             </dependency>
             <dependency>
@@ -241,7 +262,17 @@
                 <artifactId>spring-security-core</artifactId>
                 <version>${security.version}</version>
             </dependency>
+            <dependency>
+                <groupId>org.springframework.security</groupId>
+                <artifactId>spring-security-config</artifactId>
+                <version>${security.version}</version>
 
+            </dependency>
+            <dependency>
+                <groupId>org.springframework.security</groupId>
+                <artifactId>spring-security-web</artifactId>
+                <version>${security.version}</version>
+            </dependency>
             <dependency>
                 <groupId>com.alibaba</groupId>
                 <artifactId>druid-spring-boot-starter</artifactId>

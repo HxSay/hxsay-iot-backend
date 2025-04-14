@@ -39,5 +39,15 @@ spring:
       test-on-borrow: false
       test-on-return: false
 
+# Nacos服务地址
+  #spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848
+  # spring.cloud.nacos.config.server-addr=127.0.0.1:8848
 
-
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+        namespace: master
+        # 服务配置，暂时注释，先使用本地配置
+#      config:
+#        server-addr: 127.0.0.1:8848
