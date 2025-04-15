@@ -34,7 +34,7 @@ springdoc:
     path: /swagger-ui.html
 
 server:
-  port: 48080
+  port: 48081
 
 #mybatis-plus:
 #  mapper-locations: classpath:com/hxsay/module/system/user/mapper/xml/*.xml
