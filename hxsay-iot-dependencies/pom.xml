@@ -45,10 +45,16 @@
         <logback.version>1.4.5</logback.version>
         <logback-adapter.version>1.0.0</logback-adapter.version>
         <nacos.client.version>2.2.1</nacos.client.version>
+        <openfeign.version>4.0.0-RC2</openfeign.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-starter-openfeign</artifactId>
+                <version>${openfeign.version}</version>
+            </dependency>
             <!-- **强制 Jackson 版本为 2.17.2（与 Spring Boot 3.3.5 兼容）** -->
             <dependency>
                 <groupId>com.fasterxml.jackson.core</groupId>

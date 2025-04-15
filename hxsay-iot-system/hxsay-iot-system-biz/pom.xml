@@ -29,6 +29,7 @@
             <version>3.8.1</version>
             <scope>test</scope>
         </dependency>
+
         <dependency>
             <groupId>cn.dev33</groupId>
             <artifactId>sa-token-spring-boot3-starter</artifactId>
@@ -163,6 +164,12 @@
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-jackson</artifactId> <!-- 或者 jjwt-gson 用于 Gson 支持 -->
+        </dependency>
+        <dependency>
+            <groupId>org.hxsay.cloud</groupId>
+            <artifactId>hxsay-iot-system-api</artifactId>
+            <version>1.0.0-snapshot</version>
+            <scope>compile</scope>
         </dependency>
 
     </dependencies>

@@ -163,6 +163,12 @@
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt-jackson</artifactId> <!-- 或者 jjwt-gson 用于 Gson 支持 -->
         </dependency>
+        <dependency>
+            <groupId>org.hxsay.cloud</groupId>
+            <artifactId>hxsay-iot-system-api</artifactId>
+            <version>1.0.0-snapshot</version>
+            <scope>compile</scope>
+        </dependency>
 
     </dependencies>
 
