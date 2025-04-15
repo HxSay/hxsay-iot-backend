@@ -1,6 +1,8 @@
 
 spring:
   # 解决swagger3和spring boot 3.0的兼容性问题
+  application:
+    name: hxsay-iot-system
   mvc:
     pathmatch:
       matching-strategy: ant_path_matcher
