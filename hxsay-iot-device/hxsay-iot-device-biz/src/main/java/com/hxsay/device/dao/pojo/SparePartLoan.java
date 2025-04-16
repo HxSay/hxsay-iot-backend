@@ -34,7 +34,7 @@ public class SparePartLoan implements Serializable {
      * 备件id
      */
     @TableField("spare_part_id")
-    private Long sparePartId;
+    private Long sparePartNo;
 
     /**
      * 设备id

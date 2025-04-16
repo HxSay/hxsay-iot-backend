@@ -178,4 +178,12 @@ public interface ErrorCodeConstants {
     ErrorCode SPARE_PART_LEGDER_NOT_EXISTS = new ErrorCode(1002030001, "备件台账信息不存在");
     //SPARE_PART_STOCK_IN_QUANTITY_LESS_THAN_ZERO
     ErrorCode SPARE_PART_STOCK_IN_QUANTITY_LESS_THAN_ZERO = new ErrorCode(1002030002, "备件入库数量不能小于0");
+    //APPLICATION_NOT_FOUND
+    ErrorCode APPLICATION_NOT_FOUND = new ErrorCode(1002030003, "申请记录不存在");
+    //申请单状态错误
+    ErrorCode APPLICATION_STATUS_ERROR = new ErrorCode(1002030004, "申请单状态错误");
+    //SPARE_PART_STOCK_NOT_EXIST
+    ErrorCode SPARE_PART_STOCK_NOT_EXIST = new ErrorCode(1002030005, "备件库存不存在");
+    //SPARE_PART_STOCK_NOT_ENOUGH
+    ErrorCode SPARE_PART_STOCK_NOT_ENOUGH = new ErrorCode(1002030006, "备件库存不足");
 }
