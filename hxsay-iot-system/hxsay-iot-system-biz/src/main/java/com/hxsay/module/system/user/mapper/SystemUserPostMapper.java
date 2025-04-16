@@ -1,11 +1,10 @@
 package com.hxsay.module.system.user.mapper;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
-import com.hxsay.module.system.user.domain.entity.SystemUserPost;
+import hxsay.iot.common.domain.user.entity.SystemUserPost;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
 
-import java.util.Collections;
 import java.util.List;
 
 /**

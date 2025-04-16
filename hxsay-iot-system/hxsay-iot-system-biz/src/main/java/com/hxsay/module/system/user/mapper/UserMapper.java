@@ -1,7 +1,7 @@
 package com.hxsay.module.system.user.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.hxsay.module.system.user.domain.entity.User;
+import hxsay.iot.common.domain.user.entity.User;
 import org.apache.ibatis.annotations.Mapper;
 
 @Mapper

@@ -76,7 +76,7 @@ public class SparePartLoan implements Serializable {
      * 状态
      */
     @TableField("status")
-    private Byte status;
+    private Integer status;
 
     /**
      * 备注
@@ -113,4 +113,13 @@ public class SparePartLoan implements Serializable {
      */
     @TableField("del_flag")
     private Boolean delFlag;
+
+    /**
+     * 审批人id
+     */
+    private Long approverId;
+    /**
+     * 审批人名字
+     */
+    private String approverName;
 }

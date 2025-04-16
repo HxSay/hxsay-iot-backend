@@ -1,4 +1,4 @@
-package com.hxsay.module.system.user.domain.entity;
+package hxsay.iot.common.domain.user.entity;
 
 import hxsay.iot.common.domain.entity.BaseEntity;
 import io.swagger.v3.oas.annotations.media.Schema;

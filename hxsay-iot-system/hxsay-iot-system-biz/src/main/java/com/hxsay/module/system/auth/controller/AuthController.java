@@ -5,7 +5,7 @@ import cn.dev33.satoken.stp.StpUtil;
 import com.hxsay.module.system.auth.dao.dto.LoginDTO;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.IAuthService;
-import com.hxsay.module.system.user.domain.entity.User;
+import hxsay.iot.common.domain.user.entity.User;
 import com.hxsay.module.system.user.service.IUserServie;
 import hxsay.iot.common.domain.entity.CommonResult;
 import org.springframework.beans.factory.annotation.Autowired;

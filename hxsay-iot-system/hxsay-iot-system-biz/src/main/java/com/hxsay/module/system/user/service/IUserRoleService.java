@@ -1,7 +1,7 @@
 package com.hxsay.module.system.user.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
-import com.hxsay.module.system.user.domain.entity.SystemUserRole;
+import hxsay.iot.common.domain.user.entity.SystemUserRole;
 import org.apache.ibatis.annotations.Mapper;
 
 import java.util.List;

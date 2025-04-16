@@ -1,8 +1,7 @@
 package com.hxsay.module.system.user.mapper;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
-import com.baomidou.mybatisplus.extension.conditions.query.LambdaQueryChainWrapper;
-import com.hxsay.module.system.user.domain.entity.SystemUserRole;
+import hxsay.iot.common.domain.user.entity.SystemUserRole;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;

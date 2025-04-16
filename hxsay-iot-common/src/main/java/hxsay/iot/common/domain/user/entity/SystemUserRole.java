@@ -1,4 +1,4 @@
-package com.hxsay.module.system.user.domain.entity;
+package hxsay.iot.common.domain.user.entity;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;

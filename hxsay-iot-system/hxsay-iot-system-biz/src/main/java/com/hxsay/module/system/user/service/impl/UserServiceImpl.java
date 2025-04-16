@@ -6,14 +6,13 @@ import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.module.system.auth.dao.dto.RegisterDTO;
 import com.hxsay.module.system.auth.service.PasswordUtil;
-import com.hxsay.module.system.user.domain.dto.UserDto;
-import com.hxsay.module.system.user.domain.entity.User;
+import hxsay.iot.common.domain.user.dto.UserDto;
+import hxsay.iot.common.domain.user.entity.User;
 import com.hxsay.module.system.user.mapper.UserMapper;
 import com.hxsay.module.system.user.service.IUserServie;
 import hxsay.iot.common.utils.HxBeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Primary;
-import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

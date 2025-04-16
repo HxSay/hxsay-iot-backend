@@ -2,12 +2,11 @@ package com.hxsay.module.system.user.controller;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.hxsay.module.system.user.domain.dto.UserDto;
-import com.hxsay.module.system.user.domain.entity.User;
-import com.hxsay.module.system.user.domain.vo.UserVo;
+import hxsay.iot.common.domain.user.dto.UserDto;
+import hxsay.iot.common.domain.user.entity.User;
+import hxsay.iot.common.domain.user.vo.UserVo;
 import com.hxsay.module.system.user.service.IUserServie;
 import hxsay.iot.common.domain.entity.CommonResult;
-import hxsay.iot.common.exception.domain.ErrorCode;
 import hxsay.iot.common.exception.enums.GlobalErrorCodeConstants;
 import hxsay.iot.common.utils.HxBeanUtils;
 import io.swagger.v3.oas.annotations.Operation;
@@ -17,10 +16,7 @@ import jakarta.validation.Valid;
 import lombok.extern.slf4j.Slf4j;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.security.access.prepost.PreAuthorize;
-import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 

@@ -18,4 +18,5 @@ public interface ISparePartLoanService extends IService<SparePartLoan> {
     public void updateSparePartLoan(SparePartLoan sparePartLoan);
     public void deleteSparePartLoan(SparePartLoan sparePartLoan);
     public IPage<SparePartLoan> listSparePartLoan(IPage<SparePartLoan> page);
+    public void submitApplication(SparePartLoan sparePartLoan);
 }
