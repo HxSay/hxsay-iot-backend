@@ -5,7 +5,7 @@ spring:
     type: com.alibaba.druid.pool.DruidDataSource
     url: jdbc:mysql://127.0.0.1:3306/hxsay-iot?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Hongkong
     username: root
-    password: root
+    password: 726823
     driver-class-name: com.mysql.cj.jdbc.Driver
 
     druid:

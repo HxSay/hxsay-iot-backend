@@ -79,9 +79,11 @@ public class UserController {
     @Operation(summary = "获得用户详情")
     @Parameter(name = "id", description = "编号", required = true, example = "1024")
     public CommonResult<UserVo> getUser(@RequestParam("id") Long id) {
-        User user = userServie.getUser(id);
-        //todo  获得部门数据
-        return success(HxBeanUtils.safeCopyBean(user,UserVo.class));
+            User user = userServie.getUser(id);
+
+            //todo  获得部门数据
+            return CommonResult.success(HxBeanUtils.safeCopyBean(user,UserVo.class));
+
     }
 
     @GetMapping("/list")
