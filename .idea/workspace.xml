@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备件入库功能开发完成">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]备件入库功能开发完成" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -341,13 +339,7 @@
       <workItem from="1744770244924" duration="6259000" />
       <workItem from="1744781570548" duration="1331000" />
       <workItem from="1744787062647" duration="1014000" />
-    </task>
-    <task id="LOCAL-00015" summary="[feat]新增部门service层的所有接口的代码逻辑">
-      <created>1718632925989</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1718632925989</updated>
+      <workItem from="1744790526832" duration="467000" />
     </task>
     <task id="LOCAL-00016" summary="[feat]完成controller层开发">
       <created>1718633455102</created>
@@ -685,7 +677,14 @@
       <option name="project" value="LOCAL" />
       <updated>1744354708361</updated>
     </task>
-    <option name="localTasksCounter" value="64" />
+    <task id="LOCAL-00064" summary="[feat]备件入库功能开发完成">
+      <created>1744790978844</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1744790978844</updated>
+    </task>
+    <option name="localTasksCounter" value="65" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
