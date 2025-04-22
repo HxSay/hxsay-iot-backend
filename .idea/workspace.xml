@@ -4,16 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检计划功能开发完毕!">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/dao/dto/InspectionRecordDetailsReqDto.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检项目新增功能开发完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/config/MinioClientConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/config/MinioConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/service/HxMinioUtils.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordDetailsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordDetailsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/dao/InspectionRecordDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/dao/InspectionRecordDetail.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/mapper/InspectionRecordDetailsMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/mapper/InspectionRecordDetailsMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/IInspectionRecordDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/IInspectionRecordDetailsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/InspectionRecordDetailsServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/InspectionRecordDetailsServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/service/impl/DevicesServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/DeviceServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/DeviceServiceApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/TestController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -350,14 +351,7 @@
       <workItem from="1744679762445" duration="1299000" />
       <workItem from="1744768101757" duration="7606000" />
       <workItem from="1745198244027" duration="9365000" />
-      <workItem from="1745281717516" duration="7600000" />
-    </task>
-    <task id="LOCAL-00023" summary="[feat]选择题提交测试成功">
-      <created>1730864197103</created>
-      <option name="number" value="00023" />
-      <option name="presentableId" value="LOCAL-00023" />
-      <option name="project" value="LOCAL" />
-      <updated>1730864197103</updated>
+      <workItem from="1745281717516" duration="14569000" />
     </task>
     <task id="LOCAL-00024" summary="[feat]选择题提交测试成功">
       <created>1734502953880</created>
@@ -695,7 +689,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745289154494</updated>
     </task>
-    <option name="localTasksCounter" value="72" />
+    <task id="LOCAL-00072" summary="[feat]巡检项目新增功能开发完成">
+      <created>1745290655503</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1745290655503</updated>
+    </task>
+    <option name="localTasksCounter" value="73" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -714,7 +715,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]修改登录注册的一些问题" />
     <MESSAGE value="[feat]登录注册功能调试完成" />
     <MESSAGE value="[feat]修改权限上的一些功能" />
     <MESSAGE value="[feat]角色管理功能前端联调完毕" />
@@ -739,7 +739,8 @@
     <MESSAGE value="[feat]备件领用出库完成" />
     <MESSAGE value="[feat]设备巡检基础表单导入完成" />
     <MESSAGE value="[feat]巡检计划功能开发完毕!" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]巡检计划功能开发完毕!" />
+    <MESSAGE value="[feat]巡检项目新增功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]巡检项目新增功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -758,6 +759,11 @@
           <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/controller/SystemRoleController.java</url>
           <line>41</line>
           <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/config/MinioClientConfig.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="26" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
