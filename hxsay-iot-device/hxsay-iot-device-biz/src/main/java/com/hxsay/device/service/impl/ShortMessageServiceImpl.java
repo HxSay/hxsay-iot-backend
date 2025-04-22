@@ -3,11 +3,14 @@ package com.hxsay.device.service.impl;
 import api.system.SystemServiceApi;
 import com.hxsay.device.service.IShortMessageService;
 import hxsay.iot.common.domain.user.entity.User;
+import jakarta.annotation.Resource;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
+@Service
 public class ShortMessageServiceImpl implements IShortMessageService {
 
-    @Autowired
+    @Resource
     SystemServiceApi systemServiceApi;
     // 发送短信的逻辑
     @Override

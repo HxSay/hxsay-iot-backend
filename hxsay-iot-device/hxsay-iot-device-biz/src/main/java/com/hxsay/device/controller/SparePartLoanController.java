@@ -3,6 +3,7 @@ package com.hxsay.device.controller;
 import com.hxsay.device.dao.pojo.SparePartLoan;
 import com.hxsay.device.service.ISparePartLoanService;
 import hxsay.iot.common.domain.entity.CommonResult;
+import jakarta.annotation.Resource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,7 +21,7 @@ import java.util.List;
 @RequestMapping("/sparePartLoan")
 public class SparePartLoanController {
 
-    @Autowired
+    @Resource
     ISparePartLoanService loanService;
 
     @PostMapping("/submitApplication")

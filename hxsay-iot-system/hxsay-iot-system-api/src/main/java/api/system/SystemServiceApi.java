@@ -11,5 +11,6 @@ public interface SystemServiceApi {
     @GetMapping("/feignTest")
     String feignTest();
 
+    @GetMapping("/user/selectUserById")
     User selectUserById(Long id);
 }
