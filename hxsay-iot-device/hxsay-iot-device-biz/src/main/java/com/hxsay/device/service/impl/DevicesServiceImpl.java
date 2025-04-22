@@ -83,6 +83,9 @@ public class DevicesServiceImpl extends ServiceImpl<DevicesMapper, Device> imple
 
     @Override
     public void checkDeviceExist(Long deviceId){
+        if(deviceId == null){
+            throw ServiceExceptionUtil.exception(ErrorCodeConstants.DEVICES_ID_ILLEGAL);
+        }
         LambdaQueryWrapper<Device> queryWrapper = new LambdaQueryWrapper<>();
         queryWrapper.eq(Device::getId,deviceId);
         Long count = devicesMapper.selectCount(queryWrapper);

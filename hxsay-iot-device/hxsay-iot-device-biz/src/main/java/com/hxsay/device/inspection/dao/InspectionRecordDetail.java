@@ -20,7 +20,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @TableName("inspection_record_details")
-public class InspectionRecordDetails implements Serializable {
+public class InspectionRecordDetail implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
@@ -32,6 +32,7 @@ public class InspectionRecordDetails implements Serializable {
      */
     @TableField("device_id")
     private Long deviceId;
+    private String deviceName;
 
     /**
      * 记录类型：	1 - 选择项	2 - 填报项
@@ -92,4 +93,6 @@ public class InspectionRecordDetails implements Serializable {
      */
     @TableField("del_flag")
     private Boolean delFlag;
+
+    private Integer companyId;
 }

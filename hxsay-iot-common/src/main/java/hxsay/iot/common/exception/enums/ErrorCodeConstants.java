@@ -189,4 +189,6 @@ public interface ErrorCodeConstants {
     //巡检相关报错
     //巡检类型不存在
     ErrorCode INSPECTION_TYPE_NOT_EXISTS = new ErrorCode(1002031000, "巡检类型不存在");
+    //INSPECTION_RECORD_DETAILS_EMPTY
+    ErrorCode INSPECTION_RECORD_DETAILS_EMPTY = new ErrorCode(1002031001, "巡检记录详情为空");
 }

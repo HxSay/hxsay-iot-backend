@@ -1,7 +1,7 @@
 package com.hxsay.device.inspection.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.hxsay.device.inspection.dao.InspectionRecordDetails;
+import com.hxsay.device.inspection.dao.InspectionRecordDetail;
 import org.apache.ibatis.annotations.Mapper;
 
 /**
@@ -13,6 +13,6 @@ import org.apache.ibatis.annotations.Mapper;
  * @since 2025-04-22
  */
 @Mapper
-public interface InspectionRecordDetailsMapper extends BaseMapper<InspectionRecordDetails> {
+public interface InspectionRecordDetailsMapper extends BaseMapper<InspectionRecordDetail> {
 
 }
