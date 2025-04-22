@@ -30,7 +30,7 @@ public class InspectionPlan implements Serializable {
     /**
      * 巡检计划类型：	1 - 日检	2 - 周检	3 - 月检	4 - 半年检	5 - 年检
      */
-    private Byte cycleType;
+    private Integer cycleType;
 
     /**
      * 巡检周期值，如周检就是7天

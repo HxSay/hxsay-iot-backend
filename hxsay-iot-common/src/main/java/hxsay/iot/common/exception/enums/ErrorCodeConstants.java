@@ -186,4 +186,7 @@ public interface ErrorCodeConstants {
     ErrorCode SPARE_PART_STOCK_NOT_EXIST = new ErrorCode(1002030005, "备件库存不存在");
     //SPARE_PART_STOCK_NOT_ENOUGH
     ErrorCode SPARE_PART_STOCK_NOT_ENOUGH = new ErrorCode(1002030006, "备件库存不足");
+    //巡检相关报错
+    //巡检类型不存在
+    ErrorCode INSPECTION_TYPE_NOT_EXISTS = new ErrorCode(1002031000, "巡检类型不存在");
 }
