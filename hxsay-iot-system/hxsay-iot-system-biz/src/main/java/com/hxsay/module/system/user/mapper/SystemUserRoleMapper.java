@@ -6,6 +6,7 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;
 import org.apache.ibatis.annotations.Select;
+import org.apache.ibatis.annotations.Update;
 
 import java.util.List;
 
@@ -89,4 +90,13 @@ public interface SystemUserRoleMapper extends BaseMapper<SystemUserRole> {
             "JOIN role r ON sur.role_id = r.id " +
             "WHERE sur.user_id = #{userId}")
     List<String> getRolesByUserId(@Param("userId") Long userId);
+
+    @Select("SELECT r.type " +
+            "FROM system_user_role sur " +
+            "JOIN role r ON sur.role_id = r.id " +
+            "WHERE sur.user_id = #{userId}")
+    int getTypeByUserId(@Param("userId") Long userId);
+
+
+
 }

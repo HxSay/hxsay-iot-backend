@@ -1,5 +1,7 @@
 package hxsay.iot.common.domain.user.entity;
 
+import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.TableName;
 import hxsay.iot.common.domain.entity.BaseEntity;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.*;
@@ -8,6 +10,7 @@ import lombok.Data;
 import java.time.LocalDateTime;
 
 @Data
+
 public class User extends BaseEntity {
   private long id;
 
@@ -17,12 +20,14 @@ public class User extends BaseEntity {
   @Size(min = 4, max = 30, message = "用户账号长度为 4-30 个字符")
   private String userName;
 
+
   @Schema(description = "用户昵称", example = "浣熊")
   @Size(max = 30, message = "用户昵称长度不能超过30个字符")
   private String nickName;
 
   @Schema(description = "备注", example = "我是一个用户")
   private String note;
+
 
   @Schema(description = "部门ID", example = "我是一个用户")
   private long deptId;
