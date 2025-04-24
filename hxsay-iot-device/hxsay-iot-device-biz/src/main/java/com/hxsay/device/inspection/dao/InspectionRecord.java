@@ -48,8 +48,8 @@ public class InspectionRecord implements Serializable {
     /**
      * 巡检人
      */
-    @TableField("inspector")
-    private String inspector;
+    @TableField("inspector_id")
+    private Long inspectorId;
 
     /**
      * 检查项
@@ -110,4 +110,8 @@ public class InspectionRecord implements Serializable {
      */
     @TableField("del_flag")
     private Boolean delFlag;
+
+    private Long approverId;
+
+    private Long regionId;
 }

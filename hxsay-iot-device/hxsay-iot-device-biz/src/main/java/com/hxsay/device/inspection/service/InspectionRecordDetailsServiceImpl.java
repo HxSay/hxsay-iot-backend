@@ -8,6 +8,7 @@ import com.hxsay.device.inspection.mapper.InspectionRecordDetailsMapper;
 import com.hxsay.device.service.IDevicesService;
 import hxsay.iot.common.exception.enums.ErrorCodeConstants;
 import hxsay.iot.common.exception.util.ServiceExceptionUtil;
+import hxsay.iot.common.utils.HxStringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -51,5 +52,19 @@ public class InspectionRecordDetailsServiceImpl extends ServiceImpl<InspectionRe
         queryWrapper.orderByAsc(InspectionRecordDetail::getId);
         List<InspectionRecordDetail> list = list(queryWrapper);
         return list;
+    }
+
+    @Override
+    public void isDetailIdExist(String checkItemIds) {
+        // checkItemIds得格式形如1,2,3,...，按照逗号将其id分开
+        List<Long> idList = HxStringUtils.stringToLongList(checkItemIds);
+        if(idList == null || idList.isEmpty()){
+            throw ServiceExceptionUtil.exception(ErrorCodeConstants.INSPECTION_RECORD_DETAILS_EMPTY);
+        }
+        LambdaQueryWrapper<InspectionRecordDetail> queryWrapper = new LambdaQueryWrapper<>();
+        queryWrapper.in(InspectionRecordDetail::getId,idList);
+        if(list(queryWrapper) == null || list(queryWrapper).isEmpty()){
+            throw ServiceExceptionUtil.exception(ErrorCodeConstants.INSPECTION_RECORD_DETAILS_NOT_EXIST);
+        }
     }
 }

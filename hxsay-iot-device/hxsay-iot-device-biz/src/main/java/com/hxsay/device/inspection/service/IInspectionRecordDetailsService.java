@@ -21,4 +21,5 @@ public interface IInspectionRecordDetailsService extends IService<InspectionReco
      * 根据设备id查询巡检项配置
      */
     List<InspectionRecordDetail> getInspectionRecordDetailByDeviceId(Long companyId,Long deviceId);
+    void isDetailIdExist(String checkItemIds);
 }

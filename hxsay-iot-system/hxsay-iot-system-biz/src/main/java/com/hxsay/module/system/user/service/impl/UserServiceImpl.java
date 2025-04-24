@@ -252,4 +252,9 @@ public class UserServiceImpl extends ServiceImpl<UserMapper, User> implements IU
         return this.page(page);
     }
 
+    @Override
+    public User selectUserById(Long userId) {
+        return userMapper.selectById(userId);
+    }
+
 }

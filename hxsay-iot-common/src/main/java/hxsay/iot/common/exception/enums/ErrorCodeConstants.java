@@ -191,4 +191,12 @@ public interface ErrorCodeConstants {
     ErrorCode INSPECTION_TYPE_NOT_EXISTS = new ErrorCode(1002031000, "巡检类型不存在");
     //INSPECTION_RECORD_DETAILS_EMPTY
     ErrorCode INSPECTION_RECORD_DETAILS_EMPTY = new ErrorCode(1002031001, "巡检记录详情为空");
+
+    //DEVICES_INSPECTION_REGION_DUPLICATE
+    ErrorCode DEVICES_INSPECTION_REGION_DUPLICATE = new ErrorCode(1002031002, "设备巡检区域重复");
+    //参数错粗
+    //INVALID_PARAM_ID_LIST
+    ErrorCode INVALID_PARAM_ID_LIST = new ErrorCode(1002031002, "参数错误：idList");
+    //INSPECTION_RECORD_DETAILS_NOT_EXIST
+    ErrorCode INSPECTION_RECORD_DETAILS_NOT_EXIST = new ErrorCode(1002031003, "巡检记录详情不存在");
 }

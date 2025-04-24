@@ -13,4 +13,7 @@ public interface SystemServiceApi {
 
     @GetMapping("/user/selectUserById")
     User selectUserById(Long id);
+
+    @GetMapping("/user/checkUserExist")
+    void checkUserExist(Long userId);
 }

@@ -28,4 +28,5 @@ public interface IUserServie extends IService<User> {
     User register(RegisterDTO dto);
 
     IPage<User> getAllUsersByPage(Page<User> page);
+    User selectUserById(Long userId);
 }
