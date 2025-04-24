@@ -47,11 +47,19 @@
         <nacos.client.version>2.2.1</nacos.client.version>
         <openfeign.version>4.0.0-RC2</openfeign.version>
         <minio.version>8.5.5</minio.version>
+        <mongo.version>3.3.7</mongo.version>
 
     </properties>
 
     <dependencyManagement>
+
         <dependencies>
+            <!-- Spring Data MongoDB -->
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-data-mongodb</artifactId>
+                <version>${mongo.version}</version>
+            </dependency>
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-starter-test</artifactId>

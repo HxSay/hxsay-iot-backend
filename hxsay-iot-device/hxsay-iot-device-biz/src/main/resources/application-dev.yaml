@@ -40,7 +40,9 @@ spring:
       test-while-idle: true
       test-on-borrow: false
       test-on-return: false
-
+  data:
+    mongodb:
+      uri: mongodb://127.0.0.1:27017/test
   cloud:
     nacos:
       server-addr: 127.0.0.1:8848 # Nacos 服务器地址
@@ -60,3 +62,5 @@ minio:
   accessKey: minioadmin
   secretKey: minioadmin123
   bucketName: test
+
+
