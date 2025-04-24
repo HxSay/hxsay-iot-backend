@@ -1,6 +1,7 @@
 package com.hxsay.device.inspection.controller;
 
 import com.hxsay.device.inspection.dao.InspectionRecord;
+import com.hxsay.device.inspection.dao.dto.InsRecordDto;
 import com.hxsay.device.inspection.service.IInspectionRecordService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -27,11 +28,22 @@ public class InspectionRecordController {
     private IInspectionRecordService inspectionRecordService;
 
     /**
-     * 新增一个巡检工单
+     * 新增一个设备巡检工单
      */
     @PostMapping("addInspectionRecord")
     public CommonResult<String> addInspectionRecord(@RequestBody InspectionRecord record) {
         inspectionRecordService.addDeviceInspectionRecord(record);
+        return CommonResult.success("巡检设备配置完成");
+    }
+
+    /**
+     * 新增一个日检工单
+     */
+    @PostMapping("addDailyInspectionRecord")
+    public CommonResult<String> addDailyInspectionRecord(
+        @RequestBody InsRecordDto dto
+    ) {
+        inspectionRecordService.addDailyInspectionRecord(dto);
         return CommonResult.success("巡检设备配置完成");
     }
 }

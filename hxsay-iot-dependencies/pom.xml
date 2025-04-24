@@ -48,12 +48,18 @@
         <openfeign.version>4.0.0-RC2</openfeign.version>
         <minio.version>8.5.5</minio.version>
         <mongo.version>3.3.7</mongo.version>
+        <fastjson2.version>2.0.17</fastjson2.version>
 
     </properties>
 
     <dependencyManagement>
 
         <dependencies>
+            <dependency>
+                <groupId>com.alibaba.fastjson2</groupId>
+                <artifactId>fastjson2</artifactId>
+                <version>${fastjson2.version}</version>
+            </dependency>
             <!-- Spring Data MongoDB -->
             <dependency>
                 <groupId>org.springframework.boot</groupId>

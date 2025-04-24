@@ -2,6 +2,7 @@ package com.hxsay.device.inspection.service;
 
 import com.hxsay.device.inspection.dao.InspectionRecord;
 import com.baomidou.mybatisplus.extension.service.IService;
+import com.hxsay.device.inspection.dao.dto.InsRecordDto;
 import org.springframework.web.bind.annotation.RequestBody;
 
 /**
@@ -13,5 +14,7 @@ import org.springframework.web.bind.annotation.RequestBody;
  * @since 2025-04-22
  */
 public interface IInspectionRecordService extends IService<InspectionRecord> {
-    void addDeviceInspectionRecord(@RequestBody InspectionRecord record);
+    void addDeviceInspectionRecord( InspectionRecord record);
+    void addDailyInspectionRecord(InsRecordDto dto);
+    //todo 同理可开发，周巡检、月巡检、年巡检相关工单配置功能
 }
