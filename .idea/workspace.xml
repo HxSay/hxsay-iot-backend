@@ -4,17 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检项目新增功能开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/config/MinioClientConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/config/MinioConfigProperties.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/minio/service/HxMinioUtils.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]项目minio集成完毕,解决线上冲突">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Connection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/ConnectionPoint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/GraphTraversal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Graphic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/DeviceServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/DeviceServiceApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/controller/TestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -216,7 +212,7 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.MPFastGenerator" />
+      <item itemvalue="Application.com.hxsay.device.utils.MPFastGenerator" />
       <item itemvalue="Application.SystemServiceApplication" />
       <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       <item itemvalue="JavaScript Debug.Debug Application" />
@@ -227,7 +223,7 @@
     <recent_temporary>
       <list>
         <item itemvalue="Spring Boot.DeviceServiceApplication" />
-        <item itemvalue="Application.MPFastGenerator" />
+        <item itemvalue="Application.com.hxsay.device.utils.MPFastGenerator" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
         <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
@@ -352,13 +348,8 @@
       <workItem from="1744768101757" duration="7606000" />
       <workItem from="1745198244027" duration="9365000" />
       <workItem from="1745281717516" duration="14569000" />
-    </task>
-    <task id="LOCAL-00024" summary="[feat]选择题提交测试成功">
-      <created>1734502953880</created>
-      <option name="number" value="00024" />
-      <option name="presentableId" value="LOCAL-00024" />
-      <option name="project" value="LOCAL" />
-      <updated>1734502953880</updated>
+      <workItem from="1745368662583" duration="8279000" />
+      <workItem from="1745454600745" duration="4040000" />
     </task>
     <task id="LOCAL-00025" summary="[feat]选择题提交测试成功">
       <created>1734504418760</created>
@@ -696,7 +687,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745290655503</updated>
     </task>
-    <option name="localTasksCounter" value="73" />
+    <task id="LOCAL-00073" summary="[feat]项目minio集成完毕,解决线上冲突">
+      <created>1745303771909</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1745303771909</updated>
+    </task>
+    <option name="localTasksCounter" value="74" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -714,8 +712,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
-    <MESSAGE value="[feat]登录注册功能调试完成" />
     <MESSAGE value="[feat]修改权限上的一些功能" />
     <MESSAGE value="[feat]角色管理功能前端联调完毕" />
     <MESSAGE value="[feat]权限查询接口开发完毕" />
@@ -740,7 +736,8 @@
     <MESSAGE value="[feat]设备巡检基础表单导入完成" />
     <MESSAGE value="[feat]巡检计划功能开发完毕!" />
     <MESSAGE value="[feat]巡检项目新增功能开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]巡检项目新增功能开发完成" />
+    <MESSAGE value="[feat]项目minio集成完毕,解决线上冲突" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]项目minio集成完毕,解决线上冲突" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
