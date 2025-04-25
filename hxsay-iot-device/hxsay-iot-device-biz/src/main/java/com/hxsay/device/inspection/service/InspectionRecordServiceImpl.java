@@ -11,6 +11,7 @@ import com.hxsay.device.inspection.mapper.InspectionRecordMapper;
 import com.hxsay.device.inspection.service.IInspectionRecordService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.service.IDevicesService;
+import com.hxsay.device.service.IShortMessageService;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoCursor;
 import com.mongodb.client.model.Filters;
@@ -45,6 +46,8 @@ public class InspectionRecordServiceImpl extends ServiceImpl<InspectionRecordMap
     SystemServiceApi systemServiceApi;
     @Autowired
     HxMongoUtils hxMongoUtils;
+    @Autowired
+    IShortMessageService shortMessageService;
     @Override
     public void addDeviceInspectionRecord(InspectionRecord record) {
         //1. 检查巡检详情id是否合法
@@ -110,6 +113,24 @@ public class InspectionRecordServiceImpl extends ServiceImpl<InspectionRecordMap
         Document document = Document.parse(JSONObject.toJSONString(dto));
         hxMongoUtils.insertOne(MongoConstants.INSPECTION_DATABASE,
                 MongoConstants.DAILY_INSPECTION_RECORD_COLLECTION,
+                document
+        );
+
+        Long approverId = dto.getApproverId();
+        shortMessageService.sendMessage(approverId,"您有一个巡检任务需要审核!");
+    }
+
+    @Override
+    public void auditRecord(InsRecordDto dto) {
+        dto.setStatus(InspectionWorkOrderStatus.APPROVED.getCode());
+        Document document = Document.parse(JSONObject.toJSONString(dto));
+        Document filter =new Document(
+                "id",
+                dto.getId()
+        );
+        hxMongoUtils.updateOne(MongoConstants.INSPECTION_DATABASE,
+                MongoConstants.DAILY_INSPECTION_RECORD_COLLECTION,
+                filter,
                 document
         );
     }

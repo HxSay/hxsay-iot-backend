@@ -38,5 +38,6 @@ public interface IInspectionRecordService extends IService<InspectionRecord> {
      * @param dto
      */
     void fillInspectionRecord(InsRecordDto dto);
+    void auditRecord(InsRecordDto dto);
 
 }

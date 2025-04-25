@@ -1,5 +1,7 @@
 package com.hxsay.device.inspection.controller;
 
+import com.hxsay.device.Constants.InspectionType;
+import com.hxsay.device.inspection.constants.InspectionWorkOrderStatus;
 import com.hxsay.device.inspection.dao.InspectionRecord;
 import com.hxsay.device.inspection.dao.dto.InsRecordDto;
 import com.hxsay.device.inspection.service.IInspectionRecordService;
@@ -66,5 +68,29 @@ public class InspectionRecordController {
     public CommonResult<String> fillInspectionRecord(@RequestBody InsRecordDto dto){
         inspectionRecordService.fillInspectionRecord(dto);
         return CommonResult.success("巡检工单填报完成");
+    }
+
+    /**
+     * 查询待审核工单列表
+     */
+    @GetMapping("/listAuditRecord")
+    public CommonResult<List<InsRecordDto>> listAuditRecord(Long userId,
+                                                           Integer pageNum,
+                                                           Integer pageSize){
+        List<InsRecordDto> insRecordDtos = inspectionRecordService.listRecordByUserId(userId,
+                InspectionWorkOrderStatus.SUBMITTED.getCode(),
+                pageNum,
+                pageSize);
+        return CommonResult.success(insRecordDtos);
+    }
+
+
+    /**
+     * 审核工单
+     */
+    @PostMapping("/auditInspectionRecord")
+    public CommonResult<String> auditInspectionRecord(@RequestBody InsRecordDto dto){
+        inspectionRecordService.auditRecord(dto);
+        return CommonResult.success("审核工单完成");
     }
 }
