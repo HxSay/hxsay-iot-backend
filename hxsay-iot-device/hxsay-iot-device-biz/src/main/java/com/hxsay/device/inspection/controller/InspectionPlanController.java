@@ -43,7 +43,7 @@ public class InspectionPlanController {
      */
     @Scheduled(cron = "0 0 0 * * ?")
     public void dailyInspectionSchedule() {
-        System.out.println("test");
+        inspectionPlanService.dailyInspectionSchedule();
     }
 
     //todo .. 巡检工单的增删改查作为作业完成!

@@ -6,10 +6,7 @@ import com.hxsay.device.inspection.service.IInspectionRecordService;
 import hxsay.iot.common.domain.entity.CommonResult;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 /**
  * <p>
@@ -45,5 +42,17 @@ public class InspectionRecordController {
     ) {
         inspectionRecordService.addDailyInspectionRecord(dto);
         return CommonResult.success("巡检设备配置完成");
+    }
+
+    /**
+     * 根据用户id查询待填报的巡检工单
+     * @return
+     */
+    @GetMapping("/listRecordByUserId")
+    public CommonResult<String> listRecordByUserId(Long userId,
+                                                   Long inspectionType,
+                                                   Integer pageNum,
+                                                   Integer pageSize){
+        return CommonResult.success("");
     }
 }

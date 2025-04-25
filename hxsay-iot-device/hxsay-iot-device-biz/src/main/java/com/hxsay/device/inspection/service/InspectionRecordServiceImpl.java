@@ -11,13 +11,20 @@ import com.hxsay.device.inspection.mapper.InspectionRecordMapper;
 import com.hxsay.device.inspection.service.IInspectionRecordService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hxsay.device.service.IDevicesService;
+import com.mongodb.client.MongoCollection;
+import com.mongodb.client.MongoCursor;
+import com.mongodb.client.model.Filters;
 import hxsay.iot.common.exception.enums.ErrorCodeConstants;
 import hxsay.iot.common.exception.util.ServiceExceptionUtil;
 import hxsay.iot.common.mongodb.MongoConstants;
 import hxsay.iot.common.mongodb.service.HxMongoUtils;
 import org.bson.Document;
+import org.bson.conversions.Bson;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * <p>
@@ -71,6 +78,46 @@ public class InspectionRecordServiceImpl extends ServiceImpl<InspectionRecordMap
         hxMongoUtils.insertOne(MongoConstants.INSPECTION_DATABASE,
                 MongoConstants.DAILY_INSPECTION_RECORD_COLLECTION,
                 document);
+    }
+
+    @Override
+    public List<InsRecordDto> listRecordByUserId(Long userId, Integer inspectionType, Integer pageNum, Integer pageSize) {
+        MongoCollection<Document> collection = getInspectionCollectionByType(inspectionType);
+        if(collection != null){
+            throw ServiceExceptionUtil.exception(ErrorCodeConstants.INSPECTION_RECORD_MONGODB_TABLE_NOT_EXISTS);
+        }
+        //构建查询过滤器
+        Bson filter = Filters.and(
+                Filters.eq("inspector_id", userId),
+                Filters.eq("status", InspectionWorkOrderStatus.INITIALIZED.getCode())
+        );
+        //计算分页查询的相关参数
+        int skip = (pageNum - 1) * pageSize;
+        //执行分页查询
+        MongoCursor<Document> cursor = collection.find(filter).skip(skip).limit(pageSize).iterator();
+        List<InsRecordDto> result = new ArrayList<>();
+        while (cursor.hasNext()){
+            Document document = cursor.next();
+            InsRecordDto dto = JSONObject.parseObject(document.toJson(), InsRecordDto.class);
+            result.add(dto);
+        }
+        return result;
+    }
+
+    MongoCollection<Document> getInspectionCollectionByType(Integer inspectionType){
+        MongoCollection<Document> collection = null;
+        if(inspectionType == InspectionType.DAILY_INSPECTION.getCode()){
+            collection = hxMongoUtils.getCollection(MongoConstants.INSPECTION_DATABASE, MongoConstants.DAILY_INSPECTION_RECORD_COLLECTION);
+        }else if(inspectionType == InspectionType.WEEKLY_INSPECTION.getCode()){
+            collection = hxMongoUtils.getCollection(MongoConstants.INSPECTION_DATABASE, MongoConstants.WEEKLY_INSPECTION_RECORD_COLLECTION);
+        }else if(inspectionType == InspectionType.MONTHLY_INSPECTION.getCode()){
+            collection = hxMongoUtils.getCollection(MongoConstants.INSPECTION_DATABASE, MongoConstants.MONTHLY_INSPECTION_RECORD_COLLECTION);
+        }else if(inspectionType == InspectionType.SEMIANNUAL_INSPECTION.getCode()){
+            collection = hxMongoUtils.getCollection(MongoConstants.INSPECTION_DATABASE, MongoConstants.QUARTERLY_INSPECTION_RECORD_COLLECTION);
+        }else if(inspectionType == InspectionType.ANNUAL_INSPECTION.getCode()){
+            collection = hxMongoUtils.getCollection(MongoConstants.INSPECTION_DATABASE, MongoConstants.YEARLY_INSPECTION_RECORD_COLLECTION);
+        }
+        return collection;
     }
 
 
