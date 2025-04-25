@@ -8,6 +8,8 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 /**
  * <p>
  *  前端控制器
@@ -49,10 +51,20 @@ public class InspectionRecordController {
      * @return
      */
     @GetMapping("/listRecordByUserId")
-    public CommonResult<String> listRecordByUserId(Long userId,
-                                                   Long inspectionType,
+    public CommonResult<List<InsRecordDto> > listRecordByUserId(Long userId,
+                                                   Integer inspectionType,
                                                    Integer pageNum,
                                                    Integer pageSize){
-        return CommonResult.success("");
+        List<InsRecordDto> insRecordDtos = inspectionRecordService.listRecordByUserId(userId, inspectionType, pageNum, pageSize);
+        return CommonResult.success(insRecordDtos);
+    }
+
+    /**
+     * 用户填报工单
+     */
+    @PostMapping("/fillInspectionRecord")
+    public CommonResult<String> fillInspectionRecord(@RequestBody InsRecordDto dto){
+        inspectionRecordService.fillInspectionRecord(dto);
+        return CommonResult.success("巡检工单填报完成");
     }
 }

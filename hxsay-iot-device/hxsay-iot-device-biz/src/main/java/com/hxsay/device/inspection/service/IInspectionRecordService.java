@@ -33,4 +33,10 @@ public interface IInspectionRecordService extends IService<InspectionRecord> {
                                           Integer pageNum,
                                           Integer pageSize);
 
+    /**
+     * 用户填报的工单，会生成一条新的mongdb记录，并且状态改成已填报
+     * @param dto
+     */
+    void fillInspectionRecord(InsRecordDto dto);
+
 }

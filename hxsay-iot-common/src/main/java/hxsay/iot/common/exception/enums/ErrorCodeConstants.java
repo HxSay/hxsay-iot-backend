@@ -201,4 +201,9 @@ public interface ErrorCodeConstants {
     ErrorCode INSPECTION_RECORD_DETAILS_NOT_EXIST = new ErrorCode(1002031003, "巡检记录详情不存在");
     //巡检工单mongdb数据库表不存在
     ErrorCode INSPECTION_RECORD_MONGODB_TABLE_NOT_EXISTS = new ErrorCode(1002031004, "巡检工单mongdb数据库表不存在");
+
+    //minio相关
+    //MINIO_UPLOAD_ERROR
+    ErrorCode MINIO_UPLOAD_ERROR = new ErrorCode(1002032000, "上传文件失败");
+
 }

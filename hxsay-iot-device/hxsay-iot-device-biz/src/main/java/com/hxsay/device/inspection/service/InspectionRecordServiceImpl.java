@@ -104,6 +104,16 @@ public class InspectionRecordServiceImpl extends ServiceImpl<InspectionRecordMap
         return result;
     }
 
+    @Override
+    public void fillInspectionRecord(InsRecordDto dto) {
+        dto.setStatus(InspectionWorkOrderStatus.SUBMITTED.getCode());
+        Document document = Document.parse(JSONObject.toJSONString(dto));
+        hxMongoUtils.insertOne(MongoConstants.INSPECTION_DATABASE,
+                MongoConstants.DAILY_INSPECTION_RECORD_COLLECTION,
+                document
+        );
+    }
+
     MongoCollection<Document> getInspectionCollectionByType(Integer inspectionType){
         MongoCollection<Document> collection = null;
         if(inspectionType == InspectionType.DAILY_INSPECTION.getCode()){
