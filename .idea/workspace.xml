@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]日常巡检工单功能开发完成">
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检功能开发完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/test/Node.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/GraphicsTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/IInspectionRecordService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/IInspectionRecordService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/InspectionRecordServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/service/InspectionRecordServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Connection.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Connection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/ConnectionPoint.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/ConnectionPoint.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/GraphTraversal.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Graphic.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Graphic.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -122,9 +126,9 @@
       <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.DeviceServiceApplication">
-    <configuration name="MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.MPFastGenerator" />
+  <component name="RunManager" selected="Application.GraphicsTest">
+    <configuration name="GraphicsTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.GraphicsTest" />
       <module name="hxsay-iot-device-biz" />
       <extension name="coverage">
         <pattern>
@@ -210,7 +214,7 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.MPFastGenerator" />
+      <item itemvalue="Application.GraphicsTest" />
       <item itemvalue="Application.SystemServiceApplication" />
       <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       <item itemvalue="JavaScript Debug.Debug Application" />
@@ -220,6 +224,7 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.GraphicsTest" />
         <item itemvalue="Spring Boot.DeviceServiceApplication" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
@@ -347,14 +352,10 @@
       <workItem from="1745281717516" duration="14569000" />
       <workItem from="1745368662583" duration="8279000" />
       <workItem from="1745454600745" duration="19553000" />
-      <workItem from="1745541062821" duration="9714000" />
-    </task>
-    <task id="LOCAL-00031" summary="[feat]选择题提交测试成功">
-      <created>1735614779608</created>
-      <option name="number" value="00031" />
-      <option name="presentableId" value="LOCAL-00031" />
-      <option name="project" value="LOCAL" />
-      <updated>1735614779608</updated>
+      <workItem from="1745541062821" duration="10658000" />
+      <workItem from="1745564471590" duration="5100000" />
+      <workItem from="1745714277520" duration="5735000" />
+      <workItem from="1745812445725" duration="2600000" />
     </task>
     <task id="LOCAL-00032" summary="[feat]选择题提交测试成功">
       <created>1736746857736</created>
@@ -692,7 +693,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745554235453</updated>
     </task>
-    <option name="localTasksCounter" value="80" />
+    <task id="LOCAL-00080" summary="[feat]领导审核工单功能开发完成">
+      <created>1745560631404</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1745560631404</updated>
+    </task>
+    <option name="localTasksCounter" value="81" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -710,7 +718,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]找回一些鉴权的功能" />
     <MESSAGE value="[feat]设备位置信息相关模块开发完成" />
     <MESSAGE value="[feat]设备状态功能开发完成" />
     <MESSAGE value="[feat]设备传感器功能开发完成" />
@@ -735,7 +742,8 @@
     <MESSAGE value="[feat]项目整体导入mongdb完成！" />
     <MESSAGE value="[feat]巡检设备配置功能完成" />
     <MESSAGE value="[feat]日常巡检工单功能开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]日常巡检工单功能开发完成" />
+    <MESSAGE value="[feat]领导审核工单功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]领导审核工单功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

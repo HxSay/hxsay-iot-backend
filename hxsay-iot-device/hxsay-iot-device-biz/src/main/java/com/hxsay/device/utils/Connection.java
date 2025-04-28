@@ -1,32 +1,20 @@
 package com.hxsay.device.utils;
 
+import lombok.Data;
+
 // 连接类
+@Data
 class Connection {
-    private Graphic source;
+    private String sourceId;
     private ConnectionPoint from;
-    private Graphic target;
+    private String targetId;
     private ConnectionPoint to;
 
     public Connection(Graphic source, ConnectionPoint from, Graphic target, ConnectionPoint to) {
-        this.source = source;
+        this.sourceId = source.getGraphicId();
         this.from = from;
-        this.target = target;
+        this.targetId = target.getGraphicId();
         this.to = to;
     }
 
-    public Graphic getSource() {
-        return source;
-    }
-
-    public ConnectionPoint getFrom() {
-        return from;
-    }
-
-    public Graphic getTarget() {
-        return target;
-    }
-
-    public ConnectionPoint getTo() {
-        return to;
-    }
 }

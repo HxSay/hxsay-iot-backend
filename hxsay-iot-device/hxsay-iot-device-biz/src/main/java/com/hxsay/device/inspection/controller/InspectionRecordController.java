@@ -53,7 +53,7 @@ public class InspectionRecordController {
      * @return
      */
     @GetMapping("/listRecordByUserId")
-    public CommonResult<List<InsRecordDto> > listRecordByUserId(Long userId,
+    public CommonResult<List<InsRecordDto>> listRecordByUserId(Long userId,
                                                    Integer inspectionType,
                                                    Integer pageNum,
                                                    Integer pageSize){
