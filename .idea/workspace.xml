@@ -5,14 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检功能开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/test/Node.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/GraphicsTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-api/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/MonitorServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/inspection/controller/InspectionRecordController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Connection.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Connection.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/ConnectionPoint.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/ConnectionPoint.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/GraphTraversal.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Graphic.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-device/hxsay-iot-device-biz/src/main/java/com/hxsay/device/utils/Graphic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,57 +58,57 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
-    &quot;Maven.HxSayIot [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Spring Boot.SystemServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/雷清桦/Downloads/demo&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.21802938&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.importing&quot;,
-    &quot;spring.configuration.checksum&quot;: &quot;94393e05b09509f59648fb4bec394683&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Maven.HxSayIot [clean].executor": "Run",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelOrder2": "2",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RequestMappingsPanelWidth2": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.SystemServiceApplication.executor": "Run",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "jdk.selected.JAVA_MODULE": "17",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/src/my/hxsay-iot-backend/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "node",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.21802938",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.importing",
+    "spring.configuration.checksum": "94393e05b09509f59648fb4bec394683",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;mysql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
     ]
   }
-}</component>
+}]]></component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\src\my\hxsay-iot-backend\hxsay-iot-monitor\hxsay-iot-monitor-biz\src\main\resources" />
       <recent name="D:\src\my\hxsay-iot-backend\hxsay-iot-device\hxsay-iot-device-biz\src\main\resources" />
       <recent name="D:\src\my\hxsay-iot-backend\hxsay-iot-system\hxsay-iot-system-biz\src\main\java\com\hxsay\sys" />
       <recent name="D:\src\hxsay-iot-backend\hxsay-edu\hxsay-edu-biz\src\main\resources" />
       <recent name="D:\src\hxsay-iot-backend\hxsay-edu\hxsay-edu-biz\src\main" />
-      <recent name="$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/resources" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\src\my\hxsay-iot-backend\hxsay-iot-device\hxsay-iot-device-biz\src\main\java\com\hxsay\device\inspection\mapper\xml" />
@@ -119,14 +124,14 @@
       <recent name="" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.hxsay.monitor" />
       <recent name="com.hxsay.module.system.user.service.impl" />
       <recent name="com.hxsay.module.system.dict.domain.dto" />
       <recent name="com.hxsay.module.system.user.controller" />
       <recent name="com.hxsay.module.system.post.domain.dto" />
-      <recent name="hxsay.iot.common.exception.util" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.GraphicsTest">
+  <component name="RunManager" selected="Spring Boot.MonitorServiceApplication">
     <configuration name="GraphicsTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.hxsay.device.utils.GraphicsTest" />
       <module name="hxsay-iot-device-biz" />
@@ -149,15 +154,6 @@
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="com.hxsay.module.edu.utils.MPFastGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="ALTERNATIVE_JRE_PATH" value="17" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="MAIN_CLASS_NAME" value="com.hxsay.module.edu.utils.MPFastGenerator" />
-      <module name="hxsay-edu-biz" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -200,6 +196,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="MonitorServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="hxsay-iot-monitor-biz" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.monitor.MonitorServiceApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.hxsay.monitor.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="SystemServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <module name="hxsay-iot-system-biz" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.hxsay.module.system.SystemServiceApplication" />
@@ -216,19 +225,19 @@
     <list>
       <item itemvalue="Application.GraphicsTest" />
       <item itemvalue="Application.SystemServiceApplication" />
-      <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       <item itemvalue="JavaScript Debug.Debug Application" />
       <item itemvalue="Spring Boot.EduServiceApplication" />
+      <item itemvalue="Spring Boot.MonitorServiceApplication" />
       <item itemvalue="Spring Boot.SystemServiceApplication" />
       <item itemvalue="Spring Boot.DeviceServiceApplication" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.MonitorServiceApplication" />
         <item itemvalue="Application.GraphicsTest" />
         <item itemvalue="Spring Boot.DeviceServiceApplication" />
         <item itemvalue="Spring Boot.SystemServiceApplication" />
         <item itemvalue="Application.SystemServiceApplication" />
-        <item itemvalue="Application.com.hxsay.module.edu.utils.MPFastGenerator" />
       </list>
     </recent_temporary>
   </component>
@@ -355,14 +364,8 @@
       <workItem from="1745541062821" duration="10658000" />
       <workItem from="1745564471590" duration="5100000" />
       <workItem from="1745714277520" duration="5735000" />
-      <workItem from="1745812445725" duration="2600000" />
-    </task>
-    <task id="LOCAL-00032" summary="[feat]选择题提交测试成功">
-      <created>1736746857736</created>
-      <option name="number" value="00032" />
-      <option name="presentableId" value="LOCAL-00032" />
-      <option name="project" value="LOCAL" />
-      <updated>1736746857736</updated>
+      <workItem from="1745812445725" duration="3530000" />
+      <workItem from="1745887004962" duration="6956000" />
     </task>
     <task id="LOCAL-00033" summary="[feat]新增group相关接口的开发">
       <created>1737007810201</created>
@@ -700,7 +703,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745560631404</updated>
     </task>
-    <option name="localTasksCounter" value="81" />
+    <task id="LOCAL-00081" summary="[feat]巡检功能开发完成">
+      <created>1745825794861</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1745825794862</updated>
+    </task>
+    <option name="localTasksCounter" value="82" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -718,7 +728,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]设备位置信息相关模块开发完成" />
     <MESSAGE value="[feat]设备状态功能开发完成" />
     <MESSAGE value="[feat]设备传感器功能开发完成" />
     <MESSAGE value="[feat]设备报警功能开发完成" />
@@ -743,7 +752,8 @@
     <MESSAGE value="[feat]巡检设备配置功能完成" />
     <MESSAGE value="[feat]日常巡检工单功能开发完成" />
     <MESSAGE value="[feat]领导审核工单功能开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]领导审核工单功能开发完成" />
+    <MESSAGE value="[feat]巡检功能开发完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]巡检功能开发完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

@@ -31,6 +31,9 @@
     <module>hxsay-iot-common</module>
     <module>hxsay-edu</module>
       <module>hxsay-iot-device</module>
+      <module>hxsay-iot-monitor</module>
+      <module>hxsay-iot-monitor/hxsay-iot-monitor-biz</module>
+      <module>hxsay-iot-monitor/hxsay-iot-monitor-api</module>
   </modules>
 
   <dependencyManagement>
