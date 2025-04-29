@@ -56,6 +56,12 @@ spring:
       config: # 【注册中心】配置项
         namespace: dev # 命名空间。这里使用 dev 开发环境
         group: DEFAULT_GROUP
+  mqtt:
+    username: admin  #用户名
+    password: public #账号
+    url: tcp://localhost:1883 #连接地址
+    client:
+      id: spring-boot-mqtt-client #客户端id
 
 minio:
   endpoint: http://127.0.0.1:9000

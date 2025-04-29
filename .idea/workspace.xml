@@ -4,20 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]巡检功能开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-api/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-api/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/MonitorServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/bootstrap.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]新建实时监控模块">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/controller/MqttController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MqttService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,11 +120,11 @@
       <recent name="" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.hxsay.monitor.config" />
       <recent name="com.hxsay.monitor" />
       <recent name="com.hxsay.module.system.user.service.impl" />
       <recent name="com.hxsay.module.system.dict.domain.dto" />
       <recent name="com.hxsay.module.system.user.controller" />
-      <recent name="com.hxsay.module.system.post.domain.dto" />
     </key>
   </component>
   <component name="RunManager" selected="Spring Boot.MonitorServiceApplication">
@@ -365,14 +361,7 @@
       <workItem from="1745564471590" duration="5100000" />
       <workItem from="1745714277520" duration="5735000" />
       <workItem from="1745812445725" duration="3530000" />
-      <workItem from="1745887004962" duration="6956000" />
-    </task>
-    <task id="LOCAL-00033" summary="[feat]新增group相关接口的开发">
-      <created>1737007810201</created>
-      <option name="number" value="00033" />
-      <option name="presentableId" value="LOCAL-00033" />
-      <option name="project" value="LOCAL" />
-      <updated>1737007810201</updated>
+      <workItem from="1745887004962" duration="8825000" />
     </task>
     <task id="LOCAL-00034" summary="[feat]新增group相关接口的开发">
       <created>1737012601991</created>
@@ -710,7 +699,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745825794862</updated>
     </task>
-    <option name="localTasksCounter" value="82" />
+    <task id="LOCAL-00082" summary="[feat]新建实时监控模块">
+      <created>1745910810914</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1745910810915</updated>
+    </task>
+    <option name="localTasksCounter" value="83" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -728,7 +724,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]设备状态功能开发完成" />
     <MESSAGE value="[feat]设备传感器功能开发完成" />
     <MESSAGE value="[feat]设备报警功能开发完成" />
     <MESSAGE value="[feat]设备管理模块开发完成" />
@@ -753,7 +748,8 @@
     <MESSAGE value="[feat]日常巡检工单功能开发完成" />
     <MESSAGE value="[feat]领导审核工单功能开发完成" />
     <MESSAGE value="[feat]巡检功能开发完成" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]巡检功能开发完成" />
+    <MESSAGE value="[feat]新建实时监控模块" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]新建实时监控模块" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

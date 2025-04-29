@@ -49,12 +49,20 @@
         <minio.version>8.5.5</minio.version>
         <mongo.version>3.3.7</mongo.version>
         <fastjson2.version>2.0.17</fastjson2.version>
+        <mqtt.version>6.4.4</mqtt.version>
 
     </properties>
 
     <dependencyManagement>
 
         <dependencies>
+<!--            mqtt相关依赖-->
+            <dependency>
+                <groupId>org.springframework.integration</groupId>
+                <artifactId>spring-integration-mqtt</artifactId>
+                <version>${mqtt.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>com.alibaba.fastjson2</groupId>
                 <artifactId>fastjson2</artifactId>
