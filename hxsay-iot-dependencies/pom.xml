@@ -51,12 +51,19 @@
         <fastjson2.version>2.0.17</fastjson2.version>
         <mqtt.version>6.4.4</mqtt.version>
         <s7.version>2.1</s7.version>
+        <kafka.version>3.1.5</kafka.version>
 
     </properties>
 
     <dependencyManagement>
 
         <dependencies>
+            <!-- Spring Kafka 依赖 -->
+            <dependency>
+                <groupId>org.springframework.kafka</groupId>
+                <artifactId>spring-kafka</artifactId>
+                <version>${kafka.version}</version>
+            </dependency>
             <dependency>
                 <groupId>com.github.s7connector</groupId>
                 <artifactId>s7connector</artifactId>

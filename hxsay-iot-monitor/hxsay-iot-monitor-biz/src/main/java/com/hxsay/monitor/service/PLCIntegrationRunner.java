@@ -41,7 +41,7 @@ public class PLCIntegrationRunner implements CommandLineRunner {
                 String topic = IPConverter.ipToTopic(plcInfo.getIpAddress());
                 mqttService.sendMessage(JSONObject.toJSONString(ropewayParsedMessage), topic);
             } catch (Exception e) {
-                e.printStackTrace();
+//                e.printStackTrace();
             }
         });
     }

@@ -4,17 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]emqx集成到项目成功">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/IPConverter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/parses/RopewayMessageParser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/parses/RopewayParsedMessage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]边缘侧微服务推送消息到mqtt集群完成">
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/kafka/config/KafkaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/kafka/config/KafkaConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/KafkaConsumerService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/controller/MqttController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/controller/MqttController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/parses/PLCMsgParser.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MqttService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MqttService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/PLCIntegrationRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/PLCIntegrationRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/PLCConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/PLCConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/controller/MqttController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/controller/TestController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -364,14 +362,7 @@
       <workItem from="1745714277520" duration="5735000" />
       <workItem from="1745812445725" duration="3530000" />
       <workItem from="1745887004962" duration="12431000" />
-      <workItem from="1745973452735" duration="4429000" />
-    </task>
-    <task id="LOCAL-00035" summary="[feat]新增group相关接口的开发">
-      <created>1737018291881</created>
-      <option name="number" value="00035" />
-      <option name="presentableId" value="LOCAL-00035" />
-      <option name="project" value="LOCAL" />
-      <updated>1737018291881</updated>
+      <workItem from="1745973452735" duration="5542000" />
     </task>
     <task id="LOCAL-00036" summary="[feat]央企集团增删改查开发完成">
       <created>1737530448591</created>
@@ -709,7 +700,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745913600100</updated>
     </task>
-    <option name="localTasksCounter" value="84" />
+    <task id="LOCAL-00084" summary="[feat]边缘侧微服务推送消息到mqtt集群完成">
+      <created>1745980004437</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1745980004437</updated>
+    </task>
+    <option name="localTasksCounter" value="85" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -727,7 +725,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]设备报警功能开发完成" />
     <MESSAGE value="[feat]设备管理模块开发完成" />
     <MESSAGE value="[feat]备品备件基础信息表开发完成" />
     <MESSAGE value="[feat]备件领用归还记录基本功能开发完成" />
@@ -752,7 +749,8 @@
     <MESSAGE value="[feat]巡检功能开发完成" />
     <MESSAGE value="[feat]新建实时监控模块" />
     <MESSAGE value="[feat]emqx集成到项目成功" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]emqx集成到项目成功" />
+    <MESSAGE value="[feat]边缘侧微服务推送消息到mqtt集群完成" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]边缘侧微服务推送消息到mqtt集群完成" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

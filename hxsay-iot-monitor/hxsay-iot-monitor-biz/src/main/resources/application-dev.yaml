@@ -62,7 +62,11 @@ spring:
     url: tcp://localhost:1883 #连接地址
     client:
       id: spring-boot-mqtt-client #客户端id
-
+  kafka:
+    bootstrap-servers: localhost:9092 #kafka服务地址
+    consumer:
+      group-id: my-group # 消费组id
+      auto-offset-reset: earliest # 默认从最开始消费
 minio:
   endpoint: http://127.0.0.1:9000
   accessKey: minioadmin

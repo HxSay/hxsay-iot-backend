@@ -16,6 +16,9 @@ public class PLCConfig {
     public List<PLCInfo> getConnections() {
         return connections;
     }
+    public void setConnections(List<PLCInfo> connections) {
+        this.connections = connections;
+    }
     public static class PLCInfo {
         private String ipAddress;
         private int rack;
