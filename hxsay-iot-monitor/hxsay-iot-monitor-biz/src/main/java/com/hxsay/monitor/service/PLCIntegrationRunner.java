@@ -1,8 +1,11 @@
 package com.hxsay.monitor.service;
 
 
+import com.alibaba.fastjson2.JSONObject;
+import com.hxsay.monitor.IPConverter;
 import com.hxsay.monitor.config.PLCConfig;
-import com.hxsay.monitor.parses.PLCMsgParser;
+import com.hxsay.monitor.parses.RopewayParsedMessage;
+import com.hxsay.monitor.parses.RopewayMessageParser;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
@@ -20,16 +23,23 @@ public class PLCIntegrationRunner implements CommandLineRunner {
 
     @Autowired
     PLCConfig plcConfig;
+    @Autowired
+    MqttService mqttService;
     @Override
     public void run(String... args) throws Exception {
 
         List<PLCConfig.PLCInfo> connections = plcConfig.getConnections();
         connections.forEach(plcInfo -> {
-            Future<byte[]> future = plcService.readPLCDataAsync(plcInfo.getIpAddress(), plcInfo.getRack(), plcInfo.getSlot());
+            Future<byte[]> future = plcService.readPLCDataAsync(
+                    plcInfo.getIpAddress(),
+                    plcInfo.getRack(),
+                    plcInfo.getSlot());
             try {
                 byte[] bytes = future.get();
-                PLCMsgParser plcMsgParser = new PLCMsgParser();
-                plcMsgParser.parseMessage(bytes);
+                RopewayMessageParser ropewayMessageParser = new RopewayMessageParser();
+                RopewayParsedMessage ropewayParsedMessage = ropewayMessageParser.parseMessage(bytes);
+                String topic = IPConverter.ipToTopic(plcInfo.getIpAddress());
+                mqttService.sendMessage(JSONObject.toJSONString(ropewayParsedMessage), topic);
             } catch (Exception e) {
                 e.printStackTrace();
             }

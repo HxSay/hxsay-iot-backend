@@ -71,7 +71,7 @@ minio:
 
 plc:
   connections:
-    - ipAddress: 192.168.1.10
+    - ipAddress: 192.168.1.10 # 索道ip地址
       rack: 0
       slot: 1
     - ipAddress: 192.168.1.11

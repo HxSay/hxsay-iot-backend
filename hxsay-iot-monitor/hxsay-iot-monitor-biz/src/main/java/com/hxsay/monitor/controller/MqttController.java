@@ -16,7 +16,7 @@ public class MqttController {
     @GetMapping("/send")
     public CommonResult<String> sendMessage() {
         String message = "Hello, MQTT!";
-        mqttService.sendMessage(message);
+        mqttService.sendMessage(message, "testTopic");
         return CommonResult.success("Message sent: " + message);
     }
 }

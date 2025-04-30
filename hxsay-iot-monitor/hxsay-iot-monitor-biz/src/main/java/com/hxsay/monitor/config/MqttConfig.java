@@ -39,7 +39,9 @@ public class MqttConfig {
     @Bean
     public MqttPahoMessageDrivenChannelAdapter inbound() {
         MqttPahoMessageDrivenChannelAdapter adapter =
-                new MqttPahoMessageDrivenChannelAdapter(mqttConfigProperties.getClient().getId(), mqttClientFactory(),
+                new MqttPahoMessageDrivenChannelAdapter(
+                        mqttConfigProperties.getClient().getId(),
+                        mqttClientFactory(),
                         "test/topic");
         adapter.setCompletionTimeout(5000);
         adapter.setConverter(new DefaultPahoMessageConverter());
@@ -65,9 +67,12 @@ public class MqttConfig {
     @ServiceActivator(inputChannel = "mqttOutputChannel")
     public MessageHandler mqttOutbound() {
         MqttPahoMessageHandler messageHandler =
-                new MqttPahoMessageHandler(mqttConfigProperties.getClient().getId() + "_outbound", mqttClientFactory());
+                new MqttPahoMessageHandler(
+                        mqttConfigProperties.getClient().getId() +
+                                "_outbound",
+                        mqttClientFactory());
         messageHandler.setAsync(true);
-        messageHandler.setDefaultTopic("test/topic");
+//        messageHandler.setDefaultTopic("test/topic");
         return messageHandler;
     }
 }    
