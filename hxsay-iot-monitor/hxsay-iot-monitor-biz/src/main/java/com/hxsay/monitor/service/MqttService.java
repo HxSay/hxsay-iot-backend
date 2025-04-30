@@ -17,6 +17,9 @@ public class MqttService {
     @Autowired
     private MessageChannel mqttOutputChannel;
 
+    @Autowired
+    private MessageChannel mqttInputChannel;
+
     /**
      * 向MQTT消息队列发送消息
      * @param message 需要推送的消息
@@ -28,5 +31,15 @@ public class MqttService {
                 withPayload(message).
                 setHeaders(MessageHeaderAccessor.fromMap(headers)).
                 build());
+    }
+
+    /**
+     * 消费指定topic的消息
+     */
+    public void consumeMessage(String topic) {
+        mqttInputChannel.send(MessageBuilder
+                .withPayload("")
+                .setHeader("mqtt_topic",topic)
+                .build());
     }
 }

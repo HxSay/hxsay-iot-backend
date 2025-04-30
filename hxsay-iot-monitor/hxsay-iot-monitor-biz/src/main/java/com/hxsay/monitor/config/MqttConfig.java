@@ -42,7 +42,7 @@ public class MqttConfig {
                 new MqttPahoMessageDrivenChannelAdapter(
                         mqttConfigProperties.getClient().getId(),
                         mqttClientFactory(),
-                        "test/topic");
+                        mqttConfigProperties.getInboundTopics());
         adapter.setCompletionTimeout(5000);
         adapter.setConverter(new DefaultPahoMessageConverter());
         adapter.setQos(1);

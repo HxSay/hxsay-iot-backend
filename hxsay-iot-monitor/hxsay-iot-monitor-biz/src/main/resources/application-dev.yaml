@@ -62,6 +62,7 @@ spring:
     url: tcp://localhost:1883 #连接地址
     client:
       id: spring-boot-mqtt-client #客户端id
+    inboundTopics: ropeway_topic,weather_topic,ground_topic
   kafka:
     bootstrap-servers: localhost:9092 #kafka服务地址
     consumer:

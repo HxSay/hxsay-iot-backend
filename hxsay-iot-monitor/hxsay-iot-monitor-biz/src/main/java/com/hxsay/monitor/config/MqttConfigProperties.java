@@ -10,6 +10,7 @@ public class MqttConfigProperties {
     private String password;
     private String url;
     private Client client;
+    private String[] inboundTopics;
 
     public static class Client {
         private String id;
@@ -21,6 +22,14 @@ public class MqttConfigProperties {
         public void setId(String id) {
             this.id = id;
         }
+    }
+
+    public String[] getInboundTopics() {
+        return inboundTopics;
+    }
+
+    public void setInboundTopics(String[] inboundTopics) {
+        this.inboundTopics = inboundTopics;
     }
 
     public String getUsername() {

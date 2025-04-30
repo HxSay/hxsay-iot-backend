@@ -29,4 +29,10 @@ public class TestController {
         kafkaTemplate.send("test-topic", message);
         return CommonResult.success("Message sent: " + message);
     }
+
+    @GetMapping("/consumeMqtt")
+    public CommonResult<String> consumeMqtt() {
+        mqttService.consumeMessage("ropeway_topic");
+        return CommonResult.success("ropeway_topic message consumed!");
+    }
 }
