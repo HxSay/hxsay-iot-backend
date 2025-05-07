@@ -20,4 +20,9 @@ public class MongoConstants {
     public static final String MONTHLY_INSPECTION_RECORD_COLLECTION = "monthly_inspection_record_collection";
     public static final String QUARTERLY_INSPECTION_RECORD_COLLECTION = "quarterly_inspection_record_collection";
     public static final String YEARLY_INSPECTION_RECORD_COLLECTION = "yearly_inspection_record_collection";
+
+    /**
+     * IOT数据相关DB
+     */
+    public static final String IOT_DATABASE = "iot_database";
 }

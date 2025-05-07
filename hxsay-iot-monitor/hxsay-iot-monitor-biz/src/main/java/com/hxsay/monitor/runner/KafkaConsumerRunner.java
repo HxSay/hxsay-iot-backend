@@ -1,6 +1,10 @@
 package com.hxsay.monitor.runner;
 
+import com.alibaba.fastjson2.JSONObject;
+import hxsay.iot.common.mongodb.MongoConstants;
+import hxsay.iot.common.mongodb.service.HxMongoUtils;
 import org.apache.kafka.clients.consumer.ConsumerRecord;
+import org.bson.Document;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
@@ -10,11 +14,10 @@ import org.springframework.kafka.listener.ContainerProperties;
 import org.springframework.kafka.listener.MessageListener;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import java.util.concurrent.LinkedBlockingQueue;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
+import java.util.concurrent.*;
 
 /**
  * kafka消费者服务，普通消费线程模型,Spring Boot启动时运行
@@ -24,6 +27,13 @@ public class KafkaConsumerRunner implements CommandLineRunner {
 
     @Autowired
     ConsumerFactory<String, String> consumerFactory;
+    @Autowired
+    HxMongoUtils mongoUtils;
+
+    private static final int BATCH_SIZE = 5;
+    List<Document> batch = new ArrayList<>();
+
+    private final ExecutorService monogoExecutor = Executors.newFixedThreadPool(5);
 
     @Override
     public void run(String... args) throws Exception {
@@ -47,10 +57,23 @@ public class KafkaConsumerRunner implements CommandLineRunner {
         ConcurrentKafkaListenerContainerFactory<String, String> factory = new ConcurrentKafkaListenerContainerFactory<>();
         factory.setConsumerFactory(consumerFactory);
         ConcurrentMessageListenerContainer<String, String> container = factory.createContainer(topic);
+        //1、批量插入，降低Mongdb的IO频率
         container.setupMessageListener(
                 (MessageListener<String, String>) data -> {
                     System.out.println("consume message:" + topic + ":" + data.value());
-                    //todo 持久化数据到MongoDB
+                    JSONObject jsonObject = JSONObject.parseObject(data.value());
+                    Document document = Document.parse(JSONObject.toJSONString(jsonObject));
+                    batch.add(document);
+                    if (batch.size() >= BATCH_SIZE) {
+                        monogoExecutor.submit(() -> {
+                            mongoUtils.insertMany(
+                                    MongoConstants.IOT_DATABASE,
+                                    topic,
+                                    batch
+                            );
+                            batch.clear();
+                        });
+                    }
                 }
         );
         container.start();

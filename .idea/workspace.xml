@@ -4,11 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]完成Kafka的普通消费线程模型的代码书写">
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/KafkaConsumerRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MQTTConsumerRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/MQTTConsumerRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/PLCIntegrationRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/PLCIntegrationRunner.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]将消息推送到kafka">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/mongodb/MongoConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/mongodb/MongoConstants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MockMqttService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MockMqttService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -361,14 +361,7 @@
       <workItem from="1746001702685" duration="613000" />
       <workItem from="1746500321966" duration="79000" />
       <workItem from="1746512377586" duration="2934000" />
-      <workItem from="1746578329234" duration="2053000" />
-    </task>
-    <task id="LOCAL-00040" summary="[feat]本地编译通过">
-      <created>1741243557352</created>
-      <option name="number" value="00040" />
-      <option name="presentableId" value="LOCAL-00040" />
-      <option name="project" value="LOCAL" />
-      <updated>1741243557352</updated>
+      <workItem from="1746578329234" duration="3902000" />
     </task>
     <task id="LOCAL-00041" summary="[feat]新增菜单管理枚举">
       <created>1741245024390</created>
@@ -706,7 +699,14 @@
       <option name="project" value="LOCAL" />
       <updated>1746580043709</updated>
     </task>
-    <option name="localTasksCounter" value="89" />
+    <task id="LOCAL-00089" summary="[feat]将消息推送到kafka">
+      <created>1746580618690</created>
+      <option name="number" value="00089" />
+      <option name="presentableId" value="LOCAL-00089" />
+      <option name="project" value="LOCAL" />
+      <updated>1746580618690</updated>
+    </task>
+    <option name="localTasksCounter" value="90" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -724,7 +724,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]设备与备件关联功能开发完成" />
     <MESSAGE value="[feat]备件入库和批量备件入库开发完成" />
     <MESSAGE value="[feat]备件入库功能开发完成" />
     <MESSAGE value="[feat]设备管理模块微服务注册成功，nacos作为注册中心" />
@@ -749,7 +748,8 @@
     <MESSAGE value="[feat]Java端消费MQTT消息" />
     <MESSAGE value="[feat]基于线程池的高效消息消费方案" />
     <MESSAGE value="[feat]完成Kafka的普通消费线程模型的代码书写" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]完成Kafka的普通消费线程模型的代码书写" />
+    <MESSAGE value="[feat]将消息推送到kafka" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]将消息推送到kafka" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -768,6 +768,16 @@
           <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/controller/SystemRoleController.java</url>
           <line>41</line>
           <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java</url>
+          <line>68</line>
+          <option name="timeStamp" value="27" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java</url>
+          <line>65</line>
+          <option name="timeStamp" value="28" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
