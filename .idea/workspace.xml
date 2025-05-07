@@ -5,14 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]将消息持久化到mongdb功能开发完成">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/ReactiveKafkaConsumer.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/kafka/config/KafkaConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/kafka/config/KafkaConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-dependencies/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MockMqttService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MockMqttService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources/application-dev.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/exception/enums/ErrorCodeConstants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/mongodb/service/HxMongoUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-common/src/main/java/hxsay/iot/common/mongodb/service/HxMongoUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/ReactiveKafkaConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/ReactiveKafkaConsumer.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -365,14 +361,8 @@
       <workItem from="1746001702685" duration="613000" />
       <workItem from="1746500321966" duration="79000" />
       <workItem from="1746512377586" duration="2934000" />
-      <workItem from="1746578329234" duration="7411000" />
-    </task>
-    <task id="LOCAL-00042" summary="[feat]新增登录/注册功能">
-      <created>1741249225398</created>
-      <option name="number" value="00042" />
-      <option name="presentableId" value="LOCAL-00042" />
-      <option name="project" value="LOCAL" />
-      <updated>1741249225398</updated>
+      <workItem from="1746578329234" duration="8343000" />
+      <workItem from="1746588501693" duration="1371000" />
     </task>
     <task id="LOCAL-00043" summary="[feat]修改登录注册的一些问题">
       <created>1742659345176</created>
@@ -710,7 +700,14 @@
       <option name="project" value="LOCAL" />
       <updated>1746582432662</updated>
     </task>
-    <option name="localTasksCounter" value="91" />
+    <task id="LOCAL-00091" summary="[feat]将消息持久化到mongdb功能开发完成">
+      <created>1746586077178</created>
+      <option name="number" value="00091" />
+      <option name="presentableId" value="LOCAL-00091" />
+      <option name="project" value="LOCAL" />
+      <updated>1746586077178</updated>
+    </task>
+    <option name="localTasksCounter" value="92" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -782,16 +779,6 @@
           <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/KafkaConsumerRunner.java</url>
           <line>65</line>
           <option name="timeStamp" value="28" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/ReactiveKafkaConsumer.java</url>
-          <line>74</line>
-          <option name="timeStamp" value="29" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/runner/ReactiveKafkaConsumer.java</url>
-          <line>73</line>
-          <option name="timeStamp" value="30" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

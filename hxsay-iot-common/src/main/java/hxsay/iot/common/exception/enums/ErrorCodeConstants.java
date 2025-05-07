@@ -206,4 +206,8 @@ public interface ErrorCodeConstants {
     //MINIO_UPLOAD_ERROR
     ErrorCode MINIO_UPLOAD_ERROR = new ErrorCode(1002032000, "上传文件失败");
 
+    //mongodb相关
+    ErrorCode MONGODB_SAVE_ERROR = new ErrorCode(1002032001, "保存数据失败");
+    ErrorCode MONGODB_FIND_ERROR = new ErrorCode(1002032002, "查询数据失败");
+
 }

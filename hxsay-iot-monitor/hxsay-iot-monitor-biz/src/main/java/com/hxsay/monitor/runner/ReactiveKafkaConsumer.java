@@ -73,7 +73,7 @@ public class ReactiveKafkaConsumer implements CommandLineRunner {
             List<Document> batch = batchMap.get(topic);
             batch.add(Document.parse(value));
             if(batch.size()>=BATCH_SIZE){
-                hxMongoUtils.insertMany(
+                hxMongoUtils.savteDataWeeklySafty(
                         MongoConstants.IOT_DATABASE,
                         topic,
                         batch
