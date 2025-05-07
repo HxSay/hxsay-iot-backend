@@ -52,6 +52,8 @@
         <mqtt.version>6.4.4</mqtt.version>
         <s7.version>2.1</s7.version>
         <kafka.version>3.1.5</kafka.version>
+        <kafkaclient.version>3.5.1</kafkaclient.version>
+
 
     </properties>
 
@@ -59,6 +61,21 @@
 
         <dependencies>
             <!-- Spring Kafka 依赖 -->
+            <dependency>
+                <groupId>io.projectreactor.kafka</groupId>
+                <artifactId>reactor-kafka</artifactId>
+                <version>1.3.11</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.kafka</groupId>
+                <artifactId>kafka-clients</artifactId>
+                <version>${kafkaclient.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.kafka</groupId>
+                <artifactId>kafka-streams</artifactId>
+                <version>2.4.0</version> <!-- 确保版本至少为 2.4.0 -->
+            </dependency>
             <dependency>
                 <groupId>org.springframework.kafka</groupId>
                 <artifactId>spring-kafka</artifactId>

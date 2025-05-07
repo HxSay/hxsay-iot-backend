@@ -5,15 +5,21 @@ import org.apache.kafka.clients.producer.ProducerConfig;
 import org.apache.kafka.common.serialization.StringDeserializer;
 import org.apache.kafka.common.serialization.StringSerializer;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.boot.autoconfigure.kafka.KafkaProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.kafka.annotation.EnableKafka;
 import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
 import org.springframework.kafka.config.KafkaListenerContainerFactory;
 import org.springframework.kafka.core.*;
+import org.springframework.kafka.core.reactive.ReactiveKafkaConsumerTemplate;
 import org.springframework.kafka.listener.ConcurrentMessageListenerContainer;
+import reactor.kafka.receiver.ReceiverOptions;
 
+import java.util.Arrays;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 @Configuration
@@ -58,5 +64,21 @@ public class KafkaConfig {
         ConcurrentKafkaListenerContainerFactory<String, String> factory = new ConcurrentKafkaListenerContainerFactory<>();
         factory.setConsumerFactory(consumerFactory());
         return factory;
+    }
+
+    @Bean
+    public ReceiverOptions<String, String> receiverOptions(@Value("${spring.kafka.topics}") String topics, KafkaProperties kafkaProperties) {
+        List<String> topicsList = Arrays.asList(topics.split(","));
+        ReceiverOptions<String, String> options = ReceiverOptions.create(
+                kafkaProperties.buildConsumerProperties()
+        );
+        return options.subscription(topicsList);
+    }
+    @Bean
+    public ReactiveKafkaConsumerTemplate<String, String> reactiveKafkaConsumerTemplate(
+            ReceiverOptions<String, String> receiverOptions
+    ) {
+
+        return new ReactiveKafkaConsumerTemplate<>(receiverOptions);
     }
 }

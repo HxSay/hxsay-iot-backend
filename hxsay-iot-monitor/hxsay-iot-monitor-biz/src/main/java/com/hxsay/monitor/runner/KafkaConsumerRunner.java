@@ -22,7 +22,7 @@ import java.util.concurrent.*;
 /**
  * kafka消费者服务，普通消费线程模型,Spring Boot启动时运行
  */
-@Service
+//@Service
 public class KafkaConsumerRunner implements CommandLineRunner {
 
     @Autowired

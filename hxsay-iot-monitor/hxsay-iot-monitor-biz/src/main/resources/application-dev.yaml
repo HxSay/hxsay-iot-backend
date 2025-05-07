@@ -68,6 +68,7 @@ spring:
     consumer:
       group-id: my-group # 消费组id
       auto-offset-reset: earliest # 默认从最开始消费
+    topics: ropeway_topic,weather_topic,ground_topic
 minio:
   endpoint: http://127.0.0.1:9000
   accessKey: minioadmin

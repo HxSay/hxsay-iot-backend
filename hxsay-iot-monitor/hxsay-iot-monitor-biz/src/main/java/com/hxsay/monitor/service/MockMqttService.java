@@ -11,23 +11,26 @@ import org.springframework.stereotype.Service;
 public class MockMqttService {
     @Autowired
     private MqttService mqttService;
+    public static final String groundTopic = "ground_topic";
+    public static final String weatherTopic = "weather_topic";
+    public static final String ropewayTopic = "ropeway_topic";
 
-    @Scheduled(cron = "0 * * * * *")
+
+
+
+    @Scheduled(cron = "* * * * * *")
     public void sendRopewayMessagePeriodically() {
-        String ropewayTopic = "ropeway_topic";
         mqttService.sendMessage(ropewayMessage,  ropewayTopic);
         System.out.println("ropeway_topic send to mqtt!");
     }
 
-    @Scheduled(cron = "0 * * * * *")
+    @Scheduled(cron = "* * * * * *")
     public void sendWeatherMessagePeriodically() {
-        String weatherTopic = "weather_topic";
         mqttService.sendMessage(weatherMessage,  weatherTopic);
     }
 
-    @Scheduled(cron = "0 * * * * *")
+    @Scheduled(cron = "* * * * * *")
     public void sendGroundMessagePeriodically() {
-        String groundTopic = "ground_topic";
         mqttService.sendMessage(groundMessage,  groundTopic);
     }
 
