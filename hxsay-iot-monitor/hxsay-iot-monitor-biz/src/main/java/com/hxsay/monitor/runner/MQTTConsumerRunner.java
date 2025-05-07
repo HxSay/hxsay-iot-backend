@@ -1,6 +1,7 @@
-package com.hxsay.monitor.service;
+package com.hxsay.monitor.runner;
 
 import com.hxsay.monitor.config.MqttConfigProperties;
+import com.hxsay.monitor.service.MqttService;
 import hxsay.iot.common.kafka.config.KafkaConfigProperties;
 import hxsay.iot.common.minio.config.MinioConfigProperties;
 import org.springframework.beans.factory.annotation.Autowired;

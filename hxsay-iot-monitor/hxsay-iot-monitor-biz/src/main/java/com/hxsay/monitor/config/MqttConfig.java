@@ -11,14 +11,20 @@ import org.springframework.integration.mqtt.core.MqttPahoClientFactory;
 import org.springframework.integration.mqtt.inbound.MqttPahoMessageDrivenChannelAdapter;
 import org.springframework.integration.mqtt.outbound.MqttPahoMessageHandler;
 import org.springframework.integration.mqtt.support.DefaultPahoMessageConverter;
+import org.springframework.integration.mqtt.support.MqttHeaders;
+import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.messaging.MessageChannel;
 import org.springframework.messaging.MessageHandler;
+
+import java.util.Objects;
 
 @Configuration
 public class MqttConfig {
 
     @Autowired
     private MqttConfigProperties mqttConfigProperties;
+    @Autowired
+    KafkaTemplate<String,String> kafkaTemplate;
 
     @Bean
     public MqttPahoClientFactory mqttClientFactory() {
@@ -54,8 +60,14 @@ public class MqttConfig {
     @ServiceActivator(inputChannel = "mqttInputChannel")
     public MessageHandler handler() {
         return message -> {
-//            System.out.println("Received: " + message.getPayload());
-            //todo 将消息推送到Kafka集群
+            //1、解析Mqtt消息头获取topic
+            String topic = Objects.requireNonNull(message.getHeaders().get(MqttHeaders.RECEIVED_TOPIC)).toString();
+            if(topic == null){
+                return;
+            }
+            String msg = message.getPayload().toString();
+            //2、将消息推送到Kafka集群
+            kafkaTemplate.send(topic,msg);
         };
     }
 
