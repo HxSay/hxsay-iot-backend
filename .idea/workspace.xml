@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]Java端消费MQTT消息">
-      <change afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MQTTConsumerRunner.java" afterDir="false" />
+    <list default="true" id="da57da91-5b9d-4c0c-8f87-68b302332593" name="Changes" comment="[feat]基于线程池的高效消息消费方案">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MqttService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/MqttService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/KafkaConsumerService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/service/KafkaConsumerRunner.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,47 +48,47 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Downloaded.Files.Path.Enabled": "false",
-    "Maven.HxSayIot [clean].executor": "Run",
-    "Repository.Attach.Annotations": "false",
-    "Repository.Attach.JavaDocs": "false",
-    "Repository.Attach.Sources": "false",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelOrder2": "2",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RequestMappingsPanelWidth2": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.SystemServiceApplication.executor": "Run",
-    "WebServerToolWindowFactoryState": "false",
-    "git-widget-placeholder": "master",
-    "jdk.selected.JAVA_MODULE": "17",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/src/my/hxsay-iot-backend/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "node",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.21802938",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.importing",
-    "spring.configuration.checksum": "a6de33ef7fa69ff244d3e91d0fcda952",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Maven.HxSayIot [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelOrder2&quot;: &quot;2&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth2&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.SystemServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/src/BackEnd&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.21802938&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.importing&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;a6de33ef7fa69ff244d3e91d0fcda952&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -357,14 +356,11 @@
       <workItem from="1745714277520" duration="5735000" />
       <workItem from="1745812445725" duration="3530000" />
       <workItem from="1745887004962" duration="12431000" />
-      <workItem from="1745973452735" duration="10798000" />
-    </task>
-    <task id="LOCAL-00038" summary="[feat]央企集团增删改查开发完成">
-      <created>1737623269398</created>
-      <option name="number" value="00038" />
-      <option name="presentableId" value="LOCAL-00038" />
-      <option name="project" value="LOCAL" />
-      <updated>1737623269398</updated>
+      <workItem from="1745973452735" duration="11811000" />
+      <workItem from="1746001702685" duration="613000" />
+      <workItem from="1746500321966" duration="79000" />
+      <workItem from="1746512377586" duration="2934000" />
+      <workItem from="1746578329234" duration="1640000" />
     </task>
     <task id="LOCAL-00039" summary="[feat]一些修改">
       <created>1741242386697</created>
@@ -702,7 +698,14 @@
       <option name="project" value="LOCAL" />
       <updated>1745991436387</updated>
     </task>
-    <option name="localTasksCounter" value="87" />
+    <task id="LOCAL-00087" summary="[feat]基于线程池的高效消息消费方案">
+      <created>1746000446587</created>
+      <option name="number" value="00087" />
+      <option name="presentableId" value="LOCAL-00087" />
+      <option name="project" value="LOCAL" />
+      <updated>1746000446587</updated>
+    </task>
+    <option name="localTasksCounter" value="88" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -720,7 +723,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="[feat]备件领用归还记录基本功能开发完成" />
     <MESSAGE value="[feat]备件库存基本功能开发完成" />
     <MESSAGE value="[feat]设备与备件关联功能开发完成" />
     <MESSAGE value="[feat]备件入库和批量备件入库开发完成" />
@@ -745,7 +747,8 @@
     <MESSAGE value="[feat]边缘侧微服务推送消息到mqtt集群完成" />
     <MESSAGE value="[feat]Kafka集成完成" />
     <MESSAGE value="[feat]Java端消费MQTT消息" />
-    <option name="LAST_COMMIT_MESSAGE" value="[feat]Java端消费MQTT消息" />
+    <MESSAGE value="[feat]基于线程池的高效消息消费方案" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat]基于线程池的高效消息消费方案" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -764,11 +767,6 @@
           <url>file://$PROJECT_DIR$/hxsay-iot-system/hxsay-iot-system-biz/src/main/java/com/hxsay/module/system/role/controller/SystemRoleController.java</url>
           <line>41</line>
           <option name="timeStamp" value="25" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/hxsay-iot-monitor/hxsay-iot-monitor-biz/src/main/java/com/hxsay/monitor/config/MqttConfig.java</url>
-          <line>56</line>
-          <option name="timeStamp" value="32" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

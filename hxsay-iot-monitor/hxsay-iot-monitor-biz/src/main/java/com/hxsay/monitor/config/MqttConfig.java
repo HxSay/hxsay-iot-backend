@@ -54,8 +54,8 @@ public class MqttConfig {
     @ServiceActivator(inputChannel = "mqttInputChannel")
     public MessageHandler handler() {
         return message -> {
-            System.out.println("Received: " + message.getPayload());
-            //todo 将消息落到mongdb
+//            System.out.println("Received: " + message.getPayload());
+            //todo 将消息推送到Kafka集群
         };
     }
 
